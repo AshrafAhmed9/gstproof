@@ -1,0 +1,306 @@
+[
+  {
+    "caseId": "billy-71",
+    "items": [
+      {
+        "quantity": 1,
+        "rate": 65
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 65,
+      "taxAmount": 2.925,
+      "cgstAmount": 1.4625,
+      "sgstAmount": 1.4625,
+      "igstAmount": 0,
+      "discountAmount": 6.5,
+      "total": 61.425
+    },
+    "display": {
+      "subtotal": "₹65.00",
+      "discount": "₹6.50",
+      "cgst": "₹1.46",
+      "sgst": "₹1.46",
+      "total": "₹61.43"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 61.44,
+      "actual": 61.425,
+      "difference": -0.02
+    }
+  },
+  {
+    "caseId": "billy-75",
+    "items": [
+      {
+        "quantity": 1,
+        "rate": 213
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 213,
+      "taxAmount": 9.585,
+      "cgstAmount": 4.7925,
+      "sgstAmount": 4.7925,
+      "igstAmount": 0,
+      "discountAmount": 21.3,
+      "total": 201.285
+    },
+    "display": {
+      "subtotal": "₹213.00",
+      "discount": "₹21.30",
+      "cgst": "₹4.79",
+      "sgst": "₹4.79",
+      "total": "₹201.29"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 201.3,
+      "actual": 201.285,
+      "difference": -0.02
+    }
+  },
+  {
+    "caseId": "billy-79",
+    "items": [
+      {
+        "quantity": 1,
+        "rate": 361
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 361,
+      "taxAmount": 16.245,
+      "cgstAmount": 8.1225,
+      "sgstAmount": 8.1225,
+      "igstAmount": 0,
+      "discountAmount": 36.1,
+      "total": 341.145
+    },
+    "display": {
+      "subtotal": "₹361.00",
+      "discount": "₹36.10",
+      "cgst": "₹8.12",
+      "sgst": "₹8.12",
+      "total": "₹341.15"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 341.16,
+      "actual": 341.145,
+      "difference": -0.02
+    }
+  },
+  {
+    "caseId": "billy-93",
+    "items": [
+      {
+        "quantity": 3,
+        "rate": 139
+      },
+      {
+        "quantity": 4,
+        "rate": 212
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 1265,
+      "taxAmount": 56.925,
+      "cgstAmount": 28.4625,
+      "sgstAmount": 28.4625,
+      "igstAmount": 0,
+      "discountAmount": 126.5,
+      "total": 1195.425
+    },
+    "display": {
+      "subtotal": "₹1,265.00",
+      "discount": "₹126.50",
+      "cgst": "₹28.46",
+      "sgst": "₹28.46",
+      "total": "₹1,195.43"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 1195.44,
+      "actual": 1195.425,
+      "difference": -0.02
+    }
+  },
+  {
+    "caseId": "billy-96",
+    "items": [
+      {
+        "quantity": 2,
+        "rate": 250
+      },
+      {
+        "quantity": 3,
+        "rate": 323
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 1469,
+      "taxAmount": 66.105,
+      "cgstAmount": 33.0525,
+      "sgstAmount": 33.0525,
+      "igstAmount": 0,
+      "discountAmount": 146.9,
+      "total": 1388.205
+    },
+    "display": {
+      "subtotal": "₹1,469.00",
+      "discount": "₹146.90",
+      "cgst": "₹33.05",
+      "sgst": "₹33.05",
+      "total": "₹1,388.21"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 1388.22,
+      "actual": 1388.205,
+      "difference": -0.02
+    }
+  },
+  {
+    "caseId": "billy-98",
+    "items": [
+      {
+        "quantity": 4,
+        "rate": 324
+      },
+      {
+        "quantity": 1,
+        "rate": 397
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 1693,
+      "taxAmount": 76.185,
+      "cgstAmount": 38.0925,
+      "sgstAmount": 38.0925,
+      "igstAmount": 0,
+      "discountAmount": 169.3,
+      "total": 1599.885
+    },
+    "display": {
+      "subtotal": "₹1,693.00",
+      "discount": "₹169.30",
+      "cgst": "₹38.09",
+      "sgst": "₹38.09",
+      "total": "₹1,599.89"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 1599.9,
+      "actual": 1599.885,
+      "difference": -0.02
+    }
+  },
+  {
+    "caseId": "billy-99",
+    "items": [
+      {
+        "quantity": 1,
+        "rate": 361
+      },
+      {
+        "quantity": 2,
+        "rate": 434
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 1229,
+      "taxAmount": 55.305,
+      "cgstAmount": 27.6525,
+      "sgstAmount": 27.6525,
+      "igstAmount": 0,
+      "discountAmount": 122.9,
+      "total": 1161.405
+    },
+    "display": {
+      "subtotal": "₹1,229.00",
+      "discount": "₹122.90",
+      "cgst": "₹27.65",
+      "sgst": "₹27.65",
+      "total": "₹1,161.41"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 1161.42,
+      "actual": 1161.405,
+      "difference": -0.02
+    }
+  },
+  {
+    "caseId": "billy-120",
+    "items": [
+      {
+        "quantity": 2,
+        "rate": 398
+      },
+      {
+        "quantity": 3,
+        "rate": 471
+      },
+      {
+        "quantity": 4,
+        "rate": 544
+      }
+    ],
+    "rate": 5,
+    "discountRate": 10,
+    "native": {
+      "subtotal": 4385,
+      "taxAmount": 197.325,
+      "cgstAmount": 98.6625,
+      "sgstAmount": 98.6625,
+      "igstAmount": 0,
+      "discountAmount": 438.5,
+      "total": 4143.825
+    },
+    "display": {
+      "subtotal": "₹4,385.00",
+      "discount": "₹438.50",
+      "cgst": "₹98.66",
+      "sgst": "₹98.66",
+      "total": "₹4,143.83"
+    },
+    "checker": {
+      "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+      "field": "totals.total",
+      "severity": "error",
+      "expected": 4143.84,
+      "actual": 4143.825,
+      "difference": -0.02
+    }
+  }
+]

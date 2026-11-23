@@ -1,0 +1,1382 @@
+{
+  "target": "technodweep",
+  "pin": "dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6",
+  "counts": {
+    "cases": 600,
+    "errors": 0,
+    "roundingNotes": 46,
+    "casesWithErrors": 0,
+    "positiveControlsDetected": 600
+  },
+  "bulkCasesSha256": "e520228eeb9b95e5e11aa04668b82a8f4b38abfff4a386fe69e03363f72cd60e",
+  "casesWithFindings": [
+    {
+      "caseId": "technodweep-61",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 65
+        }
+      ],
+      "native": {
+        "subtotal": 65,
+        "cgstAmount": 1.63,
+        "sgstAmount": 1.63,
+        "igstAmount": 0,
+        "total": 68.25
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 68.26,
+          "actual": 68.25,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-63",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 139
+        }
+      ],
+      "native": {
+        "subtotal": 417,
+        "cgstAmount": 10.43,
+        "sgstAmount": 10.43,
+        "igstAmount": 0,
+        "total": 437.85
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 437.86,
+          "actual": 437.85,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-65",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 213
+        }
+      ],
+      "native": {
+        "subtotal": 213,
+        "cgstAmount": 5.33,
+        "sgstAmount": 5.33,
+        "igstAmount": 0,
+        "total": 223.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 223.66,
+          "actual": 223.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-67",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        }
+      ],
+      "native": {
+        "subtotal": 861,
+        "cgstAmount": 21.53,
+        "sgstAmount": 21.53,
+        "igstAmount": 0,
+        "total": 904.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 904.06,
+          "actual": 904.05,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-69",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 361
+        }
+      ],
+      "native": {
+        "subtotal": 361,
+        "cgstAmount": 9.03,
+        "sgstAmount": 9.03,
+        "igstAmount": 0,
+        "total": 379.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 379.06,
+          "actual": 379.05,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-71",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 435
+        }
+      ],
+      "native": {
+        "subtotal": 1305,
+        "cgstAmount": 32.63,
+        "sgstAmount": 32.63,
+        "igstAmount": 0,
+        "total": 1370.25
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1370.26,
+          "actual": 1370.25,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-73",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 509
+        }
+      ],
+      "native": {
+        "subtotal": 509,
+        "cgstAmount": 12.73,
+        "sgstAmount": 12.73,
+        "igstAmount": 0,
+        "total": 534.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 534.46,
+          "actual": 534.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-75",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 583
+        }
+      ],
+      "native": {
+        "subtotal": 1749,
+        "cgstAmount": 43.73,
+        "sgstAmount": 43.73,
+        "igstAmount": 0,
+        "total": 1836.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1836.46,
+          "actual": 1836.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-77",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 657
+        }
+      ],
+      "native": {
+        "subtotal": 657,
+        "cgstAmount": 16.43,
+        "sgstAmount": 16.43,
+        "igstAmount": 0,
+        "total": 689.85
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 689.86,
+          "actual": 689.85,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-79",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 731
+        }
+      ],
+      "native": {
+        "subtotal": 2193,
+        "cgstAmount": 54.83,
+        "sgstAmount": 54.83,
+        "igstAmount": 0,
+        "total": 2302.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2302.66,
+          "actual": 2302.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-81",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 65
+        },
+        {
+          "quantity": 2,
+          "rate": 138
+        }
+      ],
+      "native": {
+        "subtotal": 341,
+        "cgstAmount": 8.53,
+        "sgstAmount": 8.53,
+        "igstAmount": 0,
+        "total": 358.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 358.06,
+          "actual": 358.05,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-82",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 102
+        },
+        {
+          "quantity": 3,
+          "rate": 175
+        }
+      ],
+      "native": {
+        "subtotal": 729,
+        "cgstAmount": 18.23,
+        "sgstAmount": 18.23,
+        "igstAmount": 0,
+        "total": 765.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 765.46,
+          "actual": 765.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-83",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 139
+        },
+        {
+          "quantity": 4,
+          "rate": 212
+        }
+      ],
+      "native": {
+        "subtotal": 1265,
+        "cgstAmount": 31.63,
+        "sgstAmount": 31.63,
+        "igstAmount": 0,
+        "total": 1328.25
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1328.26,
+          "actual": 1328.25,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-84",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 176
+        },
+        {
+          "quantity": 1,
+          "rate": 249
+        }
+      ],
+      "native": {
+        "subtotal": 953,
+        "cgstAmount": 23.83,
+        "sgstAmount": 23.83,
+        "igstAmount": 0,
+        "total": 1000.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1000.66,
+          "actual": 1000.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-85",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 213
+        },
+        {
+          "quantity": 2,
+          "rate": 286
+        }
+      ],
+      "native": {
+        "subtotal": 785,
+        "cgstAmount": 19.63,
+        "sgstAmount": 19.63,
+        "igstAmount": 0,
+        "total": 824.25
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 824.26,
+          "actual": 824.25,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-86",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 250
+        },
+        {
+          "quantity": 3,
+          "rate": 323
+        }
+      ],
+      "native": {
+        "subtotal": 1469,
+        "cgstAmount": 36.73,
+        "sgstAmount": 36.73,
+        "igstAmount": 0,
+        "total": 1542.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1542.46,
+          "actual": 1542.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-87",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        },
+        {
+          "quantity": 4,
+          "rate": 360
+        }
+      ],
+      "native": {
+        "subtotal": 2301,
+        "cgstAmount": 57.53,
+        "sgstAmount": 57.53,
+        "igstAmount": 0,
+        "total": 2416.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2416.06,
+          "actual": 2416.05,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-88",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 324
+        },
+        {
+          "quantity": 1,
+          "rate": 397
+        }
+      ],
+      "native": {
+        "subtotal": 1693,
+        "cgstAmount": 42.33,
+        "sgstAmount": 42.33,
+        "igstAmount": 0,
+        "total": 1777.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1777.66,
+          "actual": 1777.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-89",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 361
+        },
+        {
+          "quantity": 2,
+          "rate": 434
+        }
+      ],
+      "native": {
+        "subtotal": 1229,
+        "cgstAmount": 30.73,
+        "sgstAmount": 30.73,
+        "igstAmount": 0,
+        "total": 1290.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1290.46,
+          "actual": 1290.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-90",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 398
+        },
+        {
+          "quantity": 3,
+          "rate": 471
+        }
+      ],
+      "native": {
+        "subtotal": 2209,
+        "cgstAmount": 55.23,
+        "sgstAmount": 55.23,
+        "igstAmount": 0,
+        "total": 2319.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2319.46,
+          "actual": 2319.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-91",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 435
+        },
+        {
+          "quantity": 4,
+          "rate": 508
+        }
+      ],
+      "native": {
+        "subtotal": 3337,
+        "cgstAmount": 83.43,
+        "sgstAmount": 83.43,
+        "igstAmount": 0,
+        "total": 3503.85
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 3503.86,
+          "actual": 3503.85,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-92",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 472
+        },
+        {
+          "quantity": 1,
+          "rate": 545
+        }
+      ],
+      "native": {
+        "subtotal": 2433,
+        "cgstAmount": 60.83,
+        "sgstAmount": 60.83,
+        "igstAmount": 0,
+        "total": 2554.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2554.66,
+          "actual": 2554.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-93",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 509
+        },
+        {
+          "quantity": 2,
+          "rate": 582
+        }
+      ],
+      "native": {
+        "subtotal": 1673,
+        "cgstAmount": 41.83,
+        "sgstAmount": 41.83,
+        "igstAmount": 0,
+        "total": 1756.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1756.66,
+          "actual": 1756.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-94",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 546
+        },
+        {
+          "quantity": 3,
+          "rate": 619
+        }
+      ],
+      "native": {
+        "subtotal": 2949,
+        "cgstAmount": 73.73,
+        "sgstAmount": 73.73,
+        "igstAmount": 0,
+        "total": 3096.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 3096.46,
+          "actual": 3096.45,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 73.72,
+          "actual": 73.73,
+          "difference": 0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 73.72,
+          "actual": 73.73,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-95",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 583
+        },
+        {
+          "quantity": 4,
+          "rate": 656
+        }
+      ],
+      "native": {
+        "subtotal": 4373,
+        "cgstAmount": 109.33,
+        "sgstAmount": 109.33,
+        "igstAmount": 0,
+        "total": 4591.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 4591.66,
+          "actual": 4591.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-96",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 620
+        },
+        {
+          "quantity": 1,
+          "rate": 693
+        }
+      ],
+      "native": {
+        "subtotal": 3173,
+        "cgstAmount": 79.33,
+        "sgstAmount": 79.33,
+        "igstAmount": 0,
+        "total": 3331.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 3331.66,
+          "actual": 3331.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-97",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 657
+        },
+        {
+          "quantity": 2,
+          "rate": 730
+        }
+      ],
+      "native": {
+        "subtotal": 2117,
+        "cgstAmount": 52.93,
+        "sgstAmount": 52.93,
+        "igstAmount": 0,
+        "total": 2222.85
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2222.86,
+          "actual": 2222.85,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-98",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 694
+        },
+        {
+          "quantity": 3,
+          "rate": 767
+        }
+      ],
+      "native": {
+        "subtotal": 3689,
+        "cgstAmount": 92.23,
+        "sgstAmount": 92.23,
+        "igstAmount": 0,
+        "total": 3873.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 3873.46,
+          "actual": 3873.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-99",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 731
+        },
+        {
+          "quantity": 4,
+          "rate": 804
+        }
+      ],
+      "native": {
+        "subtotal": 5409,
+        "cgstAmount": 135.22,
+        "sgstAmount": 135.22,
+        "igstAmount": 0,
+        "total": 5679.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 5679.44,
+          "actual": 5679.45,
+          "difference": 0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 135.23,
+          "actual": 135.22,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 135.23,
+          "actual": 135.22,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-100",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 768
+        },
+        {
+          "quantity": 1,
+          "rate": 841
+        }
+      ],
+      "native": {
+        "subtotal": 3913,
+        "cgstAmount": 97.83,
+        "sgstAmount": 97.83,
+        "igstAmount": 0,
+        "total": 4108.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 4108.66,
+          "actual": 4108.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-102",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 102
+        },
+        {
+          "quantity": 3,
+          "rate": 175
+        },
+        {
+          "quantity": 4,
+          "rate": 248
+        }
+      ],
+      "native": {
+        "subtotal": 1721,
+        "cgstAmount": 43.03,
+        "sgstAmount": 43.03,
+        "igstAmount": 0,
+        "total": 1807.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1807.06,
+          "actual": 1807.05,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-104",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 176
+        },
+        {
+          "quantity": 1,
+          "rate": 249
+        },
+        {
+          "quantity": 2,
+          "rate": 322
+        }
+      ],
+      "native": {
+        "subtotal": 1597,
+        "cgstAmount": 39.93,
+        "sgstAmount": 39.93,
+        "igstAmount": 0,
+        "total": 1676.85
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1676.86,
+          "actual": 1676.85,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 39.92,
+          "actual": 39.93,
+          "difference": 0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 39.92,
+          "actual": 39.93,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-106",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 250
+        },
+        {
+          "quantity": 3,
+          "rate": 323
+        },
+        {
+          "quantity": 4,
+          "rate": 396
+        }
+      ],
+      "native": {
+        "subtotal": 3053,
+        "cgstAmount": 76.33,
+        "sgstAmount": 76.33,
+        "igstAmount": 0,
+        "total": 3205.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 3205.66,
+          "actual": 3205.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-108",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 324
+        },
+        {
+          "quantity": 1,
+          "rate": 397
+        },
+        {
+          "quantity": 2,
+          "rate": 470
+        }
+      ],
+      "native": {
+        "subtotal": 2633,
+        "cgstAmount": 65.83,
+        "sgstAmount": 65.83,
+        "igstAmount": 0,
+        "total": 2764.65
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2764.66,
+          "actual": 2764.65,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-110",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 398
+        },
+        {
+          "quantity": 3,
+          "rate": 471
+        },
+        {
+          "quantity": 4,
+          "rate": 544
+        }
+      ],
+      "native": {
+        "subtotal": 4385,
+        "cgstAmount": 109.63,
+        "sgstAmount": 109.63,
+        "igstAmount": 0,
+        "total": 4604.25
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 4604.26,
+          "actual": 4604.25,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-112",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 472
+        },
+        {
+          "quantity": 1,
+          "rate": 545
+        },
+        {
+          "quantity": 2,
+          "rate": 618
+        }
+      ],
+      "native": {
+        "subtotal": 3669,
+        "cgstAmount": 91.73,
+        "sgstAmount": 91.73,
+        "igstAmount": 0,
+        "total": 3852.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 3852.46,
+          "actual": 3852.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-114",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 546
+        },
+        {
+          "quantity": 3,
+          "rate": 619
+        },
+        {
+          "quantity": 4,
+          "rate": 692
+        }
+      ],
+      "native": {
+        "subtotal": 5717,
+        "cgstAmount": 142.93,
+        "sgstAmount": 142.93,
+        "igstAmount": 0,
+        "total": 6002.85
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 6002.86,
+          "actual": 6002.85,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-116",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 620
+        },
+        {
+          "quantity": 1,
+          "rate": 693
+        },
+        {
+          "quantity": 2,
+          "rate": 766
+        }
+      ],
+      "native": {
+        "subtotal": 4705,
+        "cgstAmount": 117.63,
+        "sgstAmount": 117.63,
+        "igstAmount": 0,
+        "total": 4940.25
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 4940.26,
+          "actual": 4940.25,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-118",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 694
+        },
+        {
+          "quantity": 3,
+          "rate": 767
+        },
+        {
+          "quantity": 4,
+          "rate": 840
+        }
+      ],
+      "native": {
+        "subtotal": 7049,
+        "cgstAmount": 176.23,
+        "sgstAmount": 176.23,
+        "igstAmount": 0,
+        "total": 7401.45
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 7401.46,
+          "actual": 7401.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "technodweep-120",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 768
+        },
+        {
+          "quantity": 1,
+          "rate": 841
+        },
+        {
+          "quantity": 2,
+          "rate": 914
+        }
+      ],
+      "native": {
+        "subtotal": 5741,
+        "cgstAmount": 143.53,
+        "sgstAmount": 143.53,
+        "igstAmount": 0,
+        "total": 6028.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 6028.06,
+          "actual": 6028.05,
+          "difference": -0.01
+        }
+      ]
+    }
+  ]
+}

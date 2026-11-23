@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "attempted": 320,
+    "completed": 320,
+    "harnessErrors": 0,
+    "casesWithErrors": 0,
+    "casesWithNotes": 50
+  },
+  "findingCounts": {
+    "IRP-2234:rounding note": 90,
+    "IRP-2235:rounding note": 12
+  },
+  "strata": {
+    "intra/control/single/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "intra/control/single/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 6,
+      "harnessErrors": 0
+    },
+    "intra/control/mixed/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "intra/control/mixed/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 10,
+      "harnessErrors": 0
+    },
+    "intra/discount/single/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "intra/discount/single/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 6,
+      "harnessErrors": 0
+    },
+    "intra/discount/mixed/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 8,
+      "harnessErrors": 0
+    },
+    "intra/discount/mixed/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 8,
+      "harnessErrors": 0
+    },
+    "inter/control/single/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/control/single/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 1,
+      "harnessErrors": 0
+    },
+    "inter/control/mixed/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/control/mixed/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 3,
+      "harnessErrors": 0
+    },
+    "inter/discount/single/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/discount/single/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 1,
+      "harnessErrors": 0
+    },
+    "inter/discount/mixed/exclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/discount/mixed/inclusive": {
+      "cases": 20,
+      "errors": 0,
+      "notes": 7,
+      "harnessErrors": 0
+    }
+  }
+}

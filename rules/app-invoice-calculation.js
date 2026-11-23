@@ -35,10 +35,13 @@ module.exports = {
       ['totals.sgst', expected.sgst, invoice.totals.sgst],
       ['totals.igst', expected.igst, invoice.totals.igst],
       ['totals.total', expectedTotal, invoice.totals.total],
-    ].filter(([, value, actual]) => Math.abs(money(value - actual)) > 0.01)
-      .map(([field, value, actual]) => ({
-        ruleId: this.id, field, expected: value, actual, difference: money(actual - value),
-        tolerance: 0.01, severity: 'error',
+    ].map(([field, value, actual]) => ({
+      field, expected: money(value), actual: money(actual),
+      difference: money(money(actual) - money(value)),
+    })).filter(({ difference }) => difference !== 0)
+      .map(({ field, expected, actual, difference }) => ({
+        ruleId: this.id, field, expected, actual, difference,
+        tolerance: 0.01, severity: Math.abs(difference) <= 0.01 ? 'rounding note' : 'error',
         message: 'The exported tax or payable amount does not match a calculation using the taxable base after the recorded pre-supply discount.',
         rule: this.description, source: this.source,
         minimalInvoice: { supplierState: invoice.supplierState, placeOfSupply: invoice.placeOfSupply,

@@ -12,5 +12,4 @@ module.exports = [
   require('./item-list-consistency'),
   require('./e-invoice-structural-consistency'),
   require('./e-invoice-cess'),
-  require('./rounding-note'),
 ];

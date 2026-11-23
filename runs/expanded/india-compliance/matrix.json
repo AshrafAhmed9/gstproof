@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "attempted": 320,
+    "completed": 320,
+    "harnessErrors": 0,
+    "casesWithErrors": 0,
+    "casesWithNotes": 0
+  },
+  "findingCounts": {},
+  "strata": {
+    "intra/control/single": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "intra/control/mixed": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "intra/discount/single": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "intra/discount/mixed": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/control/single": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/control/mixed": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/discount/single": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    },
+    "inter/discount/mixed": {
+      "cases": 40,
+      "errors": 0,
+      "notes": 0,
+      "harnessErrors": 0
+    }
+  }
+}

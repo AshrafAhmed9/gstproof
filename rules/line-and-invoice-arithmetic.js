@@ -33,7 +33,11 @@ module.exports = {
       ['stateCess', 'totals.stateCess', 'IRP-2187'],
     ]) {
       const expected = sum(invoice.items, key === 'taxable' ? 'taxable' : key);
-      const result = finding({ ...this, id: ruleId }, field, expected, invoice.totals[key],
+      // Compare the same displayed currency units: unrounded 21.525 versus
+      // rounded 21.53 is not a reconciliation difference when both display
+      // as 21.53. Preserve the raw normalized sums for other calculations.
+      const actual = money(invoice.totals[key]);
+      const result = finding({ ...this, id: ruleId }, field, expected, actual,
         `Invoice ${key} total should equal the sum of the matching line values.`, { invoice });
       if (result) findings.push(result);
     }

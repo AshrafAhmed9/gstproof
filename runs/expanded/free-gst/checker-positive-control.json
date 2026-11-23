@@ -1,0 +1,15 @@
+{
+  "kind": "checker positive control: deliberately modified target output, not a target defect",
+  "sourceCase": "intra-control-single-exclusive-1",
+  "change": "Added 10 rupees to ValDtls.TotInvVal",
+  "findings": [
+    {
+      "ruleId": "IRP-2189",
+      "field": "ValDtls.TotInvVal",
+      "expected": 105,
+      "actual": 115,
+      "difference": 10,
+      "severity": "error"
+    }
+  ]
+}

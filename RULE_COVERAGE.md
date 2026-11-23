@@ -42,10 +42,10 @@ The rule also checks an adapter-provided expected POS independently of serialize
 
 The app-level rule for invoice discount calculation assumes the pre-supply discount is qualifying under CGST section 15(3)(a), as declared by adapter context. It does not distribute a mixed-rate invoice discount across lines without target-specific allocation evidence; no proportional allocator is active.
 
+Aggregate reconciliation compares header and line totals at the same paise precision shown in findings, so identical raw sub-paisa values do not become false one-paisa mismatches after one side is rounded. The app discount calculation likewise reports a one-paisa displayed difference as a rounding note and larger differences as errors; this is checker precision handling and does not predict portal acceptance.
+
 ## Inactive or partial rule modules
 
-- `rules/discount-double-count-app.js` is retained for reference but is not registered in `rules/index.js`; it produces no findings. The active app discount calculation rule is `GST-CALCULATION-AFTER-DISCOUNT`.
-- `rules/rounding-note.js` is a no-op module. Active arithmetic rules create their own rounding-note findings using the tolerance attached to each sourced validation; this module does not independently scan invoices.
 - App invoices with a mixed GST-rate header discount have their aggregate taxable value checked, but the tax-head expectation is skipped when no target-specific allocation is available.
 
 The offline state-code set and standard GST-rate list are snapshots in code, not downloaded at runtime. Review them against the cited portal sources before relying on a newer master revision.

@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "intra-control-single-exclusive-1",
+    "strata": "intra/control/single/exclusive",
+    "input": {
+      "caseId": "intra-control-single-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 0,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 0,
+          "AssAmt": 100,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 2.5,
+          "SgstAmt": 2.5,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 105
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 100,
+        "CgstVal": 2.5,
+        "SgstVal": 2.5,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 105
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "intra-control-single-inclusive-1",
+    "strata": "intra/control/single/inclusive",
+    "input": {
+      "caseId": "intra-control-single-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 0,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 0,
+          "AssAmt": 95.24,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 2.38,
+          "SgstAmt": 2.38,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 100
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 95.24,
+        "CgstVal": 2.38,
+        "SgstVal": 2.38,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 100
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "intra-control-mixed-exclusive-1",
+    "strata": "intra/control/mixed/exclusive",
+    "input": {
+      "caseId": "intra-control-mixed-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 0,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 0,
+          "AssAmt": 100,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 2.5,
+          "SgstAmt": 2.5,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 105
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 200,
+          "TotAmt": 200,
+          "Discount": 0,
+          "AssAmt": 200,
+          "GstRt": 18,
+          "IgstAmt": 0,
+          "CgstAmt": 18,
+          "SgstAmt": 18,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 236
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 300,
+        "CgstVal": 20.5,
+        "SgstVal": 20.5,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 341
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "intra-control-mixed-inclusive-1",
+    "strata": "intra/control/mixed/inclusive",
+    "input": {
+      "caseId": "intra-control-mixed-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 0,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 0,
+          "AssAmt": 95.24,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 2.38,
+          "SgstAmt": 2.38,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 100
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 169.492,
+          "TotAmt": 169.49,
+          "Discount": 0,
+          "AssAmt": 169.49,
+          "GstRt": 18,
+          "IgstAmt": 0,
+          "CgstAmt": 15.26,
+          "SgstAmt": 15.26,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 200.01
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 264.73,
+        "CgstVal": 17.64,
+        "SgstVal": 17.64,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": -0.01,
+        "TotInvVal": 300
+      }
+    },
+    "findings": [
+      {
+        "ruleId": "IRP-2234",
+        "field": "items[2].CgstAmt",
+        "expected": 15.25,
+        "actual": 15.26,
+        "difference": 0.01,
+        "severity": "rounding note"
+      },
+      {
+        "ruleId": "IRP-2234",
+        "field": "items[2].SgstAmt",
+        "expected": 15.25,
+        "actual": 15.26,
+        "difference": 0.01,
+        "severity": "rounding note"
+      }
+    ]
+  },
+  {
+    "id": "intra-discount-single-exclusive-1",
+    "strata": "intra/discount/single/exclusive",
+    "input": {
+      "caseId": "intra-discount-single-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 25,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 25,
+          "AssAmt": 75,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 1.88,
+          "SgstAmt": 1.88,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 78.76
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 75,
+        "CgstVal": 1.88,
+        "SgstVal": 1.88,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0.24,
+        "TotInvVal": 79
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "intra-discount-single-inclusive-1",
+    "strata": "intra/discount/single/inclusive",
+    "input": {
+      "caseId": "intra-discount-single-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 25,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 23.81,
+          "AssAmt": 71.43,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 1.79,
+          "SgstAmt": 1.79,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 75.01
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 71.43,
+        "CgstVal": 1.79,
+        "SgstVal": 1.79,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": -0.01,
+        "TotInvVal": 75
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "intra-discount-mixed-exclusive-1",
+    "strata": "intra/discount/mixed/exclusive",
+    "input": {
+      "caseId": "intra-discount-mixed-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 25,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 8.33,
+          "AssAmt": 91.67,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 2.29,
+          "SgstAmt": 2.29,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 96.25
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 200,
+          "TotAmt": 200,
+          "Discount": 16.67,
+          "AssAmt": 183.33,
+          "GstRt": 18,
+          "IgstAmt": 0,
+          "CgstAmt": 16.5,
+          "SgstAmt": 16.5,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 216.33
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 275,
+        "CgstVal": 18.79,
+        "SgstVal": 18.79,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0.42,
+        "TotInvVal": 313
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "intra-discount-mixed-inclusive-1",
+    "strata": "intra/discount/mixed/inclusive",
+    "input": {
+      "caseId": "intra-discount-mixed-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 25,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 7.94,
+          "AssAmt": 87.3,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 2.19,
+          "SgstAmt": 2.19,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 91.68
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 169.492,
+          "TotAmt": 169.49,
+          "Discount": 14.13,
+          "AssAmt": 155.36,
+          "GstRt": 18,
+          "IgstAmt": 0,
+          "CgstAmt": 13.98,
+          "SgstAmt": 13.98,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 183.32
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 242.66,
+        "CgstVal": 16.17,
+        "SgstVal": 16.17,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 275
+      }
+    },
+    "findings": [
+      {
+        "ruleId": "IRP-2234",
+        "field": "items[1].CgstAmt",
+        "expected": 2.18,
+        "actual": 2.19,
+        "difference": 0.01,
+        "severity": "rounding note"
+      },
+      {
+        "ruleId": "IRP-2234",
+        "field": "items[1].SgstAmt",
+        "expected": 2.18,
+        "actual": 2.19,
+        "difference": 0.01,
+        "severity": "rounding note"
+      }
+    ]
+  },
+  {
+    "id": "inter-control-single-exclusive-1",
+    "strata": "inter/control/single/exclusive",
+    "input": {
+      "caseId": "inter-control-single-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 0,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 0,
+          "AssAmt": 100,
+          "GstRt": 5,
+          "IgstAmt": 5,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 105
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 100,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 5,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 105
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "inter-control-single-inclusive-1",
+    "strata": "inter/control/single/inclusive",
+    "input": {
+      "caseId": "inter-control-single-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 0,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 0,
+          "AssAmt": 95.24,
+          "GstRt": 5,
+          "IgstAmt": 4.76,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 100
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 95.24,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 4.76,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 100
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "inter-control-mixed-exclusive-1",
+    "strata": "inter/control/mixed/exclusive",
+    "input": {
+      "caseId": "inter-control-mixed-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 0,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 0,
+          "AssAmt": 100,
+          "GstRt": 5,
+          "IgstAmt": 5,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 105
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 200,
+          "TotAmt": 200,
+          "Discount": 0,
+          "AssAmt": 200,
+          "GstRt": 18,
+          "IgstAmt": 36,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 236
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 300,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 41,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 341
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "inter-control-mixed-inclusive-1",
+    "strata": "inter/control/mixed/inclusive",
+    "input": {
+      "caseId": "inter-control-mixed-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 0,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 0,
+          "AssAmt": 95.24,
+          "GstRt": 5,
+          "IgstAmt": 4.76,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 100
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 169.492,
+          "TotAmt": 169.49,
+          "Discount": 0,
+          "AssAmt": 169.49,
+          "GstRt": 18,
+          "IgstAmt": 30.51,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 200
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 264.73,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 35.27,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 300
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "inter-discount-single-exclusive-1",
+    "strata": "inter/discount/single/exclusive",
+    "input": {
+      "caseId": "inter-discount-single-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 25,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 25,
+          "AssAmt": 75,
+          "GstRt": 5,
+          "IgstAmt": 3.75,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 78.75
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 75,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 3.75,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0.25,
+        "TotInvVal": 79
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "inter-discount-single-inclusive-1",
+    "strata": "inter/discount/single/inclusive",
+    "input": {
+      "caseId": "inter-discount-single-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 25,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 23.81,
+          "AssAmt": 71.43,
+          "GstRt": 5,
+          "IgstAmt": 3.57,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 75
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 71.43,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 3.57,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 75
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "inter-discount-mixed-exclusive-1",
+    "strata": "inter/discount/mixed/exclusive",
+    "input": {
+      "caseId": "inter-discount-mixed-exclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 25,
+      "taxInclusive": false,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 100,
+          "TotAmt": 100,
+          "Discount": 8.33,
+          "AssAmt": 91.67,
+          "GstRt": 5,
+          "IgstAmt": 4.58,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 96.25
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 200,
+          "TotAmt": 200,
+          "Discount": 16.67,
+          "AssAmt": 183.33,
+          "GstRt": 18,
+          "IgstAmt": 33,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 216.33
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 275,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 37.58,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0.42,
+        "TotInvVal": 313
+      }
+    },
+    "findings": []
+  },
+  {
+    "id": "inter-discount-mixed-inclusive-1",
+    "strata": "inter/discount/mixed/inclusive",
+    "input": {
+      "caseId": "inter-discount-mixed-inclusive-1",
+      "supplierState": "27",
+      "buyerState": "07",
+      "placeOfSupply": "07",
+      "invoiceDiscount": 25,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 100,
+          "gstRate": 5
+        },
+        {
+          "description": "Synthetic goods B",
+          "quantity": 1,
+          "rate": 200,
+          "gstRate": 18
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "07BCDEF1234F1ZV",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "07",
+        "Addr1": "456 Example Road",
+        "Loc": "Delhi",
+        "Pin": 110001,
+        "Stcd": "07"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 95.238,
+          "TotAmt": 95.24,
+          "Discount": 7.94,
+          "AssAmt": 87.3,
+          "GstRt": 5,
+          "IgstAmt": 4.37,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 91.67
+        },
+        {
+          "SlNo": "2",
+          "PrdDesc": "Synthetic goods B",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 169.492,
+          "TotAmt": 169.49,
+          "Discount": 14.13,
+          "AssAmt": 155.36,
+          "GstRt": 18,
+          "IgstAmt": 27.97,
+          "CgstAmt": 0,
+          "SgstAmt": 0,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 183.33
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 242.66,
+        "CgstVal": 0,
+        "SgstVal": 0,
+        "IgstVal": 32.34,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": 0,
+        "TotInvVal": 275
+      }
+    },
+    "findings": [
+      {
+        "ruleId": "IRP-2235",
+        "field": "items[2].IgstAmt",
+        "expected": 27.96,
+        "actual": 27.97,
+        "difference": 0.01,
+        "severity": "rounding note"
+      }
+    ]
+  },
+  {
+    "id": "intra-control-single-inclusive-6",
+    "strata": "intra/control/single/inclusive",
+    "input": {
+      "caseId": "intra-control-single-inclusive-6",
+      "supplierState": "27",
+      "buyerState": "27",
+      "placeOfSupply": "27",
+      "invoiceDiscount": 0,
+      "taxInclusive": true,
+      "items": [
+        {
+          "description": "Synthetic goods A",
+          "quantity": 1,
+          "rate": 185,
+          "gstRate": 5
+        }
+      ]
+    },
+    "document": {
+      "Version": "1.1",
+      "TranDtls": {
+        "TaxSch": "GST",
+        "SupTyp": "B2B",
+        "RegRev": "N",
+        "IgstOnIntra": "N"
+      },
+      "DocDtls": {
+        "Typ": "INV",
+        "No": "TEST-1",
+        "Dt": "20/11/2026"
+      },
+      "SellerDtls": {
+        "Gstin": "27ABCDE1234F1Z0",
+        "LglNm": "Synthetic Seller",
+        "Addr1": "123 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "BuyerDtls": {
+        "Gstin": "27BCDEF1234F1ZT",
+        "LglNm": "Synthetic Buyer",
+        "Pos": "27",
+        "Addr1": "456 Example Road",
+        "Loc": "Mumbai",
+        "Pin": 400001,
+        "Stcd": "27"
+      },
+      "ItemList": [
+        {
+          "SlNo": "1",
+          "PrdDesc": "Synthetic goods A",
+          "IsServc": "N",
+          "HsnCd": "8504",
+          "Qty": 1,
+          "Unit": "OTH",
+          "UnitPrice": 176.19,
+          "TotAmt": 176.19,
+          "Discount": 0,
+          "AssAmt": 176.19,
+          "GstRt": 5,
+          "IgstAmt": 0,
+          "CgstAmt": 4.41,
+          "SgstAmt": 4.41,
+          "CesRt": 0,
+          "CesAmt": 0,
+          "TotItemVal": 185.01
+        }
+      ],
+      "ValDtls": {
+        "AssVal": 176.19,
+        "CgstVal": 4.41,
+        "SgstVal": 4.41,
+        "IgstVal": 0,
+        "CesVal": 0,
+        "Discount": 0,
+        "OthChrg": 0,
+        "RndOffAmt": -0.01,
+        "TotInvVal": 185
+      }
+    },
+    "findings": [
+      {
+        "ruleId": "IRP-2234",
+        "field": "items[1].CgstAmt",
+        "expected": 4.4,
+        "actual": 4.41,
+        "difference": 0.01,
+        "severity": "rounding note"
+      },
+      {
+        "ruleId": "IRP-2234",
+        "field": "items[1].SgstAmt",
+        "expected": 4.4,
+        "actual": 4.41,
+        "difference": 0.01,
+        "severity": "rounding note"
+      }
+    ]
+  }
+]

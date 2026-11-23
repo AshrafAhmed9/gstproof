@@ -1,0 +1,3669 @@
+{
+  "target": "billy",
+  "pin": "2ea6f2780219aae71f30521e9ecf6ae1356ebb8d",
+  "counts": {
+    "cases": 600,
+    "errors": 0,
+    "roundingNotes": 177,
+    "casesWithErrors": 0,
+    "positiveControlsDetected": 600
+  },
+  "bulkCasesSha256": "c16922800d4a5b621d7ae55d209e3360bb5a04fb538d21f674ed8ea03ae20b5e",
+  "casesWithFindings": [
+    {
+      "caseId": "billy-67",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        }
+      ],
+      "native": {
+        "subtotal": 861,
+        "taxAmount": 43.05,
+        "cgstAmount": 21.525,
+        "sgstAmount": 21.525,
+        "igstAmount": 0,
+        "discountAmount": 0,
+        "total": 904.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 21.53,
+          "actual": 21.53,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 21.53,
+          "actual": 21.53,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-71",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 65
+        }
+      ],
+      "native": {
+        "subtotal": 65,
+        "taxAmount": 2.925,
+        "cgstAmount": 1.4625,
+        "sgstAmount": 1.4625,
+        "igstAmount": 0,
+        "discountAmount": 6.5,
+        "total": 61.425
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 61.43,
+          "actual": 61.43,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 1.47,
+          "actual": 1.46,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 1.47,
+          "actual": 1.46,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 61.44,
+          "actual": 61.43,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-73",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 139
+        }
+      ],
+      "native": {
+        "subtotal": 417,
+        "taxAmount": 18.765,
+        "cgstAmount": 9.3825,
+        "sgstAmount": 9.3825,
+        "igstAmount": 0,
+        "discountAmount": 41.7,
+        "total": 394.065
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 9.39,
+          "actual": 9.38,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 9.39,
+          "actual": 9.38,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 394.08,
+          "actual": 394.07,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-75",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 213
+        }
+      ],
+      "native": {
+        "subtotal": 213,
+        "taxAmount": 9.585,
+        "cgstAmount": 4.7925,
+        "sgstAmount": 4.7925,
+        "igstAmount": 0,
+        "discountAmount": 21.3,
+        "total": 201.285
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 4.8,
+          "actual": 4.79,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 4.8,
+          "actual": 4.79,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 201.3,
+          "actual": 201.29,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-77",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        }
+      ],
+      "native": {
+        "subtotal": 861,
+        "taxAmount": 38.745,
+        "cgstAmount": 19.3725,
+        "sgstAmount": 19.3725,
+        "igstAmount": 0,
+        "discountAmount": 86.1,
+        "total": 813.645
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 813.64,
+          "actual": 813.65,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-79",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 361
+        }
+      ],
+      "native": {
+        "subtotal": 361,
+        "taxAmount": 16.245,
+        "cgstAmount": 8.1225,
+        "sgstAmount": 8.1225,
+        "igstAmount": 0,
+        "discountAmount": 36.1,
+        "total": 341.145
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 8.13,
+          "actual": 8.12,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 8.13,
+          "actual": 8.12,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 341.16,
+          "actual": 341.15,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-87",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        },
+        {
+          "quantity": 4,
+          "rate": 360
+        }
+      ],
+      "native": {
+        "subtotal": 2301,
+        "taxAmount": 115.05,
+        "cgstAmount": 57.525,
+        "sgstAmount": 57.525,
+        "igstAmount": 0,
+        "discountAmount": 0,
+        "total": 2416.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 57.53,
+          "actual": 57.53,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 57.53,
+          "actual": 57.53,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-91",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 65
+        },
+        {
+          "quantity": 2,
+          "rate": 138
+        }
+      ],
+      "native": {
+        "subtotal": 341,
+        "taxAmount": 15.345,
+        "cgstAmount": 7.6725,
+        "sgstAmount": 7.6725,
+        "igstAmount": 0,
+        "discountAmount": 34.1,
+        "total": 322.245
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 7.68,
+          "actual": 7.67,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 7.68,
+          "actual": 7.67,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 322.26,
+          "actual": 322.25,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-92",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 102
+        },
+        {
+          "quantity": 3,
+          "rate": 175
+        }
+      ],
+      "native": {
+        "subtotal": 729,
+        "taxAmount": 32.805,
+        "cgstAmount": 16.4025,
+        "sgstAmount": 16.4025,
+        "igstAmount": 0,
+        "discountAmount": 72.9,
+        "total": 688.905
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 16.41,
+          "actual": 16.4,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 16.41,
+          "actual": 16.4,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 688.92,
+          "actual": 688.91,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-93",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 139
+        },
+        {
+          "quantity": 4,
+          "rate": 212
+        }
+      ],
+      "native": {
+        "subtotal": 1265,
+        "taxAmount": 56.925,
+        "cgstAmount": 28.4625,
+        "sgstAmount": 28.4625,
+        "igstAmount": 0,
+        "discountAmount": 126.5,
+        "total": 1195.425
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1195.43,
+          "actual": 1195.43,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 28.47,
+          "actual": 28.46,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 28.47,
+          "actual": 28.46,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1195.44,
+          "actual": 1195.43,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-94",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 176
+        },
+        {
+          "quantity": 1,
+          "rate": 249
+        }
+      ],
+      "native": {
+        "subtotal": 953,
+        "taxAmount": 42.885,
+        "cgstAmount": 21.4425,
+        "sgstAmount": 21.4425,
+        "igstAmount": 0,
+        "discountAmount": 95.3,
+        "total": 900.585
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 21.45,
+          "actual": 21.44,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 21.45,
+          "actual": 21.44,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 900.6,
+          "actual": 900.59,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-95",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 213
+        },
+        {
+          "quantity": 2,
+          "rate": 286
+        }
+      ],
+      "native": {
+        "subtotal": 785,
+        "taxAmount": 35.325,
+        "cgstAmount": 17.6625,
+        "sgstAmount": 17.6625,
+        "igstAmount": 0,
+        "discountAmount": 78.5,
+        "total": 741.825
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 17.67,
+          "actual": 17.66,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 17.67,
+          "actual": 17.66,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 741.84,
+          "actual": 741.83,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-96",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 250
+        },
+        {
+          "quantity": 3,
+          "rate": 323
+        }
+      ],
+      "native": {
+        "subtotal": 1469,
+        "taxAmount": 66.105,
+        "cgstAmount": 33.0525,
+        "sgstAmount": 33.0525,
+        "igstAmount": 0,
+        "discountAmount": 146.9,
+        "total": 1388.205
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1388.21,
+          "actual": 1388.21,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 33.06,
+          "actual": 33.05,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 33.06,
+          "actual": 33.05,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1388.22,
+          "actual": 1388.21,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-97",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        },
+        {
+          "quantity": 4,
+          "rate": 360
+        }
+      ],
+      "native": {
+        "subtotal": 2301,
+        "taxAmount": 103.545,
+        "cgstAmount": 51.7725,
+        "sgstAmount": 51.7725,
+        "igstAmount": 0,
+        "discountAmount": 230.1,
+        "total": 2174.445
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 51.78,
+          "actual": 51.77,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 51.78,
+          "actual": 51.77,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2174.46,
+          "actual": 2174.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-98",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 324
+        },
+        {
+          "quantity": 1,
+          "rate": 397
+        }
+      ],
+      "native": {
+        "subtotal": 1693,
+        "taxAmount": 76.185,
+        "cgstAmount": 38.0925,
+        "sgstAmount": 38.0925,
+        "igstAmount": 0,
+        "discountAmount": 169.3,
+        "total": 1599.885
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1599.89,
+          "actual": 1599.89,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 38.1,
+          "actual": 38.09,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 38.1,
+          "actual": 38.09,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1599.9,
+          "actual": 1599.89,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-99",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 361
+        },
+        {
+          "quantity": 2,
+          "rate": 434
+        }
+      ],
+      "native": {
+        "subtotal": 1229,
+        "taxAmount": 55.305,
+        "cgstAmount": 27.6525,
+        "sgstAmount": 27.6525,
+        "igstAmount": 0,
+        "discountAmount": 122.9,
+        "total": 1161.405
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 27.66,
+          "actual": 27.65,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 27.66,
+          "actual": 27.65,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1161.42,
+          "actual": 1161.41,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-100",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 398
+        },
+        {
+          "quantity": 3,
+          "rate": 471
+        }
+      ],
+      "native": {
+        "subtotal": 2209,
+        "taxAmount": 99.405,
+        "cgstAmount": 49.7025,
+        "sgstAmount": 49.7025,
+        "igstAmount": 0,
+        "discountAmount": 220.9,
+        "total": 2087.505
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2087.51,
+          "actual": 2087.51,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 49.71,
+          "actual": 49.7,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 49.71,
+          "actual": 49.7,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2087.52,
+          "actual": 2087.51,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-102",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 0,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 102
+        },
+        {
+          "quantity": 3,
+          "rate": 175
+        },
+        {
+          "quantity": 4,
+          "rate": 248
+        }
+      ],
+      "native": {
+        "subtotal": 1721,
+        "taxAmount": 86.05,
+        "cgstAmount": 43.025,
+        "sgstAmount": 43.025,
+        "igstAmount": 0,
+        "discountAmount": 0,
+        "total": 1807.05
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 43.03,
+          "actual": 43.03,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 43.03,
+          "actual": 43.03,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-111",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 65
+        },
+        {
+          "quantity": 2,
+          "rate": 138
+        },
+        {
+          "quantity": 3,
+          "rate": 211
+        }
+      ],
+      "native": {
+        "subtotal": 974,
+        "taxAmount": 43.83,
+        "cgstAmount": 21.915,
+        "sgstAmount": 21.915,
+        "igstAmount": 0,
+        "discountAmount": 97.4,
+        "total": 920.4300000000001
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 920.44,
+          "actual": 920.43,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 21.92,
+          "actual": 21.92,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 21.92,
+          "actual": 21.92,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-112",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 102
+        },
+        {
+          "quantity": 3,
+          "rate": 175
+        },
+        {
+          "quantity": 4,
+          "rate": 248
+        }
+      ],
+      "native": {
+        "subtotal": 1721,
+        "taxAmount": 77.445,
+        "cgstAmount": 38.7225,
+        "sgstAmount": 38.7225,
+        "igstAmount": 0,
+        "discountAmount": 172.1,
+        "total": 1626.345
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1626.34,
+          "actual": 1626.35,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-113",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 139
+        },
+        {
+          "quantity": 4,
+          "rate": 212
+        },
+        {
+          "quantity": 1,
+          "rate": 285
+        }
+      ],
+      "native": {
+        "subtotal": 1550,
+        "taxAmount": 69.75,
+        "cgstAmount": 34.875,
+        "sgstAmount": 34.875,
+        "igstAmount": 0,
+        "discountAmount": 155,
+        "total": 1464.75
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1464.76,
+          "actual": 1464.75,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 34.88,
+          "actual": 34.88,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 34.88,
+          "actual": 34.88,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-114",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 176
+        },
+        {
+          "quantity": 1,
+          "rate": 249
+        },
+        {
+          "quantity": 2,
+          "rate": 322
+        }
+      ],
+      "native": {
+        "subtotal": 1597,
+        "taxAmount": 71.865,
+        "cgstAmount": 35.9325,
+        "sgstAmount": 35.9325,
+        "igstAmount": 0,
+        "discountAmount": 159.7,
+        "total": 1509.165
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1509.16,
+          "actual": 1509.17,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-115",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 213
+        },
+        {
+          "quantity": 2,
+          "rate": 286
+        },
+        {
+          "quantity": 3,
+          "rate": 359
+        }
+      ],
+      "native": {
+        "subtotal": 1862,
+        "taxAmount": 83.79,
+        "cgstAmount": 41.895,
+        "sgstAmount": 41.895,
+        "igstAmount": 0,
+        "discountAmount": 186.2,
+        "total": 1759.59
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1759.6,
+          "actual": 1759.59,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-116",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 250
+        },
+        {
+          "quantity": 3,
+          "rate": 323
+        },
+        {
+          "quantity": 4,
+          "rate": 396
+        }
+      ],
+      "native": {
+        "subtotal": 3053,
+        "taxAmount": 137.385,
+        "cgstAmount": 68.6925,
+        "sgstAmount": 68.6925,
+        "igstAmount": 0,
+        "discountAmount": 305.3,
+        "total": 2885.085
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2885.09,
+          "actual": 2885.09,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2885.08,
+          "actual": 2885.09,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-117",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        },
+        {
+          "quantity": 4,
+          "rate": 360
+        },
+        {
+          "quantity": 1,
+          "rate": 433
+        }
+      ],
+      "native": {
+        "subtotal": 2734,
+        "taxAmount": 123.03,
+        "cgstAmount": 61.515,
+        "sgstAmount": 61.515,
+        "igstAmount": 0,
+        "discountAmount": 273.4,
+        "total": 2583.63
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2583.64,
+          "actual": 2583.63,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 61.52,
+          "actual": 61.52,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 61.52,
+          "actual": 61.52,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-118",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 324
+        },
+        {
+          "quantity": 1,
+          "rate": 397
+        },
+        {
+          "quantity": 2,
+          "rate": 470
+        }
+      ],
+      "native": {
+        "subtotal": 2633,
+        "taxAmount": 118.485,
+        "cgstAmount": 59.2425,
+        "sgstAmount": 59.2425,
+        "igstAmount": 0,
+        "discountAmount": 263.3,
+        "total": 2488.185
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2488.18,
+          "actual": 2488.19,
+          "difference": 0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 59.25,
+          "actual": 59.24,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 59.25,
+          "actual": 59.24,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2488.2,
+          "actual": 2488.19,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-119",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 361
+        },
+        {
+          "quantity": 2,
+          "rate": 434
+        },
+        {
+          "quantity": 3,
+          "rate": 507
+        }
+      ],
+      "native": {
+        "subtotal": 2750,
+        "taxAmount": 123.75,
+        "cgstAmount": 61.875,
+        "sgstAmount": 61.875,
+        "igstAmount": 0,
+        "discountAmount": 275,
+        "total": 2598.75
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2598.76,
+          "actual": 2598.75,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].CgstAmt",
+          "severity": "rounding note",
+          "expected": 61.88,
+          "actual": 61.88,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2234",
+          "field": "items[1].SgstAmt",
+          "severity": "rounding note",
+          "expected": 61.88,
+          "actual": 61.88,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-120",
+      "intra": true,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 398
+        },
+        {
+          "quantity": 3,
+          "rate": 471
+        },
+        {
+          "quantity": 4,
+          "rate": 544
+        }
+      ],
+      "native": {
+        "subtotal": 4385,
+        "taxAmount": 197.325,
+        "cgstAmount": 98.6625,
+        "sgstAmount": 98.6625,
+        "igstAmount": 0,
+        "discountAmount": 438.5,
+        "total": 4143.825
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 4143.83,
+          "actual": 4143.83,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 98.67,
+          "actual": 98.66,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 98.67,
+          "actual": 98.66,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 4143.84,
+          "actual": 4143.83,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-131",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 86
+        }
+      ],
+      "native": {
+        "subtotal": 86,
+        "taxAmount": 9.288,
+        "cgstAmount": 4.644,
+        "sgstAmount": 4.644,
+        "igstAmount": 0,
+        "discountAmount": 8.6,
+        "total": 86.688
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 86.68,
+          "actual": 86.69,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-132",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 123
+        }
+      ],
+      "native": {
+        "subtotal": 246,
+        "taxAmount": 26.568,
+        "cgstAmount": 13.284,
+        "sgstAmount": 13.284,
+        "igstAmount": 0,
+        "discountAmount": 24.6,
+        "total": 247.96800000000002
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 13.29,
+          "actual": 13.28,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 13.29,
+          "actual": 13.28,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 247.98,
+          "actual": 247.97,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-135",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 234
+        }
+      ],
+      "native": {
+        "subtotal": 234,
+        "taxAmount": 25.272,
+        "cgstAmount": 12.636,
+        "sgstAmount": 12.636,
+        "igstAmount": 0,
+        "discountAmount": 23.4,
+        "total": 235.87199999999999
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 235.88,
+          "actual": 235.87,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-137",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 308
+        }
+      ],
+      "native": {
+        "subtotal": 924,
+        "taxAmount": 99.792,
+        "cgstAmount": 49.896,
+        "sgstAmount": 49.896,
+        "igstAmount": 0,
+        "discountAmount": 92.4,
+        "total": 931.392
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 931.4,
+          "actual": 931.39,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-151",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 86
+        },
+        {
+          "quantity": 2,
+          "rate": 159
+        }
+      ],
+      "native": {
+        "subtotal": 404,
+        "taxAmount": 43.632000000000005,
+        "cgstAmount": 21.816000000000003,
+        "sgstAmount": 21.816000000000003,
+        "igstAmount": 0,
+        "discountAmount": 40.4,
+        "total": 407.232
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 407.24,
+          "actual": 407.23,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-152",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 123
+        },
+        {
+          "quantity": 3,
+          "rate": 196
+        }
+      ],
+      "native": {
+        "subtotal": 834,
+        "taxAmount": 90.072,
+        "cgstAmount": 45.036,
+        "sgstAmount": 45.036,
+        "igstAmount": 0,
+        "discountAmount": 83.4,
+        "total": 840.672
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 840.68,
+          "actual": 840.67,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-156",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 271
+        },
+        {
+          "quantity": 3,
+          "rate": 344
+        }
+      ],
+      "native": {
+        "subtotal": 1574,
+        "taxAmount": 169.99199999999996,
+        "cgstAmount": 84.99599999999998,
+        "sgstAmount": 84.99599999999998,
+        "igstAmount": 0,
+        "discountAmount": 157.4,
+        "total": 1586.5919999999999
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1586.6,
+          "actual": 1586.59,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-160",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 419
+        },
+        {
+          "quantity": 3,
+          "rate": 492
+        }
+      ],
+      "native": {
+        "subtotal": 2314,
+        "taxAmount": 249.91199999999998,
+        "cgstAmount": 124.95599999999999,
+        "sgstAmount": 124.95599999999999,
+        "igstAmount": 0,
+        "discountAmount": 231.4,
+        "total": 2332.5119999999997
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2332.52,
+          "actual": 2332.51,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-174",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 197
+        },
+        {
+          "quantity": 1,
+          "rate": 270
+        },
+        {
+          "quantity": 2,
+          "rate": 343
+        }
+      ],
+      "native": {
+        "subtotal": 1744,
+        "taxAmount": 188.35199999999998,
+        "cgstAmount": 94.17599999999999,
+        "sgstAmount": 94.17599999999999,
+        "igstAmount": 0,
+        "discountAmount": 174.4,
+        "total": 1757.9519999999998
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1757.96,
+          "actual": 1757.95,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-179",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 382
+        },
+        {
+          "quantity": 2,
+          "rate": 455
+        },
+        {
+          "quantity": 3,
+          "rate": 528
+        }
+      ],
+      "native": {
+        "subtotal": 2876,
+        "taxAmount": 310.608,
+        "cgstAmount": 155.304,
+        "sgstAmount": 155.304,
+        "igstAmount": 0,
+        "discountAmount": 287.6,
+        "total": 2899.0080000000003
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 155.31,
+          "actual": 155.3,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 155.31,
+          "actual": 155.3,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2899.02,
+          "actual": 2899.01,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-180",
+      "intra": true,
+      "rate": 12,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 419
+        },
+        {
+          "quantity": 3,
+          "rate": 492
+        },
+        {
+          "quantity": 4,
+          "rate": 565
+        }
+      ],
+      "native": {
+        "subtotal": 4574,
+        "taxAmount": 493.992,
+        "cgstAmount": 246.996,
+        "sgstAmount": 246.996,
+        "igstAmount": 0,
+        "discountAmount": 457.4,
+        "total": 4610.592000000001
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 4610.6,
+          "actual": 4610.59,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-191",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 104
+        }
+      ],
+      "native": {
+        "subtotal": 104,
+        "taxAmount": 16.848,
+        "cgstAmount": 8.424,
+        "sgstAmount": 8.424,
+        "igstAmount": 0,
+        "discountAmount": 10.4,
+        "total": 110.448
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 8.43,
+          "actual": 8.42,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 8.43,
+          "actual": 8.42,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 110.46,
+          "actual": 110.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-193",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 178
+        }
+      ],
+      "native": {
+        "subtotal": 534,
+        "taxAmount": 86.50800000000001,
+        "cgstAmount": 43.254000000000005,
+        "sgstAmount": 43.254000000000005,
+        "igstAmount": 0,
+        "discountAmount": 53.4,
+        "total": 567.1080000000001
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 43.26,
+          "actual": 43.25,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 43.26,
+          "actual": 43.25,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 567.12,
+          "actual": 567.11,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-200",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 437
+        }
+      ],
+      "native": {
+        "subtotal": 874,
+        "taxAmount": 141.58800000000002,
+        "cgstAmount": 70.79400000000001,
+        "sgstAmount": 70.79400000000001,
+        "igstAmount": 0,
+        "discountAmount": 87.4,
+        "total": 928.1880000000001
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 70.8,
+          "actual": 70.79,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 70.8,
+          "actual": 70.79,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 928.2,
+          "actual": 928.19,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-212",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 141
+        },
+        {
+          "quantity": 3,
+          "rate": 214
+        }
+      ],
+      "native": {
+        "subtotal": 924,
+        "taxAmount": 149.68800000000002,
+        "cgstAmount": 74.84400000000001,
+        "sgstAmount": 74.84400000000001,
+        "igstAmount": 0,
+        "discountAmount": 92.4,
+        "total": 981.288
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 74.85,
+          "actual": 74.84,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 74.85,
+          "actual": 74.84,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 981.3,
+          "actual": 981.29,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-216",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 289
+        },
+        {
+          "quantity": 3,
+          "rate": 362
+        }
+      ],
+      "native": {
+        "subtotal": 1664,
+        "taxAmount": 269.568,
+        "cgstAmount": 134.784,
+        "sgstAmount": 134.784,
+        "igstAmount": 0,
+        "discountAmount": 166.4,
+        "total": 1767.168
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 134.79,
+          "actual": 134.78,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 134.79,
+          "actual": 134.78,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1767.18,
+          "actual": 1767.17,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-217",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 326
+        },
+        {
+          "quantity": 4,
+          "rate": 399
+        }
+      ],
+      "native": {
+        "subtotal": 2574,
+        "taxAmount": 416.98799999999994,
+        "cgstAmount": 208.49399999999997,
+        "sgstAmount": 208.49399999999997,
+        "igstAmount": 0,
+        "discountAmount": 257.4,
+        "total": 2733.5879999999997
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 208.5,
+          "actual": 208.49,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 208.5,
+          "actual": 208.49,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2733.6,
+          "actual": 2733.59,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-219",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 400
+        },
+        {
+          "quantity": 2,
+          "rate": 473
+        }
+      ],
+      "native": {
+        "subtotal": 1346,
+        "taxAmount": 218.05200000000002,
+        "cgstAmount": 109.02600000000001,
+        "sgstAmount": 109.02600000000001,
+        "igstAmount": 0,
+        "discountAmount": 134.6,
+        "total": 1429.4520000000002
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1429.46,
+          "actual": 1429.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-220",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 437
+        },
+        {
+          "quantity": 3,
+          "rate": 510
+        }
+      ],
+      "native": {
+        "subtotal": 2404,
+        "taxAmount": 389.448,
+        "cgstAmount": 194.724,
+        "sgstAmount": 194.724,
+        "igstAmount": 0,
+        "discountAmount": 240.4,
+        "total": 2553.048
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 194.73,
+          "actual": 194.72,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 194.73,
+          "actual": 194.72,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2553.06,
+          "actual": 2553.05,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-235",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 252
+        },
+        {
+          "quantity": 2,
+          "rate": 325
+        },
+        {
+          "quantity": 3,
+          "rate": 398
+        }
+      ],
+      "native": {
+        "subtotal": 2096,
+        "taxAmount": 339.552,
+        "cgstAmount": 169.776,
+        "sgstAmount": 169.776,
+        "igstAmount": 0,
+        "discountAmount": 209.6,
+        "total": 2225.952
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2225.96,
+          "actual": 2225.95,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-236",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 289
+        },
+        {
+          "quantity": 3,
+          "rate": 362
+        },
+        {
+          "quantity": 4,
+          "rate": 435
+        }
+      ],
+      "native": {
+        "subtotal": 3404,
+        "taxAmount": 551.448,
+        "cgstAmount": 275.724,
+        "sgstAmount": 275.724,
+        "igstAmount": 0,
+        "discountAmount": 340.4,
+        "total": 3615.048
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 275.73,
+          "actual": 275.72,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 275.73,
+          "actual": 275.72,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3615.06,
+          "actual": 3615.05,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-237",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 326
+        },
+        {
+          "quantity": 4,
+          "rate": 399
+        },
+        {
+          "quantity": 1,
+          "rate": 472
+        }
+      ],
+      "native": {
+        "subtotal": 3046,
+        "taxAmount": 493.45200000000006,
+        "cgstAmount": 246.72600000000003,
+        "sgstAmount": 246.72600000000003,
+        "igstAmount": 0,
+        "discountAmount": 304.6,
+        "total": 3234.8520000000003
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3234.86,
+          "actual": 3234.85,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-238",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 363
+        },
+        {
+          "quantity": 1,
+          "rate": 436
+        },
+        {
+          "quantity": 2,
+          "rate": 509
+        }
+      ],
+      "native": {
+        "subtotal": 2906,
+        "taxAmount": 470.77200000000005,
+        "cgstAmount": 235.38600000000002,
+        "sgstAmount": 235.38600000000002,
+        "igstAmount": 0,
+        "discountAmount": 290.6,
+        "total": 3086.172
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3086.18,
+          "actual": 3086.17,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-239",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 400
+        },
+        {
+          "quantity": 2,
+          "rate": 473
+        },
+        {
+          "quantity": 3,
+          "rate": 546
+        }
+      ],
+      "native": {
+        "subtotal": 2984,
+        "taxAmount": 483.40799999999996,
+        "cgstAmount": 241.70399999999998,
+        "sgstAmount": 241.70399999999998,
+        "igstAmount": 0,
+        "discountAmount": 298.4,
+        "total": 3169.008
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 241.71,
+          "actual": 241.7,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 241.71,
+          "actual": 241.7,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3169.02,
+          "actual": 3169.01,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-240",
+      "intra": true,
+      "rate": 18,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 437
+        },
+        {
+          "quantity": 3,
+          "rate": 510
+        },
+        {
+          "quantity": 4,
+          "rate": 583
+        }
+      ],
+      "native": {
+        "subtotal": 4736,
+        "taxAmount": 767.232,
+        "cgstAmount": 383.616,
+        "sgstAmount": 383.616,
+        "igstAmount": 0,
+        "discountAmount": 473.6,
+        "total": 5029.632
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 5029.64,
+          "actual": 5029.63,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-251",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 134
+        }
+      ],
+      "native": {
+        "subtotal": 134,
+        "taxAmount": 33.768,
+        "cgstAmount": 16.884,
+        "sgstAmount": 16.884,
+        "igstAmount": 0,
+        "discountAmount": 13.4,
+        "total": 154.368
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 16.89,
+          "actual": 16.88,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 16.89,
+          "actual": 16.88,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 154.38,
+          "actual": 154.37,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-253",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 208
+        }
+      ],
+      "native": {
+        "subtotal": 624,
+        "taxAmount": 157.24800000000002,
+        "cgstAmount": 78.62400000000001,
+        "sgstAmount": 78.62400000000001,
+        "igstAmount": 0,
+        "discountAmount": 62.4,
+        "total": 718.8480000000001
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 78.63,
+          "actual": 78.62,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 78.63,
+          "actual": 78.62,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 718.86,
+          "actual": 718.85,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-260",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 467
+        }
+      ],
+      "native": {
+        "subtotal": 934,
+        "taxAmount": 235.368,
+        "cgstAmount": 117.684,
+        "sgstAmount": 117.684,
+        "igstAmount": 0,
+        "discountAmount": 93.4,
+        "total": 1075.968
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 117.69,
+          "actual": 117.68,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 117.69,
+          "actual": 117.68,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1075.98,
+          "actual": 1075.97,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-272",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 171
+        },
+        {
+          "quantity": 3,
+          "rate": 244
+        }
+      ],
+      "native": {
+        "subtotal": 1074,
+        "taxAmount": 270.64799999999997,
+        "cgstAmount": 135.32399999999998,
+        "sgstAmount": 135.32399999999998,
+        "igstAmount": 0,
+        "discountAmount": 107.4,
+        "total": 1237.248
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1237.24,
+          "actual": 1237.25,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-276",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 319
+        },
+        {
+          "quantity": 3,
+          "rate": 392
+        }
+      ],
+      "native": {
+        "subtotal": 1814,
+        "taxAmount": 457.12799999999993,
+        "cgstAmount": 228.56399999999996,
+        "sgstAmount": 228.56399999999996,
+        "igstAmount": 0,
+        "discountAmount": 181.4,
+        "total": 2089.728
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 228.57,
+          "actual": 228.56,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 228.57,
+          "actual": 228.56,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2089.74,
+          "actual": 2089.73,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-277",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 356
+        },
+        {
+          "quantity": 4,
+          "rate": 429
+        }
+      ],
+      "native": {
+        "subtotal": 2784,
+        "taxAmount": 701.568,
+        "cgstAmount": 350.784,
+        "sgstAmount": 350.784,
+        "igstAmount": 0,
+        "discountAmount": 278.4,
+        "total": 3207.1679999999997
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 350.79,
+          "actual": 350.78,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 350.79,
+          "actual": 350.78,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3207.18,
+          "actual": 3207.17,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-279",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 430
+        },
+        {
+          "quantity": 2,
+          "rate": 503
+        }
+      ],
+      "native": {
+        "subtotal": 1436,
+        "taxAmount": 361.87200000000007,
+        "cgstAmount": 180.93600000000004,
+        "sgstAmount": 180.93600000000004,
+        "igstAmount": 0,
+        "discountAmount": 143.6,
+        "total": 1654.2720000000002
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1654.28,
+          "actual": 1654.27,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-280",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 467
+        },
+        {
+          "quantity": 3,
+          "rate": 540
+        }
+      ],
+      "native": {
+        "subtotal": 2554,
+        "taxAmount": 643.608,
+        "cgstAmount": 321.804,
+        "sgstAmount": 321.804,
+        "igstAmount": 0,
+        "discountAmount": 255.4,
+        "total": 2942.2079999999996
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 321.81,
+          "actual": 321.8,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 321.81,
+          "actual": 321.8,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2942.22,
+          "actual": 2942.21,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-295",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 282
+        },
+        {
+          "quantity": 2,
+          "rate": 355
+        },
+        {
+          "quantity": 3,
+          "rate": 428
+        }
+      ],
+      "native": {
+        "subtotal": 2276,
+        "taxAmount": 573.552,
+        "cgstAmount": 286.776,
+        "sgstAmount": 286.776,
+        "igstAmount": 0,
+        "discountAmount": 227.6,
+        "total": 2621.952
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 286.77,
+          "actual": 286.78,
+          "difference": 0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 286.77,
+          "actual": 286.78,
+          "difference": 0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 2621.94,
+          "actual": 2621.95,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-296",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 319
+        },
+        {
+          "quantity": 3,
+          "rate": 392
+        },
+        {
+          "quantity": 4,
+          "rate": 465
+        }
+      ],
+      "native": {
+        "subtotal": 3674,
+        "taxAmount": 925.8480000000001,
+        "cgstAmount": 462.92400000000004,
+        "sgstAmount": 462.92400000000004,
+        "igstAmount": 0,
+        "discountAmount": 367.4,
+        "total": 4232.448
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 462.93,
+          "actual": 462.92,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 462.93,
+          "actual": 462.92,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 4232.46,
+          "actual": 4232.45,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-297",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 356
+        },
+        {
+          "quantity": 4,
+          "rate": 429
+        },
+        {
+          "quantity": 1,
+          "rate": 502
+        }
+      ],
+      "native": {
+        "subtotal": 3286,
+        "taxAmount": 828.072,
+        "cgstAmount": 414.036,
+        "sgstAmount": 414.036,
+        "igstAmount": 0,
+        "discountAmount": 328.6,
+        "total": 3785.472
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3785.48,
+          "actual": 3785.47,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-298",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 393
+        },
+        {
+          "quantity": 1,
+          "rate": 466
+        },
+        {
+          "quantity": 2,
+          "rate": 539
+        }
+      ],
+      "native": {
+        "subtotal": 3116,
+        "taxAmount": 785.232,
+        "cgstAmount": 392.616,
+        "sgstAmount": 392.616,
+        "igstAmount": 0,
+        "discountAmount": 311.6,
+        "total": 3589.632
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3589.64,
+          "actual": 3589.63,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-299",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 430
+        },
+        {
+          "quantity": 2,
+          "rate": 503
+        },
+        {
+          "quantity": 3,
+          "rate": 576
+        }
+      ],
+      "native": {
+        "subtotal": 3164,
+        "taxAmount": 797.328,
+        "cgstAmount": 398.664,
+        "sgstAmount": 398.664,
+        "igstAmount": 0,
+        "discountAmount": 316.4,
+        "total": 3644.928
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "severity": "rounding note",
+          "expected": 398.67,
+          "actual": 398.66,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "severity": "rounding note",
+          "expected": 398.67,
+          "actual": 398.66,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 3644.94,
+          "actual": 3644.93,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-300",
+      "intra": true,
+      "rate": 28,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 467
+        },
+        {
+          "quantity": 3,
+          "rate": 540
+        },
+        {
+          "quantity": 4,
+          "rate": 613
+        }
+      ],
+      "native": {
+        "subtotal": 5006,
+        "taxAmount": 1261.5119999999997,
+        "cgstAmount": 630.7559999999999,
+        "sgstAmount": 630.7559999999999,
+        "igstAmount": 0,
+        "discountAmount": 500.6,
+        "total": 5766.911999999999
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 5766.92,
+          "actual": 5766.91,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-371",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 65
+        }
+      ],
+      "native": {
+        "subtotal": 65,
+        "taxAmount": 2.925,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 2.925,
+        "discountAmount": 6.5,
+        "total": 61.425
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 61.43,
+          "actual": 61.43,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2235",
+          "field": "items[1].IgstAmt",
+          "severity": "rounding note",
+          "expected": 2.93,
+          "actual": 2.93,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-377",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 287
+        }
+      ],
+      "native": {
+        "subtotal": 861,
+        "taxAmount": 38.745,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 38.745,
+        "discountAmount": 86.1,
+        "total": 813.645
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 813.64,
+          "actual": 813.65,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-392",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 102
+        },
+        {
+          "quantity": 3,
+          "rate": 175
+        }
+      ],
+      "native": {
+        "subtotal": 729,
+        "taxAmount": 32.805,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 32.805,
+        "discountAmount": 72.9,
+        "total": 688.905
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2235",
+          "field": "items[1].IgstAmt",
+          "severity": "rounding note",
+          "expected": 32.81,
+          "actual": 32.81,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-393",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 3,
+          "rate": 139
+        },
+        {
+          "quantity": 4,
+          "rate": 212
+        }
+      ],
+      "native": {
+        "subtotal": 1265,
+        "taxAmount": 56.925,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 56.925,
+        "discountAmount": 126.5,
+        "total": 1195.425
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1195.43,
+          "actual": 1195.43,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2235",
+          "field": "items[1].IgstAmt",
+          "severity": "rounding note",
+          "expected": 56.93,
+          "actual": 56.93,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-394",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 176
+        },
+        {
+          "quantity": 1,
+          "rate": 249
+        }
+      ],
+      "native": {
+        "subtotal": 953,
+        "taxAmount": 42.885,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 42.885,
+        "discountAmount": 95.3,
+        "total": 900.585
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2235",
+          "field": "items[1].IgstAmt",
+          "severity": "rounding note",
+          "expected": 42.89,
+          "actual": 42.89,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-396",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 250
+        },
+        {
+          "quantity": 3,
+          "rate": 323
+        }
+      ],
+      "native": {
+        "subtotal": 1469,
+        "taxAmount": 66.105,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 66.105,
+        "discountAmount": 146.9,
+        "total": 1388.205
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1388.21,
+          "actual": 1388.21,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-398",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 324
+        },
+        {
+          "quantity": 1,
+          "rate": 397
+        }
+      ],
+      "native": {
+        "subtotal": 1693,
+        "taxAmount": 76.185,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 76.185,
+        "discountAmount": 169.3,
+        "total": 1599.885
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1599.89,
+          "actual": 1599.89,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-399",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 1,
+          "rate": 361
+        },
+        {
+          "quantity": 2,
+          "rate": 434
+        }
+      ],
+      "native": {
+        "subtotal": 1229,
+        "taxAmount": 55.305,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 55.305,
+        "discountAmount": 122.9,
+        "total": 1161.405
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1161.41,
+          "actual": 1161.41,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2235",
+          "field": "items[1].IgstAmt",
+          "severity": "rounding note",
+          "expected": 55.31,
+          "actual": 55.31,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-400",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 398
+        },
+        {
+          "quantity": 3,
+          "rate": 471
+        }
+      ],
+      "native": {
+        "subtotal": 2209,
+        "taxAmount": 99.405,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 99.405,
+        "discountAmount": 220.9,
+        "total": 2087.505
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2087.51,
+          "actual": 2087.51,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-412",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 102
+        },
+        {
+          "quantity": 3,
+          "rate": 175
+        },
+        {
+          "quantity": 4,
+          "rate": 248
+        }
+      ],
+      "native": {
+        "subtotal": 1721,
+        "taxAmount": 77.445,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 77.445,
+        "discountAmount": 172.1,
+        "total": 1626.345
+      },
+      "findings": [
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1626.34,
+          "actual": 1626.35,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-414",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 176
+        },
+        {
+          "quantity": 1,
+          "rate": 249
+        },
+        {
+          "quantity": 2,
+          "rate": 322
+        }
+      ],
+      "native": {
+        "subtotal": 1597,
+        "taxAmount": 71.865,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 71.865,
+        "discountAmount": 159.7,
+        "total": 1509.165
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 1509.17,
+          "actual": 1509.17,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "severity": "rounding note",
+          "expected": 1509.16,
+          "actual": 1509.17,
+          "difference": 0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-416",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 250
+        },
+        {
+          "quantity": 3,
+          "rate": 323
+        },
+        {
+          "quantity": 4,
+          "rate": 396
+        }
+      ],
+      "native": {
+        "subtotal": 3053,
+        "taxAmount": 137.385,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 137.385,
+        "discountAmount": 305.3,
+        "total": 2885.085
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2885.09,
+          "actual": 2885.09,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-418",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 4,
+          "rate": 324
+        },
+        {
+          "quantity": 1,
+          "rate": 397
+        },
+        {
+          "quantity": 2,
+          "rate": 470
+        }
+      ],
+      "native": {
+        "subtotal": 2633,
+        "taxAmount": 118.485,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 118.485,
+        "discountAmount": 263.3,
+        "total": 2488.185
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 2488.19,
+          "actual": 2488.19,
+          "difference": -0.01
+        }
+      ]
+    },
+    {
+      "caseId": "billy-420",
+      "intra": false,
+      "rate": 5,
+      "discountRate": 10,
+      "items": [
+        {
+          "quantity": 2,
+          "rate": 398
+        },
+        {
+          "quantity": 3,
+          "rate": 471
+        },
+        {
+          "quantity": 4,
+          "rate": 544
+        }
+      ],
+      "native": {
+        "subtotal": 4385,
+        "taxAmount": 197.325,
+        "cgstAmount": 0,
+        "sgstAmount": 0,
+        "igstAmount": 197.325,
+        "discountAmount": 438.5,
+        "total": 4143.825
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "severity": "rounding note",
+          "expected": 4143.83,
+          "actual": 4143.83,
+          "difference": -0.01
+        },
+        {
+          "ruleId": "IRP-2235",
+          "field": "items[1].IgstAmt",
+          "severity": "rounding note",
+          "expected": 197.33,
+          "actual": 197.33,
+          "difference": -0.01
+        }
+      ]
+    }
+  ]
+}

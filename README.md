@@ -1,20 +1,28 @@
 # GSTProof
 
-Feed GSTProof an e-invoice file or connect an adapter to billing code. It checks supported GST rules, shows the field and expected and actual values, and can save a test that reruns a detected case.
+A synthetic Rsam invoice for ₹1,000 with a ₹100 pre-supply discount and 18% GST totalled ₹1,080; GSTProof found that the expected total was ₹1,062. [Saved run](runs/probe-exit/rsam/run.json).
 
-GSTProof runs locally on synthetic inputs. It does not contact an IRP or establish that a portal accepted or rejected an invoice. See [rule coverage and limits](RULE_COVERAGE.md) before relying on a result.
+GSTProof checks supported e-invoice JSON and billing adapters, shows expected and actual values with rule sources, and can generate a test for a saved finding.
 
 ## Try it
 
 Open the [browser demo](https://gstproof.smallsnipe8.chatgpt.site/) to check JSON locally or try the synthetic samples. Invoice JSON stays in the browser.
 
-From this project directory, with Node.js 22 or later:
+From this project directory, with Node.js 20 or later for `check-json` (use Node.js 22 or later for the full adapter suite):
 
 ```sh
 node src/cli.js check-json samples/twinntechies.json
 ```
 
-The command prints JSON findings and exits with status `1` because the sample contains errors. Its `ValDtls.TotInvVal` is ₹1,062; the checker expects ₹962 under IRP rule 2189 because the invoice-level discount is also present. [Saved target run](runs/probe-exit/twinntechies-2189/run.json). The repeated-discount finding is a second description of the same inconsistency, not a second monetary loss.
+The command prints a concise summary and exits with status `1` because the sample contains errors. Add `--json` for the full machine-readable run; `--out <directory>` saves the same JSON and a Markdown report. Its `ValDtls.TotInvVal` is ₹1,062; the checker expects ₹962 under IRP rule 2189 because the invoice-level discount is also present. [Saved target run](runs/probe-exit/twinntechies-2189/run.json). The repeated-discount finding is a second description of the same inconsistency, not a second monetary loss.
+
+For independently known transaction context, pass the original place of supply explicitly:
+
+```sh
+node src/cli.js check-json samples/place-of-supply.json --expected-pos 29
+```
+
+Without that context, the JSON alone cannot establish that an internally consistent place of supply was changed. `--expected-pos` accepts two-digit state and territory codes 01–38, 96 and 97.
 
 ## Examples from pinned targets
 
@@ -31,9 +39,22 @@ These are individual synthetic cases, not estimates of how often an app fails. T
 
 Additional bounded runs, target versions, limitations and rounding notes are in the [target inventory](runs/targets/INVENTORY.md). A clean sample is not a guarantee for other invoices. GSTProof itself produced a false positive on a valid line discount; the [original](runs/targets/simple-line-discount-control.json) and [corrected rerun](runs/targets/simple-line-discount-after-fix.json) are retained.
 
+## Expanded synthetic runs
+
+These fixed matrices exercise pinned target code with synthetic inputs. Counts describe these cases only; they are not failure rates or portal-acceptance tests.
+
+| Target | Cases and current checker result | Coverage and limits |
+| --- | --- | --- |
+| [Free-GST-Billing-Software](runs/expanded/free-gst/SUMMARY.md) | 320; 0 cases with errors, 50 with rounding notes | Native totals and e-invoice generation; inter- and intrastate, fixed pre-GST invoice discount, single and mixed rates, tax-inclusive and exclusive prices. No per-line or percentage discount, cess or portal call. |
+| [India Compliance](runs/expanded/india-compliance/SUMMARY.md) | 320; 0 cases with errors or notes | Native generator exports synthetic, precomputed tax and net amounts across supply contexts and single or mixed rates. It does not test ERPNext discount calculation; site services were mocked. |
+| [Technodweep GST Invoice](runs/expanded/technodweep/summary.md) | 600; 0 errors, 46 rounding notes | Native browser handler with a form shim, inter- and intrastate branches, and one to three lines. It has no native discount input or mixed-rate calculation in the tested path. |
+| [Billy](runs/expanded/billy/summary.md) | 600; 0 errors, 177 rounding notes | Native calculations with zero or 10% discount, both supplied tax-head contexts and one to three lines. It has one invoice-wide rate; the adapter chooses tax heads, so mixed rates and independent place-of-supply selection are not tested. |
+
+The expanded runs also include **injected** checker controls, separate from target results: altered line totals were detected in 600 of 600 cases for each of Billy and Technodweep; separate altered-total controls were detected for Free-GST and India Compliance. The [Billy baseline](runs/expanded/billy/baseline.json) preserves checker false positives caused by comparing rounded and unrounded amounts; the [corrected rerun](runs/expanded/billy/current.json) has none. A separate [native presentation check](runs/expanded/billy/presentation.json) found a ₹0.01 difference between Billy's displayed total and the sum of its displayed components in eight cases. These bounded results do not establish an overall defect rate.
+
 ## What the checker does
 
-For a supported JSON file, GSTProof checks offline arithmetic and consistency rules and links findings to their sources. Some checks need context that cannot be inferred from the exported JSON, such as the intended place of supply. A result only covers the rules and fields listed in [rule coverage](RULE_COVERAGE.md); it is not tax advice or complete IRP validation.
+GSTProof does not contact an IRP or establish that a portal accepted or rejected an invoice. For a supported JSON file, GSTProof checks offline arithmetic and consistency rules and links findings to their sources. Some checks need context that cannot be inferred from the exported JSON, such as the intended place of supply. A result only covers the rules and fields listed in [rule coverage](RULE_COVERAGE.md); it is not tax advice or complete IRP validation.
 
 The browser demo in `demo/` processes JSON locally. It includes a clean sample, the repeated-discount sample and a place-of-supply sample. The place-of-supply check needs an independently supplied expected state; the exported JSON alone cannot establish that intent. The public demo runs the checker in the browser; an internally consistent change to place of supply requires independent transaction context to detect.
 

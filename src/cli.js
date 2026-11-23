@@ -14,7 +14,7 @@ function parseFlags(args) {
     const value = args[index];
     if (!value.startsWith('--')) continue;
     const key = value.slice(2);
-    if (key === 'html') values.html = true;
+    if (key === 'html' || key === 'json') values[key] = true;
     else if (key === 'help') values.help = true;
     else if (args[index + 1] && !args[index + 1].startsWith('--')) values[key] = args[++index];
     else throw new Error(`Missing value for --${key}`);
@@ -76,17 +76,22 @@ async function checkWithAdapter(flags) {
   process.exitCode = run.summary.errors > 0 ? 1 : 0;
 }
 
-function checkJson(file, outDir) {
+function checkJson(file, flags) {
+  const expectedPos = flags['expected-pos'];
+  if (expectedPos !== undefined && !/^(0[1-9]|[12][0-9]|3[0-8]|96|97)$/.test(expectedPos)) {
+    throw new Error('--expected-pos must be a two-digit state or territory code (01–38, 96 or 97).');
+  }
   const input = JSON.parse(fs.readFileSync(file, 'utf8'));
   const payload = input?.doc && !input?.ItemList ? input.doc : input;
   validateCheckJsonPayload(payload);
-  const checked = checkInvoice(payload, { source: path.resolve(file) });
+  const checked = checkInvoice(payload, { source: path.resolve(file), expectedPlaceOfSupply: expectedPos });
   const rows = [{ caseId: path.basename(file), input: payload, invoice: checked.invoice, findings: checked.findings }];
   addFindingIds(rows);
   const run = { tool: 'gstproof', adapter: null, inputFile: path.resolve(file), pin: null, seed: null,
     cases: rows, summary: summarize(rows) };
-  if (outDir) saveRun(run, outDir);
-  process.stdout.write(asJson(run));
+  if (expectedPos !== undefined) run.expectedPlaceOfSupply = expectedPos;
+  if (flags.out) saveRun(run, flags.out);
+  process.stdout.write(flags.json ? asJson(run) : asText(run));
   process.exitCode = run.summary.errors > 0 ? 1 : 0;
 }
 
@@ -111,6 +116,21 @@ function saveRun(run, outDir) {
   fs.mkdirSync(directory, { recursive: true });
   fs.writeFileSync(path.join(directory, 'run.json'), asJson(run));
   fs.writeFileSync(path.join(directory, 'report.md'), asMarkdown(run));
+}
+
+function asText(run) {
+  const lines = [`GSTProof: ${run.summary.errors} findings above tolerance, ${run.summary.roundingNotes} rounding notes`];
+  const format = (value, field) => {
+    if (value == null) return '—';
+    if (typeof value !== 'number') return Array.isArray(value) ? value.join(', ') : String(value);
+    if (/\.(Qty|GstRt)$/.test(field)) return `${value}${field.endsWith('.GstRt') ? '%' : ''}`;
+    return `₹${value.toFixed(2)}`;
+  };
+  for (const finding of run.cases.flatMap((row) => row.findings)) {
+    lines.push(`\n${finding.severity.toUpperCase()} · ${finding.ruleId} · ${finding.field}`,
+      finding.message, `  Expected: ${format(finding.expected, finding.field)}  Actual: ${format(finding.actual, finding.field)}  Delta: ${format(finding.difference, finding.field)}`);
+  }
+  return lines.join('\n') + '\n';
 }
 
 function printSummary(run) {
@@ -254,7 +274,7 @@ const inputName = ${JSON.stringify(inputName)};
 
 test(${JSON.stringify(`stored-input detection replay for ${inputName}: ${ruleId} at ${field} (finding ${id})`)}, () => {
   const source = 'stored input replay: ' + inputName;
-  const result = checkInvoice(invoice, { source });
+  const result = checkInvoice(invoice, { source, expectedPlaceOfSupply: ${JSON.stringify(run.expectedPlaceOfSupply ?? null)} });
   const found = result.findings.some((finding) => finding.ruleId === targetRule
     && finding.field === targetField && finding.severity === 'error');
   assert.equal(found, true, caseId + ': original ' + targetRule + ' finding at ' + targetField + ' was not detected');
@@ -279,7 +299,7 @@ function parseCount(value) {
 function help() {
   process.stdout.write('GSTProof local invoice checker\n\n'
     + '  node src/cli.js check --adapter adapters/rsam.js --cases 5000 --seed 1 --out runs/rsam\n'
-    + '  node src/cli.js check-json path/to/einvoice.json\n'
+    + '  node src/cli.js check-json path/to/einvoice.json [--json] [--expected-pos 29] [--out directory]\n'
     + '  node src/cli.js repro runs/rsam --finding finding-00001\n'
     + '  node src/cli.js report runs/rsam --html\n');
 }
@@ -292,7 +312,7 @@ async function main(argv) {
   if (command === 'check') return checkWithAdapter(flags);
   if (command === 'check-json') {
     if (!args[0] || args[0].startsWith('--')) throw new Error('check-json requires a JSON file path');
-    return checkJson(args[0], flags.out);
+    return checkJson(args[0], flags);
   }
   if (command === 'repro') {
     if (!args[0] || !flags.finding) throw new Error('repro requires a run directory and --finding <id>');

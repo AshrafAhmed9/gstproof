@@ -2,6 +2,7 @@
 const input = document.querySelector('#json');
 const output = document.querySelector('#output');
 const contextBox = document.querySelector('#context');
+const inputSource = document.querySelector('#input-source');
 let trustedContext = null;
 let inputVersion = 0;
 function el(tag, text, className) { const e = document.createElement(tag); if (text != null) e.textContent = text; if (className) e.className = className; return e; }
@@ -42,12 +43,15 @@ function check() {
   } catch (error) { message(error instanceof SyntaxError ? `Invalid JSON: ${error.message}` : `Could not check this invoice: ${error.message}`); }
 }
 function resetContext() { trustedContext=null; contextBox.hidden=true; }
-input.addEventListener('input', () => { inputVersion += 1; resetContext(); });
+input.addEventListener('input', () => { inputVersion += 1; inputSource.textContent = 'Your pasted or edited JSON'; resetContext(); });
 document.querySelector('#check').addEventListener('click', () => { inputVersion += 1; check(); });
-document.querySelector('#clear').addEventListener('click',()=>{inputVersion += 1;input.value='';resetContext();message('Paste or choose an invoice to start.',false);input.focus();});
-for (const button of document.querySelectorAll('[data-sample]')) button.addEventListener('click',()=>{inputVersion += 1;const name=button.dataset.sample;input.value=JSON.stringify(GSTProofSamples[name],null,2);trustedContext=name==='place-of-supply'?{expectedPlaceOfSupply:'29'}:null;contextBox.hidden=!trustedContext;check();});
-async function readFile(file) { if (!file) return; const version = ++inputVersion; resetContext(); try { const text = await file.text(); if (version !== inputVersion) return; input.value=text; check(); } catch { if (version === inputVersion) message('Could not read the selected file.'); } }
+document.querySelector('#clear').addEventListener('click',()=>{inputVersion += 1;input.value='';inputSource.textContent='No invoice selected';resetContext();message('Paste or choose an invoice to start.',false);input.focus();});
+for (const button of document.querySelectorAll('[data-sample]')) button.addEventListener('click',()=>{inputVersion += 1;const name=button.dataset.sample;inputSource.textContent=`Synthetic example: ${button.textContent.toLowerCase()}`;input.value=JSON.stringify(GSTProofSamples[name],null,2);trustedContext=name==='place-of-supply'?{expectedPlaceOfSupply:'29'}:null;contextBox.hidden=!trustedContext;check();});
+async function readFile(file) { if (!file) return; const version = ++inputVersion; resetContext(); try { const text = await file.text(); if (version !== inputVersion) return; input.value=text; inputSource.textContent='Your selected file'; check(); } catch { if (version === inputVersion) message('Could not read the selected file.'); } }
 document.querySelector('#file').addEventListener('change',e=>{readFile(e.target.files[0]);e.target.value='';});
 for (const type of ['dragenter','dragover']) input.addEventListener(type,e=>{e.preventDefault();input.classList.add('drag');});
 for (const type of ['dragleave','drop']) input.addEventListener(type,e=>{e.preventDefault();input.classList.remove('drag');});
 input.addEventListener('drop',e=>readFile(e.dataTransfer.files[0]));
+
+// Start with the synthetic repeated-discount example; later input replaces it.
+document.querySelector('[data-sample=twinntechies]').click();
