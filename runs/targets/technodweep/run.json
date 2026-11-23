@@ -1,0 +1,1906 @@
+{
+  "tool": "gstproof",
+  "adapter": "Technodweep GST Invoice",
+  "adapterFile": "adapters/technodweep.js",
+  "pin": "dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6",
+  "seed": 1,
+  "cases": [
+    {
+      "caseId": "seed-1",
+      "input": {
+        "caseId": "seed-1",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1139,
+            "gross": 1139,
+            "gstRate": 0,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1139,
+            "discount": 0,
+            "taxable": 1139,
+            "taxRate": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1139
+          }
+        ],
+        "totals": {
+          "taxable": 1139,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1139
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-2",
+      "input": {
+        "caseId": "seed-2",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 87,
+            "gross": 87,
+            "gstRate": 18,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 87,
+            "discount": 0,
+            "taxable": 87,
+            "taxRate": 18,
+            "cgst": 7.83,
+            "sgst": 7.83,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 102.66
+          }
+        ],
+        "totals": {
+          "taxable": 87,
+          "cgst": 7.83,
+          "sgst": 7.83,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 102.66
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-3",
+      "input": {
+        "caseId": "seed-3",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 76,
+            "gross": 304,
+            "gstRate": 0,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 76,
+            "discount": 0,
+            "taxable": 76,
+            "taxRate": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 76
+          }
+        ],
+        "totals": {
+          "taxable": 76,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 76
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-4",
+      "input": {
+        "caseId": "seed-4",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1133,
+            "gross": 1133,
+            "gstRate": 18,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1133,
+            "discount": 0,
+            "taxable": 1133,
+            "taxRate": 18,
+            "cgst": 101.97,
+            "sgst": 101.97,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1336.94
+          }
+        ],
+        "totals": {
+          "taxable": 1133,
+          "cgst": 101.97,
+          "sgst": 101.97,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1336.94
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-5",
+      "input": {
+        "caseId": "seed-5",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1648,
+            "gross": 1648,
+            "gstRate": 18,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1648,
+            "discount": 0,
+            "taxable": 1648,
+            "taxRate": 18,
+            "cgst": 148.32,
+            "sgst": 148.32,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1944.64
+          }
+        ],
+        "totals": {
+          "taxable": 1648,
+          "cgst": 148.32,
+          "sgst": 148.32,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1944.64
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-6",
+      "input": {
+        "caseId": "seed-6",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1561,
+            "gross": 1561,
+            "gstRate": 0,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1561,
+            "discount": 0,
+            "taxable": 1561,
+            "taxRate": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1561
+          }
+        ],
+        "totals": {
+          "taxable": 1561,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1561
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-7",
+      "input": {
+        "caseId": "seed-7",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 994,
+            "gross": 3976,
+            "gstRate": 28,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 994,
+            "discount": 0,
+            "taxable": 994,
+            "taxRate": 28,
+            "cgst": 139.16,
+            "sgst": 139.16,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1272.32
+          }
+        ],
+        "totals": {
+          "taxable": 994,
+          "cgst": 139.16,
+          "sgst": 139.16,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1272.32
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-8",
+      "input": {
+        "caseId": "seed-8",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 306,
+            "gross": 1224,
+            "gstRate": 0,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 306,
+            "discount": 0,
+            "taxable": 306,
+            "taxRate": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 306
+          }
+        ],
+        "totals": {
+          "taxable": 306,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 306
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-9",
+      "input": {
+        "caseId": "seed-9",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1701,
+            "gross": 6804,
+            "gstRate": 12,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1701,
+            "discount": 0,
+            "taxable": 1701,
+            "taxRate": 12,
+            "cgst": 102.06,
+            "sgst": 102.06,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1905.12
+          }
+        ],
+        "totals": {
+          "taxable": 1701,
+          "cgst": 102.06,
+          "sgst": 102.06,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1905.12
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-10",
+      "input": {
+        "caseId": "seed-10",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1737,
+            "gross": 1737,
+            "gstRate": 18,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1737,
+            "discount": 0,
+            "taxable": 1737,
+            "taxRate": 18,
+            "cgst": 156.33,
+            "sgst": 156.33,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 2049.66
+          }
+        ],
+        "totals": {
+          "taxable": 1737,
+          "cgst": 156.33,
+          "sgst": 156.33,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 2049.66
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-11",
+      "input": {
+        "caseId": "seed-11",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 568,
+            "gross": 2272,
+            "gstRate": 18,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 568,
+            "discount": 0,
+            "taxable": 568,
+            "taxRate": 18,
+            "cgst": 51.12,
+            "sgst": 51.12,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 670.24
+          }
+        ],
+        "totals": {
+          "taxable": 568,
+          "cgst": 51.12,
+          "sgst": 51.12,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 670.24
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-12",
+      "input": {
+        "caseId": "seed-12",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1485,
+            "gross": 4455,
+            "gstRate": 5,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1485,
+            "discount": 0,
+            "taxable": 1485,
+            "taxRate": 5,
+            "cgst": 37.13,
+            "sgst": 37.13,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1559.25
+          }
+        ],
+        "totals": {
+          "taxable": 1485,
+          "cgst": 37.13,
+          "sgst": 37.13,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1559.25
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "expected": 1559.26,
+          "actual": 1559.25,
+          "difference": -0.01,
+          "tolerance": 1,
+          "severity": "rounding note",
+          "message": "Line total should equal taxable value, tax, cess and line other charges.",
+          "rule": "Line components and invoice component totals reconcile to their reported amounts.",
+          "source": "https://einvoice6.gst.gov.in/content/validation-rules/ (rules 2182–2187, 2194)",
+          "invoice": {
+            "kind": "invoice",
+            "format": "adapter",
+            "supplierState": "27",
+            "supplierGstin": "",
+            "buyerState": "27",
+            "buyerGstin": "",
+            "placeOfSupply": "27",
+            "expectedPlaceOfSupply": "27",
+            "igstOnIntra": false,
+            "supplyType": "",
+            "reverseCharge": false,
+            "documentType": "INV",
+            "documentDate": "",
+            "items": [
+              {
+                "lineNo": "1",
+                "quantity": null,
+                "unit": "",
+                "gross": 1485,
+                "discount": 0,
+                "taxable": 1485,
+                "taxRate": 5,
+                "cgst": 37.13,
+                "sgst": 37.13,
+                "igst": 0,
+                "cess": 0,
+                "cessAdValorem": 0,
+                "cessNonAdValorem": 0,
+                "stateCess": 0,
+                "stateCessAdValorem": 0,
+                "stateCessNonAdValorem": 0,
+                "cessRate": 0,
+                "stateCessRate": 0,
+                "otherCharges": 0,
+                "total": 1559.25
+              }
+            ],
+            "totals": {
+              "taxable": 1485,
+              "cgst": 37.13,
+              "sgst": 37.13,
+              "igst": 0,
+              "cess": 0,
+              "stateCess": 0,
+              "discount": 0,
+              "otherCharges": 0,
+              "roundOff": 0,
+              "total": 1559.25
+            },
+            "discount": {
+              "amount": 0,
+              "treatment": "pre-supply",
+              "recordedOnInvoice": true
+            },
+            "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+          },
+          "minimalInvoice": {
+            "items": [
+              {
+                "lineNo": "1",
+                "taxable": 1485,
+                "cgst": 37.13,
+                "sgst": 37.13,
+                "igst": 0,
+                "cess": 0,
+                "stateCess": 0,
+                "otherCharges": 0,
+                "total": 1559.25
+              }
+            ]
+          },
+          "id": "finding-00001"
+        }
+      ]
+    },
+    {
+      "caseId": "seed-13",
+      "input": {
+        "caseId": "seed-13",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1250,
+            "gross": 5000,
+            "gstRate": 12,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1250,
+            "discount": 0,
+            "taxable": 1250,
+            "taxRate": 12,
+            "cgst": 75,
+            "sgst": 75,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1400
+          }
+        ],
+        "totals": {
+          "taxable": 1250,
+          "cgst": 75,
+          "sgst": 75,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1400
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-14",
+      "input": {
+        "caseId": "seed-14",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1931,
+            "gross": 5793,
+            "gstRate": 0,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1931,
+            "discount": 0,
+            "taxable": 1931,
+            "taxRate": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1931
+          }
+        ],
+        "totals": {
+          "taxable": 1931,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1931
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-15",
+      "input": {
+        "caseId": "seed-15",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1363,
+            "gross": 4089,
+            "gstRate": 5,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1363,
+            "discount": 0,
+            "taxable": 1363,
+            "taxRate": 5,
+            "cgst": 34.08,
+            "sgst": 34.08,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1431.15
+          }
+        ],
+        "totals": {
+          "taxable": 1363,
+          "cgst": 34.08,
+          "sgst": 34.08,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1431.15
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2194",
+          "field": "items[1].total",
+          "expected": 1431.16,
+          "actual": 1431.15,
+          "difference": -0.01,
+          "tolerance": 1,
+          "severity": "rounding note",
+          "message": "Line total should equal taxable value, tax, cess and line other charges.",
+          "rule": "Line components and invoice component totals reconcile to their reported amounts.",
+          "source": "https://einvoice6.gst.gov.in/content/validation-rules/ (rules 2182–2187, 2194)",
+          "invoice": {
+            "kind": "invoice",
+            "format": "adapter",
+            "supplierState": "27",
+            "supplierGstin": "",
+            "buyerState": "27",
+            "buyerGstin": "",
+            "placeOfSupply": "27",
+            "expectedPlaceOfSupply": "27",
+            "igstOnIntra": false,
+            "supplyType": "",
+            "reverseCharge": false,
+            "documentType": "INV",
+            "documentDate": "",
+            "items": [
+              {
+                "lineNo": "1",
+                "quantity": null,
+                "unit": "",
+                "gross": 1363,
+                "discount": 0,
+                "taxable": 1363,
+                "taxRate": 5,
+                "cgst": 34.08,
+                "sgst": 34.08,
+                "igst": 0,
+                "cess": 0,
+                "cessAdValorem": 0,
+                "cessNonAdValorem": 0,
+                "stateCess": 0,
+                "stateCessAdValorem": 0,
+                "stateCessNonAdValorem": 0,
+                "cessRate": 0,
+                "stateCessRate": 0,
+                "otherCharges": 0,
+                "total": 1431.15
+              }
+            ],
+            "totals": {
+              "taxable": 1363,
+              "cgst": 34.08,
+              "sgst": 34.08,
+              "igst": 0,
+              "cess": 0,
+              "stateCess": 0,
+              "discount": 0,
+              "otherCharges": 0,
+              "roundOff": 0,
+              "total": 1431.15
+            },
+            "discount": {
+              "amount": 0,
+              "treatment": "pre-supply",
+              "recordedOnInvoice": true
+            },
+            "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+          },
+          "minimalInvoice": {
+            "items": [
+              {
+                "lineNo": "1",
+                "taxable": 1363,
+                "cgst": 34.08,
+                "sgst": 34.08,
+                "igst": 0,
+                "cess": 0,
+                "stateCess": 0,
+                "otherCharges": 0,
+                "total": 1431.15
+              }
+            ]
+          },
+          "id": "finding-00002"
+        }
+      ]
+    },
+    {
+      "caseId": "seed-16",
+      "input": {
+        "caseId": "seed-16",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1987,
+            "gross": 7948,
+            "gstRate": 12,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1987,
+            "discount": 0,
+            "taxable": 1987,
+            "taxRate": 12,
+            "cgst": 119.22,
+            "sgst": 119.22,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 2225.44
+          }
+        ],
+        "totals": {
+          "taxable": 1987,
+          "cgst": 119.22,
+          "sgst": 119.22,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 2225.44
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-17",
+      "input": {
+        "caseId": "seed-17",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 264,
+            "gross": 792,
+            "gstRate": 12,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 264,
+            "discount": 0,
+            "taxable": 264,
+            "taxRate": 12,
+            "cgst": 15.84,
+            "sgst": 15.84,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 295.68
+          }
+        ],
+        "totals": {
+          "taxable": 264,
+          "cgst": 15.84,
+          "sgst": 15.84,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 295.68
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-18",
+      "input": {
+        "caseId": "seed-18",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1102,
+            "gross": 1102,
+            "gstRate": 28,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1102,
+            "discount": 0,
+            "taxable": 1102,
+            "taxRate": 28,
+            "cgst": 154.28,
+            "sgst": 154.28,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1410.56
+          }
+        ],
+        "totals": {
+          "taxable": 1102,
+          "cgst": 154.28,
+          "sgst": 154.28,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1410.56
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-19",
+      "input": {
+        "caseId": "seed-19",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 1957,
+            "gross": 5871,
+            "gstRate": 0,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1957,
+            "discount": 0,
+            "taxable": 1957,
+            "taxRate": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1957
+          }
+        ],
+        "totals": {
+          "taxable": 1957,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1957
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    },
+    {
+      "caseId": "seed-20",
+      "input": {
+        "caseId": "seed-20",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "invoiceDiscount": 0,
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic item 1",
+            "quantity": 1,
+            "rate": 52,
+            "gross": 52,
+            "gstRate": 0,
+            "discount": 0,
+            "cess": 0
+          }
+        ],
+        "documentType": "INV"
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 52,
+            "discount": 0,
+            "taxable": 52,
+            "taxRate": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 52
+          }
+        ],
+        "totals": {
+          "taxable": 52,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 52
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Technodweep GST Invoice @ dcce9b6075e1e4d1fce373af0198ecbdecaeb3e6"
+      },
+      "findings": []
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "roundingNotes": 2,
+    "cleanCases": 20
+  }
+}

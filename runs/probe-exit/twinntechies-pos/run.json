@@ -1,0 +1,118 @@
+{
+  "tool": "gstproof",
+  "adapter": "@twin.techies/gst-invoice",
+  "adapterFile": "./adapters/twinntechies.js",
+  "pin": "970efb5df48788f97548fca8baf3619849973a4e",
+  "seed": null,
+  "cases": [
+    {
+      "caseId": "twinntechies-place-of-supply-override",
+      "input": {
+        "caseId": "twinntechies-place-of-supply-override",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "29",
+        "invoiceDiscount": 0,
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "documentType": "INV",
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic goods",
+            "quantity": 10,
+            "rate": 1000,
+            "gstRate": 18,
+            "discount": 0
+          }
+        ]
+      },
+      "invoice": {
+        "kind": "e-invoice",
+        "format": "IRP 1.1 JSON",
+        "supplierState": "27",
+        "supplierGstin": "27AAAAA0000A1Z2",
+        "buyerState": "27",
+        "buyerGstin": "27BBBBB0000B1ZT",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "29",
+        "igstOnIntra": false,
+        "supplyType": "B2B",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "20/11/2026",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": 10,
+            "unit": "NOS",
+            "gross": 10000,
+            "discount": 0,
+            "taxable": 10000,
+            "taxRate": 18,
+            "cgst": 900,
+            "sgst": 900,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 11800
+          }
+        ],
+        "totals": {
+          "taxable": 10000,
+          "cgst": 900,
+          "sgst": 900,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 11800
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "@twin.techies/gst-invoice @ 970efb5df48788f97548fca8baf3619849973a4e"
+      },
+      "findings": [
+        {
+          "ruleId": "IGST-7-8/IRP-2172-2174",
+          "field": "BuyerDtls.Pos",
+          "expected": "29",
+          "actual": "27",
+          "difference": null,
+          "tolerance": 0,
+          "severity": "error",
+          "message": "The exported place of supply differs from the independently supplied transaction context.",
+          "rule": "Ordinary intra-state supplies use CGST and SGST; inter-state supplies, including supplies to SEZ, use IGST.",
+          "source": "https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-7; https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-8; https://einvoice6.gst.gov.in/content/validation-rules/ (rules 2172, 2174)",
+          "minimalInvoice": {
+            "supplierState": "27",
+            "expectedPlaceOfSupply": "29",
+            "exportedPlaceOfSupply": "27"
+          },
+          "id": "finding-00001"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "errors": 1,
+    "roundingNotes": 0,
+    "cleanCases": 0
+  },
+  "exitCheck": "pass"
+}

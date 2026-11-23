@@ -1,0 +1,140 @@
+{
+  "target": "India Compliance",
+  "pins": {
+    "GSTPROOF_IC_ROOT": "2a5530bf542a2c321e56f87a9517235b2fa410c6",
+    "GSTPROOF_FRAPPE_ROOT": "2a8ec080d4392fd0a032af4452e7f9373ffbb58c",
+    "GSTPROOF_ERPNEXT_ROOT": "2a98abcac708a9f782abd8f10c46e3bc5c12e623"
+  },
+  "case": "synthetic-intrastate-one-line",
+  "generated": {
+    "Version": "1.1",
+    "TranDtls": {
+      "TaxSch": "GST",
+      "SupTyp": "B2B",
+      "RegRev": "N"
+    },
+    "DocDtls": {
+      "Typ": "INV",
+      "No": "TEST-1",
+      "Dt": "20/11/2026"
+    },
+    "SellerDtls": {
+      "Gstin": "27ABCDE1234F1Z5",
+      "LglNm": "Synthetic Seller",
+      "TrdNm": "Synthetic Seller",
+      "Loc": "Mumbai",
+      "Pin": 400001,
+      "Stcd": "27",
+      "Addr1": "123 Example Road"
+    },
+    "BuyerDtls": {
+      "Gstin": "27BCDEF1234F1Z5",
+      "LglNm": "Synthetic Buyer",
+      "TrdNm": "Synthetic Buyer",
+      "Addr1": "456 Example Road",
+      "Loc": "Mumbai",
+      "Pin": 400001,
+      "Stcd": "27",
+      "Pos": "27"
+    },
+    "ItemList": [
+      {
+        "SlNo": "1",
+        "PrdDesc": "Synthetic Goods",
+        "IsServc": "N",
+        "HsnCd": "8504",
+        "Unit": "NOS",
+        "Qty": 1,
+        "UnitPrice": 1000,
+        "TotAmt": 1000,
+        "Discount": 0,
+        "AssAmt": 1000,
+        "GstRt": 18,
+        "IgstAmt": 0,
+        "CgstAmt": 90,
+        "SgstAmt": 90,
+        "CesRt": 0,
+        "CesAmt": 0,
+        "CesNonAdvlAmt": 0,
+        "OthChrg": 0,
+        "TotItemVal": 1180
+      }
+    ],
+    "ValDtls": {
+      "AssVal": 1000,
+      "CgstVal": 90,
+      "SgstVal": 90,
+      "IgstVal": 0,
+      "CesVal": 0,
+      "Discount": 0,
+      "RndOffAmt": 0,
+      "OthChrg": 0,
+      "TotInvVal": 1180
+    },
+    "PayDtls": {
+      "PaidAmt": 0,
+      "PaymtDue": 1180,
+      "CrDay": 0
+    }
+  },
+  "checked": {
+    "invoice": {
+      "kind": "e-invoice",
+      "format": "IRP 1.1 JSON",
+      "supplierState": "27",
+      "supplierGstin": "27ABCDE1234F1Z5",
+      "buyerState": "27",
+      "buyerGstin": "27BCDEF1234F1Z5",
+      "placeOfSupply": "27",
+      "expectedPlaceOfSupply": "27",
+      "igstOnIntra": false,
+      "supplyType": "B2B",
+      "reverseCharge": false,
+      "documentType": "INV",
+      "documentDate": "20/11/2026",
+      "items": [
+        {
+          "lineNo": "1",
+          "quantity": 1,
+          "unit": "NOS",
+          "gross": 1000,
+          "discount": 0,
+          "taxable": 1000,
+          "taxRate": 18,
+          "cgst": 90,
+          "sgst": 90,
+          "igst": 0,
+          "cess": 0,
+          "cessAdValorem": 0,
+          "cessNonAdValorem": 0,
+          "stateCess": 0,
+          "stateCessAdValorem": 0,
+          "stateCessNonAdValorem": 0,
+          "cessRate": 0,
+          "stateCessRate": 0,
+          "otherCharges": 0,
+          "total": 1180
+        }
+      ],
+      "totals": {
+        "taxable": 1000,
+        "cgst": 90,
+        "sgst": 90,
+        "igst": 0,
+        "cess": 0,
+        "stateCess": 0,
+        "discount": 0,
+        "otherCharges": 0,
+        "roundOff": 0,
+        "total": 1180
+      },
+      "discount": {
+        "amount": 0,
+        "treatment": "unknown",
+        "recordedOnInvoice": true
+      },
+      "source": "India Compliance @ 2a5530bf542a2c321e56f87a9517235b2fa410c6"
+    },
+    "findings": []
+  }
+}

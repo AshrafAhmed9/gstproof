@@ -1,0 +1,80 @@
+{
+  "state": "baseline",
+  "runtime": "v26.4.0",
+  "scope": "Synthetic-only replay of the three pinned Phase 1 probes through adapters and the checker engine.",
+  "cases": [
+    {
+      "caseId": "rsam-pre-supply-discount",
+      "target": "Rsam GST Billing",
+      "pin": "92371194be55314a9bc30d78b82ef89e68e2746f",
+      "status": "finding",
+      "findings": [
+        {
+          "ruleId": "CGST-15(3)(a)",
+          "field": "totals.taxable",
+          "expected": 900,
+          "actual": 1000,
+          "difference": 100
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "expected": 81,
+          "actual": 90,
+          "difference": 9
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "expected": 81,
+          "actual": 90,
+          "difference": 9
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "expected": 1062,
+          "actual": 1080,
+          "difference": 18
+        }
+      ]
+    },
+    {
+      "caseId": "twinntechies-line-discount-2189",
+      "target": "@twin.techies/gst-invoice",
+      "pin": "970efb5df48788f97548fca8baf3619849973a4e",
+      "status": "finding",
+      "findings": [
+        {
+          "ruleId": "IRP-2189",
+          "field": "ValDtls.TotInvVal",
+          "expected": 962,
+          "actual": 1062,
+          "difference": 100
+        },
+        {
+          "ruleId": "IRP-2189-DISCOUNT-DOUBLE-COUNT",
+          "field": "ValDtls.Discount",
+          "expected": "discount recorded once",
+          "actual": "matching line and invoice discounts with total not reflecting invoice subtraction",
+          "difference": 100
+        }
+      ]
+    },
+    {
+      "caseId": "twinntechies-place-of-supply-override",
+      "target": "@twin.techies/gst-invoice",
+      "pin": "970efb5df48788f97548fca8baf3619849973a4e",
+      "status": "finding",
+      "findings": [
+        {
+          "ruleId": "IGST-7-8/IRP-2172-2174",
+          "field": "BuyerDtls.Pos",
+          "expected": "29",
+          "actual": "27",
+          "difference": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "Version": "1.1",
+  "TranDtls": {
+    "SupTyp": "B2B",
+    "RegRev": "N",
+    "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+    "Typ": "INV",
+    "Dt": "20/11/2026"
+  },
+  "SellerDtls": {
+    "Gstin": "27ABCDE1234F1Z0",
+    "Stcd": "27"
+  },
+  "BuyerDtls": {
+    "Gstin": "07BCDEF1234F1ZV",
+    "Stcd": "07",
+    "Pos": "07"
+  },
+  "ItemList": [
+    {
+      "SlNo": "1",
+      "Qty": 1,
+      "Unit": "OTH",
+      "TotAmt": 100,
+      "Discount": 0,
+      "AssAmt": 100,
+      "GstRt": 5,
+      "CgstAmt": 0,
+      "SgstAmt": 0,
+      "IgstAmt": 5,
+      "CesAmt": 0,
+      "CesNonAdvlAmt": 0,
+      "StateCesAmt": 0,
+      "StateCesNonAdvlAmt": 0,
+      "CesRt": 0,
+      "StateCesRt": 0,
+      "OthChrg": 0,
+      "TotItemVal": 105
+    }
+  ],
+  "ValDtls": {
+    "AssVal": 100,
+    "CgstVal": 0,
+    "SgstVal": 0,
+    "IgstVal": 5,
+    "CesVal": 0,
+    "StCesVal": 0,
+    "Discount": 0,
+    "OthChrg": 0,
+    "RndOffAmt": 0,
+    "TotInvVal": 105
+  }
+}

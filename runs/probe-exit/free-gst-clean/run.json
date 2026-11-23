@@ -1,0 +1,100 @@
+{
+  "tool": "gstproof",
+  "adapter": "Free-GST-Billing-Software",
+  "adapterFile": "./adapters/free-gst.js",
+  "pin": "a550d9ee6c4c9618833e091d08d048066bafb30c",
+  "seed": null,
+  "cases": [
+    {
+      "caseId": "free-gst-clean-einvoice",
+      "input": {
+        "caseId": "free-gst-clean-einvoice",
+        "supplierState": "27",
+        "buyerState": "07",
+        "placeOfSupply": "07",
+        "expectedPlaceOfSupply": "07",
+        "invoiceDiscount": 0,
+        "taxInclusive": true,
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply"
+        },
+        "documentType": "INV",
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic goods",
+            "quantity": 1,
+            "rate": 105,
+            "gstRate": 5,
+            "discount": 0
+          }
+        ]
+      },
+      "invoice": {
+        "kind": "e-invoice",
+        "format": "IRP 1.1 JSON",
+        "supplierState": "27",
+        "supplierGstin": "27ABCDE1234F1Z0",
+        "buyerState": "07",
+        "buyerGstin": "07BCDEF1234F1ZV",
+        "placeOfSupply": "07",
+        "expectedPlaceOfSupply": "07",
+        "igstOnIntra": false,
+        "supplyType": "B2B",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "20/11/2026",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": 1,
+            "unit": "OTH",
+            "gross": 100,
+            "discount": 0,
+            "taxable": 100,
+            "taxRate": 5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 5,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 105
+          }
+        ],
+        "totals": {
+          "taxable": 100,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 5,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 0,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 105
+        },
+        "discount": {
+          "amount": 0,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Free-GST-Billing-Software @ a550d9ee6c4c9618833e091d08d048066bafb30c"
+      },
+      "findings": []
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "roundingNotes": 0,
+    "cleanCases": 1
+  },
+  "exitCheck": "pass"
+}

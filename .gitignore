@@ -1,0 +1,10 @@
+.local/
+dist/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+graphify-out/
+demo/engine.bundle.js
+demo/samples.js
+runs/**/repro/

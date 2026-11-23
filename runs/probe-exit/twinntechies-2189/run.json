@@ -1,0 +1,208 @@
+{
+  "tool": "gstproof",
+  "adapter": "@twin.techies/gst-invoice",
+  "adapterFile": "./adapters/twinntechies.js",
+  "pin": "970efb5df48788f97548fca8baf3619849973a4e",
+  "seed": null,
+  "cases": [
+    {
+      "caseId": "twinntechies-line-discount-2189",
+      "input": {
+        "caseId": "twinntechies-line-discount-2189",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "invoiceDiscount": 100,
+        "discount": {
+          "amount": 100,
+          "treatment": "pre-supply"
+        },
+        "documentType": "INV",
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic goods",
+            "quantity": 1,
+            "rate": 1000,
+            "gstRate": 18,
+            "discount": 100
+          }
+        ]
+      },
+      "invoice": {
+        "kind": "e-invoice",
+        "format": "IRP 1.1 JSON",
+        "supplierState": "27",
+        "supplierGstin": "27AAAAA0000A1Z2",
+        "buyerState": "27",
+        "buyerGstin": "27BBBBB0000B1ZT",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "B2B",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "20/11/2026",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": 1,
+            "unit": "NOS",
+            "gross": 1000,
+            "discount": 100,
+            "taxable": 900,
+            "taxRate": 18,
+            "cgst": 81,
+            "sgst": 81,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1062
+          }
+        ],
+        "totals": {
+          "taxable": 900,
+          "cgst": 81,
+          "sgst": 81,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 100,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1062
+        },
+        "discount": {
+          "amount": 100,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "@twin.techies/gst-invoice @ 970efb5df48788f97548fca8baf3619849973a4e"
+      },
+      "findings": [
+        {
+          "ruleId": "IRP-2189",
+          "field": "ValDtls.TotInvVal",
+          "expected": 962,
+          "actual": 1062,
+          "difference": 100,
+          "tolerance": 1,
+          "severity": "error",
+          "message": "Invoice total should add item totals, other charges and round-off, then subtract the invoice-level discount.",
+          "rule": "Invoice total equals item totals plus other charges, minus invoice-level discount, plus round-off, within ₹1.",
+          "source": "https://einvoice6.gst.gov.in/content/validation-rules/ (rule 2189); https://einvoice6.gst.gov.in/content/validation-rules-for-e-invoicing-that-you-must-take-care-to-avoid-errors/",
+          "invoice": {
+            "kind": "e-invoice",
+            "format": "IRP 1.1 JSON",
+            "supplierState": "27",
+            "supplierGstin": "27AAAAA0000A1Z2",
+            "buyerState": "27",
+            "buyerGstin": "27BBBBB0000B1ZT",
+            "placeOfSupply": "27",
+            "expectedPlaceOfSupply": "27",
+            "igstOnIntra": false,
+            "supplyType": "B2B",
+            "reverseCharge": false,
+            "documentType": "INV",
+            "documentDate": "20/11/2026",
+            "items": [
+              {
+                "lineNo": "1",
+                "quantity": 1,
+                "unit": "NOS",
+                "gross": 1000,
+                "discount": 100,
+                "taxable": 900,
+                "taxRate": 18,
+                "cgst": 81,
+                "sgst": 81,
+                "igst": 0,
+                "cess": 0,
+                "cessAdValorem": 0,
+                "cessNonAdValorem": 0,
+                "stateCess": 0,
+                "stateCessAdValorem": 0,
+                "stateCessNonAdValorem": 0,
+                "cessRate": 0,
+                "stateCessRate": 0,
+                "otherCharges": 0,
+                "total": 1062
+              }
+            ],
+            "totals": {
+              "taxable": 900,
+              "cgst": 81,
+              "sgst": 81,
+              "igst": 0,
+              "cess": 0,
+              "stateCess": 0,
+              "discount": 100,
+              "otherCharges": 0,
+              "roundOff": 0,
+              "total": 1062
+            },
+            "discount": {
+              "amount": 100,
+              "treatment": "pre-supply",
+              "recordedOnInvoice": true
+            },
+            "source": "@twin.techies/gst-invoice @ 970efb5df48788f97548fca8baf3619849973a4e"
+          },
+          "minimalInvoice": {
+            "ItemList": [
+              {
+                "TotItemVal": 1062
+              }
+            ],
+            "ValDtls": {
+              "OthChrg": 0,
+              "Discount": 100,
+              "RndOffAmt": 0,
+              "TotInvVal": 1062
+            }
+          },
+          "id": "finding-00001"
+        },
+        {
+          "ruleId": "IRP-2189-DISCOUNT-DOUBLE-COUNT",
+          "field": "ValDtls.Discount",
+          "expected": "discount recorded once",
+          "actual": "matching line and invoice discounts with total not reflecting invoice subtraction",
+          "difference": 100,
+          "tolerance": 1,
+          "severity": "error",
+          "message": "The invoice-level discount matches the sum of line discounts, but the total behaves as though the invoice-level discount was not applied; this is consistent with a repeated line discount.",
+          "rule": "A line discount repeated as an invoice-level discount can make the e-invoice total subtract the same discount twice.",
+          "source": "https://einvoice6.gst.gov.in/content/validation-rules/ (rule 2189); https://einvoice6.gst.gov.in/content/validation-rules-for-e-invoicing-that-you-must-take-care-to-avoid-errors/",
+          "minimalInvoice": {
+            "ItemList": [
+              {
+                "Discount": 100,
+                "TotItemVal": 1062
+              }
+            ],
+            "ValDtls": {
+              "Discount": 100,
+              "TotInvVal": 1062
+            }
+          },
+          "id": "finding-00002"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "errors": 2,
+    "roundingNotes": 0,
+    "cleanCases": 0
+  },
+  "exitCheck": "pass"
+}

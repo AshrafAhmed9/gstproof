@@ -1,0 +1,28 @@
+{
+  "state": "fixed",
+  "runtime": "v26.4.0",
+  "scope": "Synthetic-only replay of the three pinned Phase 1 probes through adapters and the checker engine.",
+  "cases": [
+    {
+      "caseId": "rsam-pre-supply-discount",
+      "target": "Rsam GST Billing",
+      "pin": "92371194be55314a9bc30d78b82ef89e68e2746f",
+      "status": "clean",
+      "findings": []
+    },
+    {
+      "caseId": "twinntechies-line-discount-2189",
+      "target": "@twin.techies/gst-invoice",
+      "pin": "970efb5df48788f97548fca8baf3619849973a4e",
+      "status": "clean",
+      "findings": []
+    },
+    {
+      "caseId": "twinntechies-place-of-supply-override",
+      "target": "@twin.techies/gst-invoice",
+      "pin": "970efb5df48788f97548fca8baf3619849973a4e",
+      "status": "clean",
+      "findings": []
+    }
+  ]
+}

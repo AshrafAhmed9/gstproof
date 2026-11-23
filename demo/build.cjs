@@ -1,0 +1,14 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const files = ['src/engine.js', 'src/normalize.js', ...fs.readdirSync(path.join(root, 'rules')).filter(x => x.endsWith('.js')).map(x => `rules/${x}`)];
+const entries = files.map(file => `${JSON.stringify(file)}: function(require,module,exports) {\n${fs.readFileSync(path.join(root, file), 'utf8')}\n}`).join(',\n');
+const bundle = `(function(root){\n'use strict';\nconst modules={${entries}};\nconst cache={};\nfunction load(id,from='') {\n const parts=(from.slice(0,from.lastIndexOf('/')+1)+id).split('/'); const resolved=[]; for(const part of parts){if(part==='..')resolved.pop();else if(part!=='.'&&part)resolved.push(part)}\n let name=resolved.join('/'); if(!name.endsWith('.js')) name=modules[name+'.js']?name+'.js':name+'/index.js';\n if(!modules[name]) throw Error('Unknown module: '+name); if(cache[name])return cache[name].exports; const module={exports:{}};cache[name]=module;modules[name]((id)=>load(id,name),module,module.exports);return module.exports;\n}\nroot.GSTProof=load('./src/engine');\n})(typeof globalThis !== 'undefined' ? globalThis : window);\n`;
+fs.writeFileSync(path.join(root,'demo/engine.bundle.js'),bundle);
+const samples = Object.fromEntries(fs.readdirSync(path.join(root,'samples')).filter(x=>x.endsWith('.json')).map(x=>[x.slice(0,-5),JSON.parse(fs.readFileSync(path.join(root,'samples',x),'utf8'))]));
+fs.writeFileSync(path.join(root,'demo/samples.js'), `globalThis.GSTProofSamples = ${JSON.stringify(samples)};\n`);
+fs.mkdirSync(path.join(root,'dist/samples'),{recursive:true});
+for (const file of ['index.html','styles.css','app.js','engine.bundle.js','samples.js']) fs.copyFileSync(path.join(root,'demo',file),path.join(root,'dist',file));
+for (const file of fs.readdirSync(path.join(root,'samples')).filter(x=>x.endsWith('.json'))) fs.copyFileSync(path.join(root,'samples',file),path.join(root,'dist/samples',file));
+console.log(`Built ${files.length} engine modules into dist/`);

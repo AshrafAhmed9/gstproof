@@ -1,0 +1,321 @@
+{
+  "tool": "gstproof",
+  "adapter": "Rsam GST Billing",
+  "adapterFile": "./adapters/rsam.js",
+  "pin": "92371194be55314a9bc30d78b82ef89e68e2746f",
+  "seed": null,
+  "cases": [
+    {
+      "caseId": "rsam-pre-supply-discount",
+      "input": {
+        "caseId": "rsam-pre-supply-discount",
+        "supplierState": "27",
+        "buyerState": "27",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "invoiceDiscount": 100,
+        "discount": {
+          "amount": 100,
+          "treatment": "pre-supply"
+        },
+        "documentType": "INV",
+        "items": [
+          {
+            "lineNo": "1",
+            "description": "Synthetic goods",
+            "quantity": 1,
+            "rate": 1000,
+            "gstRate": 18,
+            "discount": 0
+          }
+        ]
+      },
+      "invoice": {
+        "kind": "invoice",
+        "format": "adapter",
+        "supplierState": "27",
+        "supplierGstin": "",
+        "buyerState": "27",
+        "buyerGstin": "",
+        "placeOfSupply": "27",
+        "expectedPlaceOfSupply": "27",
+        "igstOnIntra": false,
+        "supplyType": "",
+        "reverseCharge": false,
+        "documentType": "INV",
+        "documentDate": "",
+        "items": [
+          {
+            "lineNo": "1",
+            "quantity": null,
+            "unit": "",
+            "gross": 1000,
+            "discount": 0,
+            "taxable": 1000,
+            "taxRate": 18,
+            "cgst": 90,
+            "sgst": 90,
+            "igst": 0,
+            "cess": 0,
+            "cessAdValorem": 0,
+            "cessNonAdValorem": 0,
+            "stateCess": 0,
+            "stateCessAdValorem": 0,
+            "stateCessNonAdValorem": 0,
+            "cessRate": 0,
+            "stateCessRate": 0,
+            "otherCharges": 0,
+            "total": 1180
+          }
+        ],
+        "totals": {
+          "taxable": 1000,
+          "cgst": 90,
+          "sgst": 90,
+          "igst": 0,
+          "cess": 0,
+          "stateCess": 0,
+          "discount": 100,
+          "otherCharges": 0,
+          "roundOff": 0,
+          "total": 1080
+        },
+        "discount": {
+          "amount": 100,
+          "treatment": "pre-supply",
+          "recordedOnInvoice": true
+        },
+        "source": "Rsam GST Billing @ 92371194be55314a9bc30d78b82ef89e68e2746f"
+      },
+      "findings": [
+        {
+          "ruleId": "CGST-15(3)(a)",
+          "field": "totals.taxable",
+          "expected": 900,
+          "actual": 1000,
+          "difference": 100,
+          "tolerance": 0,
+          "severity": "error",
+          "message": "The recorded pre-supply invoice discount should reduce the invoice taxable base.",
+          "rule": "A discount given at or before supply and recorded on the invoice is deducted from the taxable value.",
+          "source": "https://www.indiacode.nic.in/bitstream/123456789/15689/5/A2017-12.pdf#section-15; https://einvoice6.gst.gov.in/content/validation-rules/ (rule 2193)",
+          "invoice": {
+            "kind": "invoice",
+            "format": "adapter",
+            "supplierState": "27",
+            "supplierGstin": "",
+            "buyerState": "27",
+            "buyerGstin": "",
+            "placeOfSupply": "27",
+            "expectedPlaceOfSupply": "27",
+            "igstOnIntra": false,
+            "supplyType": "",
+            "reverseCharge": false,
+            "documentType": "INV",
+            "documentDate": "",
+            "items": [
+              {
+                "lineNo": "1",
+                "quantity": null,
+                "unit": "",
+                "gross": 1000,
+                "discount": 0,
+                "taxable": 1000,
+                "taxRate": 18,
+                "cgst": 90,
+                "sgst": 90,
+                "igst": 0,
+                "cess": 0,
+                "cessAdValorem": 0,
+                "cessNonAdValorem": 0,
+                "stateCess": 0,
+                "stateCessAdValorem": 0,
+                "stateCessNonAdValorem": 0,
+                "cessRate": 0,
+                "stateCessRate": 0,
+                "otherCharges": 0,
+                "total": 1180
+              }
+            ],
+            "totals": {
+              "taxable": 1000,
+              "cgst": 90,
+              "sgst": 90,
+              "igst": 0,
+              "cess": 0,
+              "stateCess": 0,
+              "discount": 100,
+              "otherCharges": 0,
+              "roundOff": 0,
+              "total": 1080
+            },
+            "discount": {
+              "amount": 100,
+              "treatment": "pre-supply",
+              "recordedOnInvoice": true
+            },
+            "source": "Rsam GST Billing @ 92371194be55314a9bc30d78b82ef89e68e2746f"
+          },
+          "minimalInvoice": {
+            "supplierState": "27",
+            "placeOfSupply": "27",
+            "discount": {
+              "amount": 100,
+              "treatment": "pre-supply"
+            },
+            "items": [
+              {
+                "gross": 1000,
+                "lineDiscounts": 0,
+                "invoiceDiscount": 100,
+                "taxable": 1000
+              }
+            ],
+            "totals": {
+              "taxable": 1000
+            }
+          },
+          "id": "finding-00001"
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.cgst",
+          "expected": 81,
+          "actual": 90,
+          "difference": 9,
+          "tolerance": 0.01,
+          "severity": "error",
+          "message": "The exported tax or payable amount does not match a calculation using the taxable base after the recorded pre-supply discount.",
+          "rule": "A qualifying invoice discount reduces the taxable base before the applicable GST heads and payable total are calculated.",
+          "source": "https://www.indiacode.nic.in/bitstream/123456789/15689/5/A2017-12.pdf#section-15; https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-7; https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-8",
+          "minimalInvoice": {
+            "supplierState": "27",
+            "placeOfSupply": "27",
+            "discount": {
+              "amount": 100,
+              "treatment": "pre-supply"
+            },
+            "items": [
+              {
+                "gross": 1000,
+                "discount": 0,
+                "taxRate": 18,
+                "taxable": 1000,
+                "cgst": 90,
+                "sgst": 90,
+                "igst": 0
+              }
+            ],
+            "totals": {
+              "taxable": 1000,
+              "cgst": 90,
+              "sgst": 90,
+              "igst": 0,
+              "cess": 0,
+              "stateCess": 0,
+              "discount": 100,
+              "otherCharges": 0,
+              "roundOff": 0,
+              "total": 1080
+            }
+          },
+          "id": "finding-00002"
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.sgst",
+          "expected": 81,
+          "actual": 90,
+          "difference": 9,
+          "tolerance": 0.01,
+          "severity": "error",
+          "message": "The exported tax or payable amount does not match a calculation using the taxable base after the recorded pre-supply discount.",
+          "rule": "A qualifying invoice discount reduces the taxable base before the applicable GST heads and payable total are calculated.",
+          "source": "https://www.indiacode.nic.in/bitstream/123456789/15689/5/A2017-12.pdf#section-15; https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-7; https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-8",
+          "minimalInvoice": {
+            "supplierState": "27",
+            "placeOfSupply": "27",
+            "discount": {
+              "amount": 100,
+              "treatment": "pre-supply"
+            },
+            "items": [
+              {
+                "gross": 1000,
+                "discount": 0,
+                "taxRate": 18,
+                "taxable": 1000,
+                "cgst": 90,
+                "sgst": 90,
+                "igst": 0
+              }
+            ],
+            "totals": {
+              "taxable": 1000,
+              "cgst": 90,
+              "sgst": 90,
+              "igst": 0,
+              "cess": 0,
+              "stateCess": 0,
+              "discount": 100,
+              "otherCharges": 0,
+              "roundOff": 0,
+              "total": 1080
+            }
+          },
+          "id": "finding-00003"
+        },
+        {
+          "ruleId": "GST-CALCULATION-AFTER-DISCOUNT",
+          "field": "totals.total",
+          "expected": 1062,
+          "actual": 1080,
+          "difference": 18,
+          "tolerance": 0.01,
+          "severity": "error",
+          "message": "The exported tax or payable amount does not match a calculation using the taxable base after the recorded pre-supply discount.",
+          "rule": "A qualifying invoice discount reduces the taxable base before the applicable GST heads and payable total are calculated.",
+          "source": "https://www.indiacode.nic.in/bitstream/123456789/15689/5/A2017-12.pdf#section-15; https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-7; https://www.indiacode.nic.in/bitstream/123456789/2251/4/a2017-13.pdf#section-8",
+          "minimalInvoice": {
+            "supplierState": "27",
+            "placeOfSupply": "27",
+            "discount": {
+              "amount": 100,
+              "treatment": "pre-supply"
+            },
+            "items": [
+              {
+                "gross": 1000,
+                "discount": 0,
+                "taxRate": 18,
+                "taxable": 1000,
+                "cgst": 90,
+                "sgst": 90,
+                "igst": 0
+              }
+            ],
+            "totals": {
+              "taxable": 1000,
+              "cgst": 90,
+              "sgst": 90,
+              "igst": 0,
+              "cess": 0,
+              "stateCess": 0,
+              "discount": 100,
+              "otherCharges": 0,
+              "roundOff": 0,
+              "total": 1080
+            }
+          },
+          "id": "finding-00004"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "errors": 4,
+    "roundingNotes": 0,
+    "cleanCases": 0
+  },
+  "exitCheck": "pass"
+}

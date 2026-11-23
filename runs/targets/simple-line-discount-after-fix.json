@@ -1,0 +1,117 @@
+{
+  "input": {
+    "caseId": "line-discount-control",
+    "supplierState": "27",
+    "buyerState": "27",
+    "placeOfSupply": "27",
+    "expectedPlaceOfSupply": "27",
+    "invoiceDiscount": 0,
+    "discount": {
+      "amount": 0,
+      "treatment": "pre-supply"
+    },
+    "items": [
+      {
+        "lineNo": "1",
+        "description": "Synthetic item 1",
+        "quantity": 1,
+        "rate": 1139,
+        "gstRate": 0,
+        "discount": 47
+      }
+    ]
+  },
+  "output": {
+    "supplierState": "27",
+    "buyerState": "27",
+    "placeOfSupply": "27",
+    "expectedPlaceOfSupply": "27",
+    "documentType": "INV",
+    "discount": {
+      "amount": 0,
+      "treatment": "pre-supply"
+    },
+    "items": [
+      {
+        "lineNo": "1",
+        "gross": 1139,
+        "discount": 47,
+        "taxable": 1092,
+        "taxRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "total": 1092
+      }
+    ],
+    "totals": {
+      "taxable": 1092,
+      "cgst": 0,
+      "sgst": 0,
+      "igst": 0,
+      "discount": 0,
+      "roundOff": 0,
+      "total": 1092
+    }
+  },
+  "checked": {
+    "invoice": {
+      "kind": "invoice",
+      "format": "adapter",
+      "supplierState": "27",
+      "supplierGstin": "",
+      "buyerState": "27",
+      "buyerGstin": "",
+      "placeOfSupply": "27",
+      "expectedPlaceOfSupply": "27",
+      "igstOnIntra": false,
+      "supplyType": "",
+      "reverseCharge": false,
+      "documentType": "INV",
+      "documentDate": "",
+      "items": [
+        {
+          "lineNo": "1",
+          "quantity": null,
+          "unit": "",
+          "gross": 1139,
+          "discount": 47,
+          "taxable": 1092,
+          "taxRate": 0,
+          "cgst": 0,
+          "sgst": 0,
+          "igst": 0,
+          "cess": 0,
+          "cessAdValorem": 0,
+          "cessNonAdValorem": 0,
+          "stateCess": 0,
+          "stateCessAdValorem": 0,
+          "stateCessNonAdValorem": 0,
+          "cessRate": 0,
+          "stateCessRate": 0,
+          "otherCharges": 0,
+          "total": 1092
+        }
+      ],
+      "totals": {
+        "taxable": 1092,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "cess": 0,
+        "stateCess": 0,
+        "discount": 0,
+        "otherCharges": 0,
+        "roundOff": 0,
+        "total": 1092
+      },
+      "discount": {
+        "amount": 0,
+        "treatment": "pre-supply",
+        "recordedOnInvoice": true
+      },
+      "source": "Simple Invoicing @ b5e4a88d9cd91721d6190cef2180848a2b530a6f"
+    },
+    "findings": []
+  }
+}
