@@ -4,6 +4,8 @@ A synthetic Rsam invoice for ₹1,000 with a ₹100 pre-supply discount and 18% 
 
 GSTProof checks supported e-invoice JSON and billing adapters, shows expected and actual values with rule sources, and can generate a test for a saved finding.
 
+The [Codex evidence pack](docs/EVIDENCE.md) traces the build from investigation through release and repeatable checks.
+
 ## Try it
 
 Open the [browser demo](https://gstproof.smallsnipe8.chatgpt.site/) to check JSON locally or try the synthetic samples. Invoice JSON stays in the browser.
