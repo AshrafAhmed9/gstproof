@@ -17,6 +17,10 @@ GSTProof helps developers catch discrepancies in Indian GST invoices before rele
 | Ship | Published the public repository and deployed the browser demo on ChatGPT Sites. Checked desktop and mobile with fresh Chrome profiles. On December 5, a fresh anonymous clone rebuilt successfully and passed all 40 tests. | [Release record](CODEX-TRANSCRIPT.md#publish-and-verify-the-release) · [Browser verification](CODEX-TRANSCRIPT.md#exercise-the-deployed-demo) |
 | Automate | Added a CLI command that turns a saved finding into a runnable regression test. The test suite checks generated tests against both faulty and fixed adapter output. A GitHub Actions workflow runs the build and test suite on pull requests and pushes to main. | [Repro command](../README.md#what-the-checker-does) · [Generated-test checks](../tests/repro.test.js) · [Verification workflow](../.github/workflows/verify.yml) |
 
+## Reproduce the result
+
+Run `node --test tests/native-export-evidence.test.js` from a local checkout. The same synthetic inputs went through pinned upstream code and a patched local copy. The tests show where a total-only comparison misses a duplicate discount, where an independent state code exposes the wrong place of supply, and where the original clean export stays identical. [Recorded inputs and outcomes](../runs/fixes/README.md#replay-the-native-exports)
+
 ## Codex capabilities and model choices
 
 The original Codex session records the parent session settings and the sub-agent model requests. The [session records](CODEX-TRANSCRIPT.md#source-and-verification) identify which requests specified a reasoning effort.

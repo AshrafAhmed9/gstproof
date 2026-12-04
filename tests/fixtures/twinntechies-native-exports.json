@@ -1,0 +1,385 @@
+{
+  "target": "https://github.com/twinntechies/gst-invoice",
+  "pin": "970efb5df48788f97548fca8baf3619849973a4e",
+  "runtime": "Node v22.23.2",
+  "cases": {
+    "repeatedDiscount": {
+      "upstream": {
+        "Version": "1.1",
+        "TranDtls": {
+          "TaxSch": "GST",
+          "SupTyp": "B2B",
+          "RegRev": "N",
+          "IgstOnIntra": "N"
+        },
+        "DocDtls": {
+          "Typ": "INV",
+          "No": "TEST-1",
+          "Dt": "20/11/2026"
+        },
+        "SellerDtls": {
+          "Gstin": "27AAAAA0000A1Z2",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27"
+        },
+        "BuyerDtls": {
+          "Gstin": "27BBBBB0000B1ZT",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27",
+          "Pos": "27"
+        },
+        "ItemList": [
+          {
+            "SlNo": "1",
+            "PrdDesc": "Synthetic goods",
+            "IsServc": "N",
+            "HsnCd": "8504",
+            "Qty": 1,
+            "Unit": "NOS",
+            "UnitPrice": 1000,
+            "TotAmt": 1000,
+            "Discount": 100,
+            "AssAmt": 900,
+            "GstRt": 18,
+            "IgstAmt": 0,
+            "CgstAmt": 81,
+            "SgstAmt": 81,
+            "CesRt": 0,
+            "CesAmt": 0,
+            "TotItemVal": 1062
+          }
+        ],
+        "ValDtls": {
+          "AssVal": 900,
+          "CgstVal": 81,
+          "SgstVal": 81,
+          "IgstVal": 0,
+          "CesVal": 0,
+          "Discount": 100,
+          "RndOffAmt": 0,
+          "TotInvVal": 1062
+        }
+      },
+      "localFix": {
+        "Version": "1.1",
+        "TranDtls": {
+          "TaxSch": "GST",
+          "SupTyp": "B2B",
+          "RegRev": "N",
+          "IgstOnIntra": "N"
+        },
+        "DocDtls": {
+          "Typ": "INV",
+          "No": "TEST-1",
+          "Dt": "20/11/2026"
+        },
+        "SellerDtls": {
+          "Gstin": "27AAAAA0000A1Z2",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27"
+        },
+        "BuyerDtls": {
+          "Gstin": "27BBBBB0000B1ZT",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27",
+          "Pos": "27"
+        },
+        "ItemList": [
+          {
+            "SlNo": "1",
+            "PrdDesc": "Synthetic goods",
+            "IsServc": "N",
+            "HsnCd": "8504",
+            "Qty": 1,
+            "Unit": "NOS",
+            "UnitPrice": 1000,
+            "TotAmt": 1000,
+            "Discount": 100,
+            "AssAmt": 900,
+            "GstRt": 18,
+            "IgstAmt": 0,
+            "CgstAmt": 81,
+            "SgstAmt": 81,
+            "CesRt": 0,
+            "CesAmt": 0,
+            "TotItemVal": 1062
+          }
+        ],
+        "ValDtls": {
+          "AssVal": 900,
+          "CgstVal": 81,
+          "SgstVal": 81,
+          "IgstVal": 0,
+          "CesVal": 0,
+          "Discount": 0,
+          "RndOffAmt": 0,
+          "TotInvVal": 1062
+        }
+      }
+    },
+    "placeOfSupplyOverride": {
+      "upstream": {
+        "Version": "1.1",
+        "TranDtls": {
+          "TaxSch": "GST",
+          "SupTyp": "B2B",
+          "RegRev": "N",
+          "IgstOnIntra": "N"
+        },
+        "DocDtls": {
+          "Typ": "INV",
+          "No": "TEST-1",
+          "Dt": "20/11/2026"
+        },
+        "SellerDtls": {
+          "Gstin": "27AAAAA0000A1Z2",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27"
+        },
+        "BuyerDtls": {
+          "Gstin": "27BBBBB0000B1ZT",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27",
+          "Pos": "27"
+        },
+        "ItemList": [
+          {
+            "SlNo": "1",
+            "PrdDesc": "Synthetic goods",
+            "IsServc": "N",
+            "HsnCd": "8504",
+            "Qty": 10,
+            "Unit": "NOS",
+            "UnitPrice": 1000,
+            "TotAmt": 10000,
+            "Discount": 0,
+            "AssAmt": 10000,
+            "GstRt": 18,
+            "IgstAmt": 0,
+            "CgstAmt": 900,
+            "SgstAmt": 900,
+            "CesRt": 0,
+            "CesAmt": 0,
+            "TotItemVal": 11800
+          }
+        ],
+        "ValDtls": {
+          "AssVal": 10000,
+          "CgstVal": 900,
+          "SgstVal": 900,
+          "IgstVal": 0,
+          "CesVal": 0,
+          "Discount": 0,
+          "RndOffAmt": 0,
+          "TotInvVal": 11800
+        }
+      },
+      "localFix": {
+        "Version": "1.1",
+        "TranDtls": {
+          "TaxSch": "GST",
+          "SupTyp": "B2B",
+          "RegRev": "N",
+          "IgstOnIntra": "N"
+        },
+        "DocDtls": {
+          "Typ": "INV",
+          "No": "TEST-1",
+          "Dt": "20/11/2026"
+        },
+        "SellerDtls": {
+          "Gstin": "27AAAAA0000A1Z2",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27"
+        },
+        "BuyerDtls": {
+          "Gstin": "27BBBBB0000B1ZT",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27",
+          "Pos": "29"
+        },
+        "ItemList": [
+          {
+            "SlNo": "1",
+            "PrdDesc": "Synthetic goods",
+            "IsServc": "N",
+            "HsnCd": "8504",
+            "Qty": 10,
+            "Unit": "NOS",
+            "UnitPrice": 1000,
+            "TotAmt": 10000,
+            "Discount": 0,
+            "AssAmt": 10000,
+            "GstRt": 18,
+            "IgstAmt": 1800,
+            "CgstAmt": 0,
+            "SgstAmt": 0,
+            "CesRt": 0,
+            "CesAmt": 0,
+            "TotItemVal": 11800
+          }
+        ],
+        "ValDtls": {
+          "AssVal": 10000,
+          "CgstVal": 0,
+          "SgstVal": 0,
+          "IgstVal": 1800,
+          "CesVal": 0,
+          "Discount": 0,
+          "RndOffAmt": 0,
+          "TotInvVal": 11800
+        }
+      }
+    },
+    "buyerStateDefault": {
+      "upstream": {
+        "Version": "1.1",
+        "TranDtls": {
+          "TaxSch": "GST",
+          "SupTyp": "B2B",
+          "RegRev": "N",
+          "IgstOnIntra": "N"
+        },
+        "DocDtls": {
+          "Typ": "INV",
+          "No": "TEST-1",
+          "Dt": "20/11/2026"
+        },
+        "SellerDtls": {
+          "Gstin": "27AAAAA0000A1Z2",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27"
+        },
+        "BuyerDtls": {
+          "Gstin": "29BBBBB0000B1ZT",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Bengaluru",
+          "Pin": 560001,
+          "Stcd": "29",
+          "Pos": "29"
+        },
+        "ItemList": [
+          {
+            "SlNo": "1",
+            "PrdDesc": "Synthetic goods",
+            "IsServc": "N",
+            "HsnCd": "8504",
+            "Qty": 1,
+            "Unit": "NOS",
+            "UnitPrice": 1000,
+            "TotAmt": 1000,
+            "Discount": 0,
+            "AssAmt": 1000,
+            "GstRt": 18,
+            "IgstAmt": 180,
+            "CgstAmt": 0,
+            "SgstAmt": 0,
+            "CesRt": 0,
+            "CesAmt": 0,
+            "TotItemVal": 1180
+          }
+        ],
+        "ValDtls": {
+          "AssVal": 1000,
+          "CgstVal": 0,
+          "SgstVal": 0,
+          "IgstVal": 180,
+          "CesVal": 0,
+          "Discount": 0,
+          "RndOffAmt": 0,
+          "TotInvVal": 1180
+        }
+      },
+      "localFix": {
+        "Version": "1.1",
+        "TranDtls": {
+          "TaxSch": "GST",
+          "SupTyp": "B2B",
+          "RegRev": "N",
+          "IgstOnIntra": "N"
+        },
+        "DocDtls": {
+          "Typ": "INV",
+          "No": "TEST-1",
+          "Dt": "20/11/2026"
+        },
+        "SellerDtls": {
+          "Gstin": "27AAAAA0000A1Z2",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Mumbai",
+          "Pin": 400001,
+          "Stcd": "27"
+        },
+        "BuyerDtls": {
+          "Gstin": "29BBBBB0000B1ZT",
+          "LglNm": "Synthetic Business",
+          "Addr1": "Test Road",
+          "Loc": "Bengaluru",
+          "Pin": 560001,
+          "Stcd": "29",
+          "Pos": "29"
+        },
+        "ItemList": [
+          {
+            "SlNo": "1",
+            "PrdDesc": "Synthetic goods",
+            "IsServc": "N",
+            "HsnCd": "8504",
+            "Qty": 1,
+            "Unit": "NOS",
+            "UnitPrice": 1000,
+            "TotAmt": 1000,
+            "Discount": 0,
+            "AssAmt": 1000,
+            "GstRt": 18,
+            "IgstAmt": 180,
+            "CgstAmt": 0,
+            "SgstAmt": 0,
+            "CesRt": 0,
+            "CesAmt": 0,
+            "TotItemVal": 1180
+          }
+        ],
+        "ValDtls": {
+          "AssVal": 1000,
+          "CgstVal": 0,
+          "SgstVal": 0,
+          "IgstVal": 180,
+          "CesVal": 0,
+          "Discount": 0,
+          "RndOffAmt": 0,
+          "TotInvVal": 1180
+        }
+      }
+    }
+  }
+}
