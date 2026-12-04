@@ -8,7 +8,16 @@ Run `node --test tests/native-export-evidence.test.js` to replay two real export
 
 ## Try it
 
-Open the [browser demo](https://gstproof.smallsnipe8.chatgpt.site/) to check JSON locally or try the synthetic samples. Invoice JSON stays in the browser.
+Open the [browser demo](https://gstproof.smallsnipe8.chatgpt.site/) to check JSON locally or try the synthetic samples. If you know the original place of supply, enter its code under **Supply known transaction context** and run the check again. **Download run JSON** saves the source invoice and findings on your device.
+
+To turn a browser finding into a reproducible check, put the download in a directory as `run.json` and pass the finding ID from that file:
+
+```sh
+node src/cli.js repro /path/to/run-directory --finding finding-00001
+node --test /path/to/run-directory/repro/finding-00001.test.cjs
+```
+
+This replays detection on the saved input. Use the built-in samples when sharing a run publicly.
 
 From this project directory, with Node.js 20 or later for `check-json` (use Node.js 22 or later for the full adapter suite):
 
@@ -58,7 +67,7 @@ The expanded runs also include **injected** checker controls, separate from targ
 
 GSTProof does not contact an IRP or establish that a portal accepted or rejected an invoice. For a supported JSON file, GSTProof checks offline arithmetic and consistency rules and links findings to their sources. Some checks need context that cannot be inferred from the exported JSON, such as the intended place of supply. A result only covers the rules and fields listed in [rule coverage](RULE_COVERAGE.md); it is not tax advice or complete IRP validation.
 
-The browser demo in `demo/` processes JSON locally. It includes a clean sample, the repeated-discount sample and a place-of-supply sample. The place-of-supply check needs an independently supplied expected state; the exported JSON alone cannot establish that intent. The public demo runs the checker in the browser; an internally consistent change to place of supply requires independent transaction context to detect.
+The browser demo in `demo/` processes JSON locally. It includes a clean sample, the repeated-discount sample and a place-of-supply sample. The place-of-supply check uses an expected state supplied from the original transaction.
 
 Adapters call pinned target code and translate its output for the checker. Their prerequisites and tested scope vary; see the [inventory](runs/targets/INVENTORY.md). To generate a test for an existing saved finding:
 

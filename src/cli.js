@@ -5,6 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { checkInvoice } = require('./engine');
+const { addFindingIds, checkEInvoice, summarize } = require('./einvoice-run');
 const { generateCases } = require('../fixtures/generate');
 const { asJson, asMarkdown, asHtml } = require('./report');
 
@@ -27,20 +28,6 @@ async function loadAdapter(specifier) {
   if (!fs.existsSync(file)) throw new Error(`Adapter not found: ${file}`);
   const imported = await import(pathToFileURL(file));
   return imported.default || imported;
-}
-
-function summarize(cases) {
-  const findings = cases.flatMap((item) => item.findings);
-  return {
-    errors: findings.filter((finding) => finding.severity === 'error').length,
-    roundingNotes: findings.filter((finding) => finding.severity === 'rounding note').length,
-    cleanCases: cases.filter((item) => item.findings.every((finding) => finding.severity !== 'error')).length,
-  };
-}
-
-function addFindingIds(cases) {
-  let nextId = 1;
-  for (const row of cases) for (const finding of row.findings) finding.id = `finding-${String(nextId++).padStart(5, '0')}`;
 }
 
 async function checkWithAdapter(flags) {
@@ -77,19 +64,15 @@ async function checkWithAdapter(flags) {
 }
 
 function checkJson(file, flags) {
-  const expectedPos = flags['expected-pos'];
-  if (expectedPos !== undefined && !/^(0[1-9]|[12][0-9]|3[0-8]|96|97)$/.test(expectedPos)) {
-    throw new Error('--expected-pos must be a two-digit state or territory code (01–38, 96 or 97).');
-  }
+  const inputFile = path.resolve(file);
   const input = JSON.parse(fs.readFileSync(file, 'utf8'));
-  const payload = input?.doc && !input?.ItemList ? input.doc : input;
-  validateCheckJsonPayload(payload);
-  const checked = checkInvoice(payload, { source: path.resolve(file), expectedPlaceOfSupply: expectedPos });
-  const rows = [{ caseId: path.basename(file), input: payload, invoice: checked.invoice, findings: checked.findings }];
-  addFindingIds(rows);
-  const run = { tool: 'gstproof', adapter: null, inputFile: path.resolve(file), pin: null, seed: null,
-    cases: rows, summary: summarize(rows) };
-  if (expectedPos !== undefined) run.expectedPlaceOfSupply = expectedPos;
+  const run = checkEInvoice(input, {
+    expectedPlaceOfSupply: flags['expected-pos'],
+    contextLabel: '--expected-pos',
+    source: inputFile,
+    caseId: path.basename(file),
+    inputFile,
+  });
   if (flags.out) saveRun(run, flags.out);
   process.stdout.write(flags.json ? asJson(run) : asText(run));
   process.exitCode = run.summary.errors > 0 ? 1 : 0;
@@ -147,7 +130,7 @@ function buildRepro(runDirectory, findingId) {
   if (target.finding.severity !== 'error') {
     throw new Error(`Cannot generate a fix regression from a ${target.finding.severity || 'non-error'} finding; select a finding above tolerance.`);
   }
-  const directory = path.join(path.dirname(runFile), 'repro');
+  const directory = path.join(fs.realpathSync(path.dirname(runFile)), 'repro');
   const checkerRoot = path.resolve(__dirname, '..');
   const filename = `${findingId}.test.cjs`;
   const testFile = path.join(directory, filename);

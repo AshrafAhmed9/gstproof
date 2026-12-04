@@ -15,11 +15,15 @@ GSTProof helps developers catch discrepancies in Indian GST invoices before rele
 | Review | An independent Codex agent challenged zero-tax, export, and SEZ assumptions. A later target run exposed a false positive for valid line discounts. The original result and the corrected replay remain available. | [Review excerpt](CODEX-TRANSCRIPT.md#review-special-tax-cases-independently) · [Original control](../runs/targets/simple-line-discount-control.json) · [Corrected control](../runs/targets/simple-line-discount-after-fix.json) |
 | Document | Wrote a quickstart with expected output, documented which fields and rules the checker covers, and recorded target versions and prerequisites. | [README](../README.md) · [Rule coverage](../RULE_COVERAGE.md) · [Target inventory](../runs/targets/INVENTORY.md) |
 | Ship | Published the public repository and deployed the browser demo on ChatGPT Sites. Checked desktop and mobile with fresh Chrome profiles. On December 5, a fresh anonymous clone rebuilt successfully and passed all 40 tests. | [Release record](CODEX-TRANSCRIPT.md#publish-and-verify-the-release) · [Browser verification](CODEX-TRANSCRIPT.md#exercise-the-deployed-demo) |
-| Automate | Added a CLI command that turns a saved finding into a runnable regression test. The test suite checks generated tests against both faulty and fixed adapter output. A GitHub Actions workflow runs the build and test suite on pull requests and pushes to main. | [Repro command](../README.md#what-the-checker-does) · [Generated-test checks](../tests/repro.test.js) · [Verification workflow](../.github/workflows/verify.yml) |
+| Automate | Added a CLI command that turns a saved finding into a runnable regression test. The test suite checks generated tests against both faulty and fixed adapter output. A GitHub Actions workflow runs the build and test suite on pull requests and pushes to main. | [Repro command](../README.md#what-the-checker-does) · [Generated-test checks](../tests/repro.test.js) · [GitHub Actions results](https://github.com/AshrafAhmed9/gstproof/actions/workflows/verify.yml) |
 
 ## Reproduce the result
 
 Run `node --test tests/native-export-evidence.test.js` from a local checkout. The same synthetic inputs went through pinned upstream code and a patched local copy. The tests show where a total-only comparison misses a duplicate discount, where an independent state code exposes the wrong place of supply, and where the original clean export stays identical. [Recorded inputs and outcomes](../runs/fixes/README.md#replay-the-native-exports)
+
+The live demo also accepts a place-of-supply code from the original transaction and downloads a run that the CLI can replay. The browser parity tests take a browser-generated run through the CLI and execute the resulting Node test. [Browser-to-CLI instructions](../README.md#try-it) · [Automated replay](../demo/parity.test.cjs)
+
+The first browser-to-CLI test failed on macOS because a downloaded run could live under a symlinked directory. The generated test resolved its relative path from the physical directory while the generator had used the path as typed. The generator now resolves the run directory before calculating that path, and the same end-to-end test covers the fix.
 
 ## Codex capabilities and model choices
 

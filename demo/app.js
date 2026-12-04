@@ -3,7 +3,10 @@ const input = document.querySelector('#json');
 const output = document.querySelector('#output');
 const contextBox = document.querySelector('#context');
 const inputSource = document.querySelector('#input-source');
-let trustedContext = null;
+const expectedPos = document.querySelector('#expected-pos');
+const reportExport = document.querySelector('#export');
+let sampleContext = false;
+let currentRun = null;
 let inputVersion = 0;
 function el(tag, text, className) { const e = document.createElement(tag); if (text != null) e.textContent = text; if (className) e.className = className; return e; }
 function message(text, isError = true) { output.replaceChildren(el('div', text, `status${isError ? ' error' : ''}`)); }
@@ -14,20 +17,14 @@ function displayValue(value, finding) {
   return String(value);
 }
 function check() {
+  currentRun = null;
+  reportExport.hidden = true;
   try {
-    const parsed = JSON.parse(input.value);
-    const payload = parsed?.doc && !parsed?.ItemList ? parsed.doc : parsed;
-    if (!payload || typeof payload !== 'object' || Array.isArray(payload) || !Array.isArray(payload.ItemList) || !payload.ItemList.length || !payload.ValDtls || typeof payload.ValDtls !== 'object' || Array.isArray(payload.ValDtls)) {
-      message('Unsupported input. Supply an e-invoice object with a non-empty ItemList and ValDtls, or a wrapper with that object in doc.'); return;
-    }
-    const requiredLine = ['TotAmt', 'AssAmt', 'GstRt', 'TotItemVal'];
-    const numeric = value => value !== null && value !== '' && Number.isFinite(Number(value));
-    if (!payload.SellerDtls?.Stcd || !payload.BuyerDtls?.Pos || !numeric(payload.ValDtls.TotInvVal) || payload.ItemList.some(line => !line || typeof line !== 'object' || requiredLine.some(key => !numeric(line[key])))) {
-      message('Unsupported or incomplete invoice. SellerDtls.Stcd, BuyerDtls.Pos, ValDtls.TotInvVal and each line’s TotAmt, AssAmt, GstRt and TotItemVal are required for these checks.'); return;
-    }
-    const findings = GSTProof.checkInvoice(payload, trustedContext || {}).findings;
-    const errors = findings.filter(x => x.severity === 'error').length;
-    const notes = findings.filter(x => x.severity === 'rounding note').length;
+    currentRun = GSTProof.checkEInvoice(JSON.parse(input.value), {
+      expectedPlaceOfSupply: expectedPos.value.trim() || undefined,
+      caseId: 'invoice.json',
+    });
+    const { cases: [{ findings }], summary: { errors, roundingNotes: notes } } = currentRun;
     output.replaceChildren(el('div', errors ? `${errors} ${errors === 1 ? 'finding' : 'findings'} above tolerance${notes ? ` · ${notes} rounding ${notes === 1 ? 'note' : 'notes'}` : ''}` : notes ? `No findings above tolerance · ${notes} rounding ${notes === 1 ? 'note' : 'notes'}` : 'No findings in the supported checks', `status${errors ? ' error' : ''}`));
     for (const f of findings) {
       const section = el('article', null, 'finding');
@@ -40,18 +37,102 @@ function check() {
       for (const [i,url] of urls.entries()) { const a=el('a', urls.length > 1 ? `Source ${i+1}` : 'Rule source'); a.href=url; a.target='_blank'; a.rel='noopener noreferrer'; section.append(a,document.createTextNode('  ')); }
       output.append(section);
     }
-  } catch (error) { message(error instanceof SyntaxError ? `Invalid JSON: ${error.message}` : `Could not check this invoice: ${error.message}`); }
+    reportExport.hidden = false;
+  } catch (error) {
+    message(error instanceof SyntaxError ? `Invalid JSON: ${error.message}` : error.message);
+  }
 }
-function resetContext() { trustedContext=null; contextBox.hidden=true; }
-input.addEventListener('input', () => { inputVersion += 1; inputSource.textContent = 'Your pasted or edited JSON'; resetContext(); });
-document.querySelector('#check').addEventListener('click', () => { inputVersion += 1; check(); });
-document.querySelector('#clear').addEventListener('click',()=>{inputVersion += 1;input.value='';inputSource.textContent='No invoice selected';resetContext();message('Paste or choose an invoice to start.',false);input.focus();});
-for (const button of document.querySelectorAll('[data-sample]')) button.addEventListener('click',()=>{inputVersion += 1;const name=button.dataset.sample;inputSource.textContent=`Synthetic example: ${button.textContent.toLowerCase()}`;input.value=JSON.stringify(GSTProofSamples[name],null,2);trustedContext=name==='place-of-supply'?{expectedPlaceOfSupply:'29'}:null;contextBox.hidden=!trustedContext;check();});
-async function readFile(file) { if (!file) return; const version = ++inputVersion; resetContext(); try { const text = await file.text(); if (version !== inputVersion) return; input.value=text; inputSource.textContent='Your selected file'; check(); } catch { if (version === inputVersion) message('Could not read the selected file.'); } }
-document.querySelector('#file').addEventListener('change',e=>{readFile(e.target.files[0]);e.target.value='';});
-for (const type of ['dragenter','dragover']) input.addEventListener(type,e=>{e.preventDefault();input.classList.add('drag');});
-for (const type of ['dragleave','drop']) input.addEventListener(type,e=>{e.preventDefault();input.classList.remove('drag');});
-input.addEventListener('drop',e=>readFile(e.dataTransfer.files[0]));
 
-// Start with the synthetic repeated-discount example; later input replaces it.
+function invalidateResult() {
+  if (currentRun) message('Check the invoice again to update the result.', false);
+  currentRun = null;
+  reportExport.hidden = true;
+}
+
+function resetContext() {
+  expectedPos.value = '';
+  sampleContext = false;
+  contextBox.open = false;
+}
+
+input.addEventListener('input', () => {
+  inputVersion += 1;
+  inputSource.textContent = 'Your pasted or edited JSON';
+  if (sampleContext) resetContext();
+  invalidateResult();
+});
+expectedPos.addEventListener('input', () => {
+  sampleContext = false;
+  invalidateResult();
+});
+document.querySelector('#check').addEventListener('click', () => {
+  inputVersion += 1;
+  check();
+});
+document.querySelector('#clear').addEventListener('click', () => {
+  inputVersion += 1;
+  input.value = '';
+  inputSource.textContent = 'No invoice selected';
+  resetContext();
+  invalidateResult();
+  message('Paste or choose an invoice to start.', false);
+  input.focus();
+});
+for (const button of document.querySelectorAll('[data-sample]')) {
+  button.addEventListener('click', () => {
+    inputVersion += 1;
+    const name = button.dataset.sample;
+    inputSource.textContent = `Synthetic example: ${button.textContent.toLowerCase()}`;
+    input.value = JSON.stringify(GSTProofSamples[name], null, 2);
+    resetContext();
+    if (name === 'place-of-supply') {
+      expectedPos.value = '29';
+      sampleContext = true;
+      contextBox.open = true;
+    }
+    check();
+  });
+}
+document.querySelector('#download').addEventListener('click', () => {
+  if (!currentRun) return;
+  const blob = new Blob([JSON.stringify(currentRun, null, 2) + '\n'], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const link = el('a');
+  link.href = url;
+  link.download = 'run.json';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+
+async function readFile(file) {
+  if (!file) return;
+  const version = ++inputVersion;
+  resetContext();
+  invalidateResult();
+  try {
+    const text = await file.text();
+    if (version !== inputVersion) return;
+    input.value = text;
+    inputSource.textContent = 'Your selected file';
+    check();
+  } catch {
+    if (version === inputVersion) message('Could not read the selected file.');
+  }
+}
+const fileInput = document.querySelector('#file');
+document.querySelector('#choose-file').addEventListener('click', () => fileInput.click());
+fileInput.addEventListener('change', () => {
+  readFile(fileInput.files[0]);
+  fileInput.value = '';
+});
+for (const type of ['dragenter', 'dragover']) input.addEventListener(type, (event) => {
+  event.preventDefault();
+  input.classList.add('drag');
+});
+for (const type of ['dragleave', 'drop']) input.addEventListener(type, (event) => {
+  event.preventDefault();
+  input.classList.remove('drag');
+});
+input.addEventListener('drop', (event) => readFile(event.dataTransfer.files[0]));
+
 document.querySelector('[data-sample=twinntechies]').click();
