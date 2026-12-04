@@ -53,3 +53,70 @@ test('the browser rejects invalid expected states and coerced required amounts',
     assert.throws(() => browser.GSTProof.checkEInvoice(invalid, {}), /Unsupported or incomplete invoice/);
   }
 });
+
+test('the demo downloads only the current run and clears example context on edit', async () => {
+  const nodes = new Map();
+  function element() {
+    const handlers = new Map();
+    return {
+      value: '', hidden: false, open: false, children: [],
+      addEventListener(type, handler) { handlers.set(type, handler); },
+      append(...children) { this.children.push(...children); },
+      replaceChildren(...children) { this.children = children; },
+      click() { handlers.get('click')?.(); },
+      edit(value) { this.value = value; handlers.get('input')?.(); },
+    };
+  }
+  function select(selector) {
+    if (!nodes.has(selector)) nodes.set(selector, element());
+    return nodes.get(selector);
+  }
+  const names = ['clean', 'twinntechies', 'place-of-supply'];
+  const examples = names.map((name) => Object.assign(select(`[data-sample=${name}]`), {
+    dataset: { sample: name }, textContent: name,
+  }));
+  const downloads = [];
+  const document = {
+    querySelector: select,
+    querySelectorAll: () => examples,
+    createElement: element,
+    createTextNode: (text) => text,
+  };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, 'app.js'), 'utf8'), {
+    document, GSTProof: browser.GSTProof, Blob,
+    GSTProofSamples: Object.fromEntries(names.map((name) => [name, require(`../samples/${name}.json`)])),
+    URL: {
+      createObjectURL(blob) { downloads.push(blob); return 'blob:test'; },
+      revokeObjectURL() {},
+    },
+    setTimeout: (callback) => callback(),
+  });
+
+  const download = select('#download');
+  const report = select('#export');
+  const code = select('#expected-pos');
+  const json = select('#json');
+
+  examples[2].click();
+  assert.equal(code.value, '29');
+  assert.equal(report.hidden, false);
+  download.click();
+  assert.equal(JSON.parse(await downloads[0].text()).expectedPlaceOfSupply, '29');
+
+  json.edit(json.value);
+  assert.equal(code.value, '');
+  assert.equal(report.hidden, true);
+  download.click();
+  assert.equal(downloads.length, 1);
+
+  code.edit('29');
+  select('#check').click();
+  download.click();
+  assert.equal(JSON.parse(await downloads[1].text()).summary.errors, 1);
+
+  examples[0].click();
+  download.click();
+  const cleanRun = JSON.parse(await downloads[2].text());
+  assert.equal(cleanRun.expectedPlaceOfSupply, undefined);
+  assert.equal(cleanRun.summary.errors, 0);
+});
