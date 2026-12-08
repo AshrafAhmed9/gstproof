@@ -58,9 +58,12 @@ test('the demo downloads only the current run and clears example context on edit
   const nodes = new Map();
   function element() {
     const handlers = new Map();
+    const attributes = new Map();
     return {
       value: '', hidden: false, open: false, children: [],
       addEventListener(type, handler) { handlers.set(type, handler); },
+      setAttribute(name, value) { attributes.set(name, value); },
+      getAttribute(name) { return attributes.get(name); },
       append(...children) { this.children.push(...children); },
       replaceChildren(...children) { this.children = children; },
       click() { handlers.get('click')?.(); },
@@ -97,13 +100,17 @@ test('the demo downloads only the current run and clears example context on edit
   const code = select('#expected-pos');
   const json = select('#json');
 
+  assert.equal(examples[1].getAttribute('aria-pressed'), 'true');
   examples[2].click();
+  assert.equal(examples[1].getAttribute('aria-pressed'), 'false');
+  assert.equal(examples[2].getAttribute('aria-pressed'), 'true');
   assert.equal(code.value, '29');
   assert.equal(report.hidden, false);
   download.click();
   assert.equal(JSON.parse(await downloads[0].text()).expectedPlaceOfSupply, '29');
 
   json.edit(json.value);
+  assert.equal(examples[2].getAttribute('aria-pressed'), 'false');
   assert.equal(code.value, '');
   assert.equal(report.hidden, true);
   download.click();
