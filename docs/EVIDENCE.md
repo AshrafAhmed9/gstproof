@@ -27,7 +27,7 @@ The first browser-to-CLI test failed on macOS because a downloaded run could liv
 
 The [upstream pull request](https://github.com/twinntechies/gst-invoice/pull/1) proposes only the line-discount fix and adds a regression to the package’s own Bun suite. It reproduced ₹962 versus ₹1,062 at the upstream tip. After the fix, all 33 upstream tests and the package build passed. Maintainer review was pending on December 8.
 
-The [pull request workflow](https://github.com/AshrafAhmed9/gstproof/pull/2) exercised the pinned exporter and three saved checks in GitHub Actions. Hosted Codex review is opt-in and remains disabled pending API credential configuration. The December review results below came from the local CLI.
+The [pull request workflow](https://github.com/AshrafAhmed9/gstproof/pull/2) exercised the pinned exporter and three saved checks in GitHub Actions. That Actions run skipped the opt-in hosted Codex step. The December review findings came from the local CLI.
 
 ## Codex capabilities and model choices
 
