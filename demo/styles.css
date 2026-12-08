@@ -271,6 +271,9 @@ h1 span { display: block; }
 .section-head { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: .65rem 1rem; }
 .subtle { color: var(--muted); font-size: .93rem; line-height: 1.5; margin-top: .3rem; }
 
+.file-status { color: var(--muted); font-size: .93rem; }
+.file-status:not(:empty) { margin-top: .8rem; }
+
 .input-source {
   margin-top: 1rem;
   border: 1px solid var(--soft-rule);
@@ -352,7 +355,7 @@ textarea.drag { outline: 3px solid var(--focus); }
 }
 
 .footer > div:first-child { max-width: 48rem; }
-.footer strong { color: var(--ink); }
+.footer h2 { color: var(--ink); font-size: 1rem; margin-bottom: .25rem; }
 
 .sr-only {
   position: absolute;
@@ -397,3 +400,5 @@ textarea.drag { outline: 3px solid var(--focus); }
   .hero-actions { gap: .55rem .85rem; }
   .example-totals dt { font-size: .88rem; }
 }
+
+button:disabled { opacity: .58; cursor: wait; }

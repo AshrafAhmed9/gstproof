@@ -38,7 +38,7 @@
 
       <article class="example" aria-labelledby="example-heading">
         <p class="eyebrow">Built-in example</p>
-        <h2 id="example-heading">A discount entered twice</h2>
+        <h2 id="example-heading">Possible duplicate discount</h2>
         <dl class="example-totals">
           <div>
             <dt>Reported total</dt>
@@ -74,6 +74,7 @@
             <button id="choose-file" class="button button-secondary" type="button">Choose JSON file</button>
             <input id="file" type="file" accept=".json,application/json" hidden>
           </div>
+          <p id="file-status" class="file-status" role="status"></p>
           <p id="input-source" class="input-source" aria-live="polite">No invoice selected</p>
           <label for="json" class="sr-only">Invoice JSON</label>
           <textarea id="json" spellcheck="false" autocapitalize="off" aria-describedby="input-help" placeholder="Paste e-invoice JSON here"></textarea>
@@ -107,7 +108,7 @@
 
     <footer class="footer">
       <div>
-        <p><strong>Checks and limits</strong></p>
+        <h2>Checks and limits</h2>
         <p>GSTProof checks selected rules offline. Only the IRP can confirm portal acceptance. Checking the original place of supply requires an independently known state code. Seek qualified advice for compliance decisions.</p>
       </div>
       <div class="footer-links">
