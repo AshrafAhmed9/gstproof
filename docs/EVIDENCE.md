@@ -15,7 +15,7 @@ GSTProof helps developers catch inconsistent totals in Indian GST e-invoice JSON
 | Review | An independent Codex agent challenged zero-tax, export, and SEZ assumptions. A later target run exposed a false positive for valid line discounts. The original result and the corrected replay remain available. | [Review excerpt](CODEX-TRANSCRIPT.md#review-special-tax-cases-independently) · [Original control](../runs/targets/simple-line-discount-control.json) · [Corrected control](../runs/targets/simple-line-discount-after-fix.json) |
 | Document | Wrote a quickstart with expected output, documented which fields and rules the checker covers, and recorded target versions and prerequisites. | [README](../README.md) · [Rule coverage](../RULE_COVERAGE.md) · [Target inventory](../runs/targets/INVENTORY.md) |
 | Ship | Published the public repository and deployed the browser demo on ChatGPT Sites. Checked desktop and mobile with fresh Chrome profiles. GitHub Actions passed all 46 tests for the December 5 release with browser-to-CLI replay. | [Release record](CODEX-TRANSCRIPT.md#publish-and-verify-the-release) · [Browser verification](CODEX-TRANSCRIPT.md#exercise-the-deployed-demo) · [46-test release check](https://github.com/AshrafAhmed9/gstproof/actions/runs/47404259252) |
-| Automate | Added a CLI command that turns a saved finding into a runnable regression test. The test suite checks generated tests against both faulty and fixed adapter output. A GitHub Actions workflow runs the build and test suite on pull requests and pushes to main. | [Repro command](../README.md#what-the-checker-does) · [Generated-test checks](../tests/repro.test.js) · [GitHub Actions results](https://github.com/AshrafAhmed9/gstproof/actions/workflows/verify.yml) |
+| Automate | Added a CLI command that turns a saved finding into a runnable regression test. The test suite checks generated tests against both faulty and fixed adapter output. GitHub Actions runs the build and tests. A second workflow reruns the pinned exporter and the three saved checks on relevant pull requests, with an opt-in Codex review and comment. | [Repro command](../README.md#what-the-checker-does) · [Generated-test checks](../tests/repro.test.js) · [Build and test results](https://github.com/AshrafAhmed9/gstproof/actions/workflows/verify.yml) · [Pinned replay run](https://github.com/AshrafAhmed9/gstproof/actions/runs/48035816056) |
 
 ## Reproduce the result
 
@@ -24,6 +24,10 @@ Run `node --test tests/native-export-evidence.test.js` from a local checkout. Th
 The live demo also accepts a place-of-supply code from the original transaction and downloads a run that the CLI can replay. The browser parity tests take a browser-generated run through the CLI and execute the resulting Node test. [Browser-to-CLI instructions](../README.md#try-it) · [Automated replay](../demo/parity.test.cjs)
 
 The first browser-to-CLI test failed on macOS because a downloaded run could live under a symlinked directory. The generated test resolved its relative path from the physical directory while the generator had used the path as typed. The generator now resolves the run directory before calculating that path, and the same end-to-end test covers the fix.
+
+The [upstream pull request](https://github.com/twinntechies/gst-invoice/pull/1) proposes only the line-discount fix and adds a regression to the package’s own Bun suite. It reproduced ₹962 versus ₹1,062 at the upstream tip. After the fix, all 33 upstream tests and the package build passed. Maintainer review was pending on December 8.
+
+The [pull request workflow](https://github.com/AshrafAhmed9/gstproof/pull/2) exercised the pinned exporter and three saved checks in GitHub Actions. Hosted Codex review is opt-in and remains disabled pending API credential configuration. The December review results below came from the local CLI.
 
 ## Codex capabilities and model choices
 
@@ -36,7 +40,7 @@ The original Codex session records the parent session settings and the sub-agent
 | `gpt-6.1-terra`, low on the initial probes | Exercised existing and newly selected billing targets. | The tasks called for inspecting pinned implementations and running explicit inputs against each. |
 | `gpt-6.1-terra` and `gpt-6-luna`, effort unspecified in later requests | Terra took bounded target and browser work. Luna audited the release independently. | The work could proceed in parallel and be checked through reproducible outputs. |
 
-Codex sub-agents let implementation and review proceed independently. Codex terminal runs exercised native code and repeated tests on clean Git checkouts. Codex used the Sites integration to publish the browser build. Invoice evaluation itself runs locally with deterministic rules.
+Codex sub-agents let implementation and review proceed independently. Codex terminal runs exercised native code and repeated tests on clean Git checkouts. Codex used the Sites integration to publish the browser build. Invoice evaluation itself runs locally with deterministic rules. The December PRs record actual effort choices and a same-diff comparison at low and high effort. [December reviews](CODEX-TRANSCRIPT.md#december-8-pull-request-reviews)
 
 ## What the evidence covers
 

@@ -67,3 +67,17 @@ The session also records these model and reasoning-effort settings.
 | 2698, 2728 | Delegate Phase 1 implementation and independent review | `gpt-6-luna` | Low |
 | 3219, 3225 | Delegate target expansion and the browser demo | `gpt-6.1-terra` | Unspecified in the request |
 | 3706 | Delegate the release audit | `gpt-6-luna` | Unspecified in the request |
+
+
+## December 8 pull request reviews
+
+These reviews ran through the authenticated Codex CLI with a read-only sandbox. The effort column records the setting supplied when each review started.
+
+| Change | Model | Effort | Reason and observed result |
+| --- | --- | --- | --- |
+| [Quickstart and evidence opening](https://github.com/AshrafAhmed9/gstproof/pull/1) | `gpt-6.2-sol` | Low | Checked numbers and citations against fixed artifacts. The review flagged that the November transcript could not support the December test count. The PR now attributes the 46 tests to the December CI log. |
+| [Pinned replay and review workflow](https://github.com/AshrafAhmed9/gstproof/pull/2) | `gpt-6.2-sol` | Medium | Needed to trace the trigger, checkout, replay, and posting across jobs. The review identified uncovered changes to the checker and fixture inputs, and a mismatch between the trigger paths and the diff shown to Codex. The follow-up commit addresses both. |
+| [Upstream exporter patch](https://github.com/twinntechies/gst-invoice/pull/1) | `gpt-6.2-sol` | Low | Tested whether low effort was enough for a one-line serialization fix with a focused regression. This run reported no concrete correctness findings. |
+| [Same upstream exporter patch](https://github.com/twinntechies/gst-invoice/pull/1) | `gpt-6.2-sol` | High | Repeated the same read-only prompt on the same diff to see whether more effort surfaced an edge case. This run also reported no concrete correctness findings. |
+
+The two upstream runs are one comparison on one patch. The regression provided the stronger check. It reconciled the original export to ₹962 against its reported ₹1,062, then passed with the line discount counted once. The unchanged no-discount case passed in both runs of the focused test.

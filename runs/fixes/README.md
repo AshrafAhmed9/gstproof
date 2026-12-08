@@ -1,6 +1,6 @@
 # Pinned target fix proofs
 
-These runs use synthetic invoices and the exact target commits shown below. The targets were not edited in their original evidence checkouts. No portal submission or maintainer contact was made.
+These runs use synthetic invoices and the exact target commits shown below. The original evidence checkouts stayed unmodified, and the runs made no portal calls. The later [upstream pull request](https://github.com/twinntechies/gst-invoice/pull/1) carries the discount-only fix and a regression in the maintainer’s Bun suite.
 
 | Target | Pin | Baseline → fixed checker errors | Target test result |
 | --- | --- | ---: | --- |
