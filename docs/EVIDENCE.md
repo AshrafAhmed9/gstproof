@@ -1,8 +1,8 @@
 # GSTProof · Codex evidence pack
 
-GSTProof helps developers catch discrepancies in Indian GST invoices before release. In a synthetic Rsam case, a ₹100 discount on a ₹1,000 item should reduce the taxable value to ₹900. With ₹162 GST, the sale total is ₹1,062. The billing code returned ₹1,080. GSTProof identified the field and expected value, and a regression test exercised the same input against pinned code. [Saved run](../runs/probe-exit/rsam/run.json) · [Before and after](../runs/fixes/README.md)
+GSTProof helps developers catch inconsistent totals in Indian GST e-invoice JSON. The demo opens with a synthetic export that reports ₹1,062 and repeats a ₹100 line discount in the header. The exported fields reconcile to ₹962 under IRP rule 2189. The pinned exporter test and its clean control show what changes when the duplicate discount is removed. [Try the demo](https://gstproof.smallsnipe8.chatgpt.site/) · [Saved run](../runs/probe-exit/twinntechies-2189/run.json) · [Before and after](../runs/fixes/README.md#replay-the-native-exports)
 
-[Live demo](https://gstproof.smallsnipe8.chatgpt.site/) · [Reproduce locally](../README.md#try-it) · [Codex transcript excerpts](CODEX-TRANSCRIPT.md) · [November 23 product release](https://github.com/AshrafAhmed9/gstproof/commit/722ac46495ff3d6f94739897e823f3841e12e2f9)
+[Reproduce locally](../README.md#try-it) · [Codex transcript excerpts](CODEX-TRANSCRIPT.md)
 
 ## Eight lifecycle stages
 
@@ -14,7 +14,7 @@ GSTProof helps developers catch discrepancies in Indian GST invoices before rele
 | Test | Replayed three known discrepancies and one clean control. Added browser and Node parity, discount regressions, and focused target tests that ran red before local fixes and green after them. | [First checkpoint](CODEX-TRANSCRIPT.md#run-the-first-controlled-replays) · [Parity tests](../demo/parity.test.cjs) · [Fix verification](../runs/fixes/README.md) |
 | Review | An independent Codex agent challenged zero-tax, export, and SEZ assumptions. A later target run exposed a false positive for valid line discounts. The original result and the corrected replay remain available. | [Review excerpt](CODEX-TRANSCRIPT.md#review-special-tax-cases-independently) · [Original control](../runs/targets/simple-line-discount-control.json) · [Corrected control](../runs/targets/simple-line-discount-after-fix.json) |
 | Document | Wrote a quickstart with expected output, documented which fields and rules the checker covers, and recorded target versions and prerequisites. | [README](../README.md) · [Rule coverage](../RULE_COVERAGE.md) · [Target inventory](../runs/targets/INVENTORY.md) |
-| Ship | Published the public repository and deployed the browser demo on ChatGPT Sites. Checked desktop and mobile with fresh Chrome profiles. On December 5, a fresh anonymous clone rebuilt successfully and passed all 40 tests. | [Release record](CODEX-TRANSCRIPT.md#publish-and-verify-the-release) · [Browser verification](CODEX-TRANSCRIPT.md#exercise-the-deployed-demo) |
+| Ship | Published the public repository and deployed the browser demo on ChatGPT Sites. Checked desktop and mobile with fresh Chrome profiles. GitHub Actions passed all 46 tests for the December 5 release with browser-to-CLI replay. | [Release record](CODEX-TRANSCRIPT.md#publish-and-verify-the-release) · [Browser verification](CODEX-TRANSCRIPT.md#exercise-the-deployed-demo) · [46-test release check](https://github.com/AshrafAhmed9/gstproof/actions/runs/47404259252) |
 | Automate | Added a CLI command that turns a saved finding into a runnable regression test. The test suite checks generated tests against both faulty and fixed adapter output. A GitHub Actions workflow runs the build and test suite on pull requests and pushes to main. | [Repro command](../README.md#what-the-checker-does) · [Generated-test checks](../tests/repro.test.js) · [GitHub Actions results](https://github.com/AshrafAhmed9/gstproof/actions/workflows/verify.yml) |
 
 ## Reproduce the result
@@ -40,4 +40,4 @@ Codex sub-agents let implementation and review proceed independently. Codex term
 
 ## What the evidence covers
 
-The independent target cases and expanded matrices used synthetic invoices. The four expanded matrices contained 1,840 cases and yielded no above-tolerance errors in their tested paths after checker corrections. The scope varies by target. The project did not submit invoices to an IRP or measure defect rates among billing app users. [Expanded results and scope](../README.md#expanded-synthetic-runs)
+The independent target cases and expanded matrices used synthetic invoices. The four expanded matrices contained 1,840 cases and yielded no above-tolerance errors in their tested paths after checker corrections. The scope varies by target. [Expanded results](../README.md#expanded-synthetic-runs) · [Checker limits](../README.md#what-this-doesnt-check)
