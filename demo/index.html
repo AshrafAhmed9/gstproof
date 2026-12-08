@@ -1,4 +1,121 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Check e-invoice JSON against selected GST and IRP rules in your browser."><title>GSTProof — e-invoice inspector</title><link rel="stylesheet" href="styles.css"><script defer src="engine.bundle.js"></script><script defer src="samples.js"></script><script defer src="app.js"></script></head>
-<body><noscript><div style="padding:1rem;background:#fff2f0;color:#6e241d;text-align:center">JavaScript is required to check invoices. Enable it to use this page.</div></noscript><header><div class="brand">GST<span>Proof</span><small>e-invoice inspector</small></div><p>Checks run in your browser. Invoice data stays on this device.</p></header><main><div class="intro"><p class="eyebrow">OFFLINE CHECKER</p><h1>Check an e-invoice</h1><p>Find selected GST and IRP inconsistencies in an e-invoice JSON file, before it reaches the portal.</p>
-<p class="sample-result"><strong>Starting example</strong> The export reports ₹1,062. Its fields add up to ₹962 because a ₹100 discount appears twice. <a href="https://github.com/AshrafAhmed9/gstproof/blob/d693ea6c6449d0ad174bdd5432ed85e75fcfd52e/runs/probe-exit/twinntechies-2189/report.md">See the saved finding</a>.</p></div><div class="workspace"><section class="panel input-panel" aria-labelledby="input-heading"><div class="section-head"><div><h2 id="input-heading">Invoice JSON</h2><p>Paste, choose a file, or drop it below.</p></div><button id="choose-file" class="upload" type="button">Choose JSON file</button><input id="file" type="file" accept=".json,application/json" hidden></div><p id="input-source" class="subtle" aria-live="polite">Synthetic example: repeated discount</p><label for="json" class="sr-only">Invoice JSON</label><textarea id="json" spellcheck="false" placeholder='Paste e-invoice JSON here'></textarea><details id="context" class="context"><summary>Supply known transaction context</summary><label for="expected-pos">Expected place of supply</label><input id="expected-pos" inputmode="numeric" maxlength="2" autocomplete="off" aria-describedby="pos-help" placeholder="e.g. 29"><p id="pos-help">Use the two-digit code from the original transaction. Leave blank if you only have the export.</p></details><div class="actions"><button id="check">Check invoice</button><button id="clear" class="text-button">Clear</button></div><div class="samples"><strong>Try a synthetic example</strong><div><button data-sample="clean">Clean invoice</button><button data-sample="twinntechies">Repeated discount</button><button data-sample="place-of-supply">Place of supply</button></div></div></section><section class="panel results" aria-labelledby="results-heading"><h2 id="results-heading">Results</h2><p class="subtle">Selected offline checks against the supplied JSON.</p><div id="output" aria-live="polite"><div class="empty"><div class="empty-mark">{ }</div><h3>Ready when you are</h3><p>Check your own invoice or open an example to see the findings here.</p></div></div><div id="export" class="report-export" hidden><button id="download" type="button">Download run JSON</button><p class="subtle">Includes the original invoice and any transaction context you entered.</p></div></section></div><footer><p>Checks are limited to supported offline rules; a clean result is not a portal acceptance or tax advice. A standalone JSON cannot reveal an internally consistent change to the original place of supply.</p><div class="footer-links"><a href="https://github.com/AshrafAhmed9/gstproof/blob/main/docs/EVIDENCE.md" target="_blank" rel="noopener noreferrer">Source and evidence</a><a href="https://einvoice6.gst.gov.in/content/validation-rules/" target="_blank" rel="noopener noreferrer">IRP validation rules</a></div></footer></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check Indian GST e-invoice JSON for mismatched totals, repeated discounts and other inconsistencies. Your data stays in your browser.">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>GSTProof — Check Indian GST e-invoices</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="engine.bundle.js"></script>
+  <script defer src="samples.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#checker">Skip to invoice checker</a>
+  <header class="masthead frame">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true"></span>
+      GSTProof
+    </a>
+    <nav aria-label="Project resources">
+      <a href="https://github.com/AshrafAhmed9/gstproof/blob/main/RULE_COVERAGE.md">Rule coverage</a>
+      <a href="https://github.com/AshrafAhmed9/gstproof/blob/main/docs/EVIDENCE.md">Evidence pack</a>
+    </nav>
+  </header>
+
+  <main class="frame">
+    <section class="hero" aria-labelledby="page-heading">
+      <div class="hero-copy">
+        <h1 id="page-heading"><span>Check GST</span> <span>invoices before</span> <span>you file.</span></h1>
+        <p>Find mismatched totals, repeated discounts and other inconsistencies in Indian GST e-invoice JSON.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#checker">Open invoice checker</a>
+          <a href="https://github.com/AshrafAhmed9/gstproof/blob/d693ea6c6449d0ad174bdd5432ed85e75fcfd52e/runs/probe-exit/twinntechies-2189/report.md">See the saved finding</a>
+        </div>
+        <p class="privacy">Your invoice stays on this device.</p>
+      </div>
+
+      <article class="example" aria-labelledby="example-heading">
+        <p class="eyebrow">Built-in example</p>
+        <h2 id="example-heading">Possible duplicate discount</h2>
+        <dl class="example-totals">
+          <div>
+            <dt>Reported total</dt>
+            <dd>₹1,062</dd>
+          </div>
+          <div>
+            <dt>Expected from JSON</dt>
+            <dd>₹962</dd>
+          </div>
+        </dl>
+        <p class="example-difference"><strong>₹100 difference</strong><span>IRP rule 2189</span></p>
+      </article>
+    </section>
+
+    <noscript><p class="status error">Enable JavaScript to run the invoice checker in your browser.</p></noscript>
+    <section class="checker" aria-labelledby="checker">
+      <div class="checker-header">
+        <h2 id="checker" tabindex="-1">Invoice checker</h2>
+        <div class="samples" role="group" aria-label="Synthetic examples">
+          <button type="button" data-sample="twinntechies" aria-pressed="false">Repeated discount</button>
+          <button type="button" data-sample="clean" aria-pressed="false">Clean invoice</button>
+          <button type="button" data-sample="place-of-supply" aria-pressed="false">Place of supply</button>
+        </div>
+      </div>
+
+      <div class="workspace">
+        <section class="panel" aria-labelledby="input-heading">
+          <div class="section-head">
+            <div>
+              <h3 id="input-heading">Invoice JSON</h3>
+              <p id="input-help" class="subtle">Paste JSON or drop a file into the editor.</p>
+            </div>
+            <button id="choose-file" class="button button-secondary" type="button">Choose JSON file</button>
+            <input id="file" type="file" accept=".json,application/json" hidden>
+          </div>
+          <p id="file-status" class="file-status" role="status"></p>
+          <p id="input-source" class="input-source" aria-live="polite">No invoice selected</p>
+          <label for="json" class="sr-only">Invoice JSON</label>
+          <textarea id="json" spellcheck="false" autocapitalize="off" aria-describedby="input-help" placeholder="Paste e-invoice JSON here"></textarea>
+
+          <details id="context" class="context">
+            <summary>Supply known transaction context</summary>
+            <label for="expected-pos">Expected place of supply</label>
+            <input id="expected-pos" inputmode="numeric" maxlength="2" autocomplete="off" aria-describedby="pos-help" placeholder="e.g. 29">
+            <p id="pos-help" class="subtle">Enter the two-digit code from the original transaction if you know it.</p>
+          </details>
+
+          <div class="actions">
+            <button id="check" class="button button-primary" type="button">Check invoice</button>
+            <button id="clear" class="button button-quiet" type="button">Clear</button>
+            <a class="results-jump" href="#results-heading">View results</a>
+          </div>
+        </section>
+
+        <section class="panel results" aria-labelledby="results-heading">
+          <h3 id="results-heading" tabindex="-1">Results</h3>
+          <div id="output" aria-live="polite">
+            <p class="empty">Check an invoice to see its findings.</p>
+          </div>
+          <div id="export" class="report-export" hidden>
+            <button id="download" class="button button-secondary" type="button">Download run JSON</button>
+            <p class="subtle">Includes the original invoice and any transaction context you entered.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <h2>Checks and limits</h2>
+        <p>GSTProof checks selected rules offline. Only the IRP can confirm portal acceptance. Checking the original place of supply requires an independently known state code. Seek qualified advice for compliance decisions.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/AshrafAhmed9/gstproof">GitHub repository</a>
+        <a href="https://einvoice6.gst.gov.in/content/validation-rules/">IRP validation rules</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

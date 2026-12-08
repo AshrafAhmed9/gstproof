@@ -58,12 +58,16 @@ test('the demo downloads only the current run and clears example context on edit
   const nodes = new Map();
   function element() {
     const handlers = new Map();
+    const attributes = new Map();
     return {
       value: '', hidden: false, open: false, children: [],
       addEventListener(type, handler) { handlers.set(type, handler); },
+      setAttribute(name, value) { attributes.set(name, value); },
+      getAttribute(name) { return attributes.get(name); },
       append(...children) { this.children.push(...children); },
       replaceChildren(...children) { this.children = children; },
-      click() { handlers.get('click')?.(); },
+      click() { if (!this.disabled) handlers.get('click')?.(); },
+      drop(file) { return handlers.get('drop')?.({ dataTransfer: { files: [file] } }); },
       edit(value) { this.value = value; handlers.get('input')?.(); },
     };
   }
@@ -97,13 +101,17 @@ test('the demo downloads only the current run and clears example context on edit
   const code = select('#expected-pos');
   const json = select('#json');
 
+  assert.equal(examples[1].getAttribute('aria-pressed'), 'true');
   examples[2].click();
+  assert.equal(examples[1].getAttribute('aria-pressed'), 'false');
+  assert.equal(examples[2].getAttribute('aria-pressed'), 'true');
   assert.equal(code.value, '29');
   assert.equal(report.hidden, false);
   download.click();
   assert.equal(JSON.parse(await downloads[0].text()).expectedPlaceOfSupply, '29');
 
   json.edit(json.value);
+  assert.equal(examples[2].getAttribute('aria-pressed'), 'false');
   assert.equal(code.value, '');
   assert.equal(report.hidden, true);
   download.click();
@@ -119,4 +127,31 @@ test('the demo downloads only the current run and clears example context on edit
   const cleanRun = JSON.parse(await downloads[2].text());
   assert.equal(cleanRun.expectedPlaceOfSupply, undefined);
   assert.equal(cleanRun.summary.errors, 0);
+
+  examples[2].click();
+  const loadedExample = json.value;
+  let rejectRead;
+  const failedRead = json.drop({ text: () => new Promise((resolve, reject) => { rejectRead = reject; }) });
+  assert.equal(select('#check').disabled, true);
+  assert.equal(download.disabled, true);
+  select('#check').click();
+  rejectRead(new Error('read failed'));
+  await failedRead;
+  assert.match(select('#file-status').textContent, /Could not read/);
+  assert.equal(json.value, loadedExample);
+  assert.equal(code.value, '29');
+  assert.equal(examples[2].getAttribute('aria-pressed'), 'true');
+  assert.equal(download.disabled, false);
+  download.click();
+  assert.equal(JSON.parse(await downloads[3].text()).expectedPlaceOfSupply, '29');
+
+  let finishRead;
+  const olderRead = json.drop({ text: () => new Promise((resolve) => { finishRead = resolve; }) });
+  examples[0].click();
+  finishRead(loadedExample);
+  await olderRead;
+  assert.equal(examples[0].getAttribute('aria-pressed'), 'true');
+  assert.equal(code.value, '');
+  assert.equal(select('#file-status').textContent, '');
+  assert.equal(JSON.parse(json.value).BuyerDtls.Pos, require('../samples/clean.json').BuyerDtls.Pos);
 });

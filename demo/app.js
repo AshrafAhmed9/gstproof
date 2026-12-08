@@ -5,6 +5,10 @@ const contextBox = document.querySelector('#context');
 const inputSource = document.querySelector('#input-source');
 const expectedPos = document.querySelector('#expected-pos');
 const reportExport = document.querySelector('#export');
+const checkButton = document.querySelector('#check');
+const download = document.querySelector('#download');
+const fileStatus = document.querySelector('#file-status');
+const sampleButtons = document.querySelectorAll('[data-sample]');
 let sampleContext = false;
 let currentRun = null;
 let inputVersion = 0;
@@ -28,7 +32,7 @@ function check() {
     output.replaceChildren(el('div', errors ? `${errors} ${errors === 1 ? 'finding' : 'findings'} above tolerance${notes ? ` · ${notes} rounding ${notes === 1 ? 'note' : 'notes'}` : ''}` : notes ? `No findings above tolerance · ${notes} rounding ${notes === 1 ? 'note' : 'notes'}` : 'No findings in the supported checks', `status${errors ? ' error' : ''}`));
     for (const f of findings) {
       const section = el('article', null, 'finding');
-      section.append(el('div', `${f.severity === 'rounding note' ? 'ROUNDING NOTE' : 'FINDING'} · ${f.ruleId}`, 'rule'), el('h3', f.message), el('p', f.rule));
+      section.append(el('div', `${f.severity === 'rounding note' ? 'ROUNDING NOTE' : 'FINDING'} · ${f.ruleId}`, 'rule'), el('h4', f.message), el('p', f.rule));
       const dl = el('dl', null, 'details');
       for (const [label,value] of [['Field',f.field],['Expected',displayValue(f.expected,f)],['Actual',displayValue(f.actual,f)]]) { dl.append(el('dt',label),el('dd',value)); }
       if (typeof f.difference === 'number' && Number.isFinite(f.difference) && typeof f.expected === 'number' && typeof f.actual === 'number') { dl.append(el('dt','Difference'),el('dd',displayValue(f.difference,f))); }
@@ -49,39 +53,58 @@ function invalidateResult() {
   reportExport.hidden = true;
 }
 
+function selectSample(button) {
+  for (const sample of sampleButtons) sample.setAttribute('aria-pressed', String(sample === button));
+}
+
 function resetContext() {
   expectedPos.value = '';
   sampleContext = false;
   contextBox.open = false;
 }
 
-input.addEventListener('input', () => {
+function setFileStatus(text, reading = false) {
+  fileStatus.textContent = text;
+  checkButton.disabled = reading;
+  download.disabled = reading;
+}
+
+function cancelFileRead() {
   inputVersion += 1;
+  setFileStatus('');
+}
+
+input.addEventListener('input', () => {
+  cancelFileRead();
   inputSource.textContent = 'Your pasted or edited JSON';
+  selectSample(null);
   if (sampleContext) resetContext();
   invalidateResult();
 });
 expectedPos.addEventListener('input', () => {
+  cancelFileRead();
   sampleContext = false;
   invalidateResult();
 });
-document.querySelector('#check').addEventListener('click', () => {
-  inputVersion += 1;
+checkButton.addEventListener('click', () => {
+  cancelFileRead();
   check();
 });
 document.querySelector('#clear').addEventListener('click', () => {
-  inputVersion += 1;
+  cancelFileRead();
   input.value = '';
   inputSource.textContent = 'No invoice selected';
+  selectSample(null);
   resetContext();
   invalidateResult();
   message('Paste or choose an invoice to start.', false);
   input.focus();
 });
-for (const button of document.querySelectorAll('[data-sample]')) {
+for (const button of sampleButtons) {
   button.addEventListener('click', () => {
-    inputVersion += 1;
+    cancelFileRead();
     const name = button.dataset.sample;
+    selectSample(button);
     inputSource.textContent = `Synthetic example: ${button.textContent.toLowerCase()}`;
     input.value = JSON.stringify(GSTProofSamples[name], null, 2);
     resetContext();
@@ -93,7 +116,7 @@ for (const button of document.querySelectorAll('[data-sample]')) {
     check();
   });
 }
-document.querySelector('#download').addEventListener('click', () => {
+download.addEventListener('click', () => {
   if (!currentRun) return;
   const blob = new Blob([JSON.stringify(currentRun, null, 2) + '\n'], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
@@ -107,17 +130,22 @@ document.querySelector('#download').addEventListener('click', () => {
 async function readFile(file) {
   if (!file) return;
   const version = ++inputVersion;
-  resetContext();
-  invalidateResult();
+  setFileStatus('Reading selected file…', true);
+  let text;
   try {
-    const text = await file.text();
-    if (version !== inputVersion) return;
-    input.value = text;
-    inputSource.textContent = 'Your selected file';
-    check();
+    text = await file.text();
   } catch {
-    if (version === inputVersion) message('Could not read the selected file.');
+    if (version === inputVersion) setFileStatus('Could not read the selected file.');
+    return;
   }
+  if (version !== inputVersion) return;
+
+  setFileStatus('');
+  selectSample(null);
+  resetContext();
+  input.value = text;
+  inputSource.textContent = 'Your selected file';
+  check();
 }
 const fileInput = document.querySelector('#file');
 document.querySelector('#choose-file').addEventListener('click', () => fileInput.click());
